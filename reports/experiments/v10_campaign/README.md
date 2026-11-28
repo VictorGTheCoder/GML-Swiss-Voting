@@ -153,3 +153,5 @@ Meilleur minimum descriptif V24.1 : 6,950427808889042 pp; V25.1a mesurée sans n
 [V29.1 r1](../v29_campaign/README.md) : premier benchmark échoué (Ridge NaN), 4 tests ciblés réussis, CI générale 1/3 (I001). Imputation médiane entraînement seul et test de non-fuite ajoutés; nouvelle mesure à vérifier. Aucun score nouveau, V24.1 inchangée.
 
 [V29.1 clôturée](../v29_campaign/V29.1-results.json) : XGBoost 9,7544 pp, Ridge 12,7089 pp, structure 9,3216 pp ; 5 tests, CI 3/3. V29.2 : périmètre de préparation à cloisonner (préparation générique jusqu'en 2025, fit et scoring filtrés jusqu'en 2022). Meilleur exploratoire V24.1 inchangé. Aucun test final.
+
+[V29.2](../v29_campaign/README.md) : wrapper borné à 2022 et workflow d'audit sans fit implémentés sur branche empilée; validation réelle à vérifier. Pas d'équivalence complète ni certification revendiquée.

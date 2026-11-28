@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "completed_exploratory_no_gain",
+  "status": "v29_2_implemented_pending_audit",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -147,10 +147,32 @@
         }
       ],
       "protocol_exposure": "Generic preparation loaded and wrote outcomes through 2025-09-28 before downstream date filter; no evidence of 2023+ in fitting or scoring from reviewed code, but preparation not isolated from reserved targets. Treat as a protocol exposure incident, not a validated leakage-free run."
+    },
+    {
+      "version": "V29.2",
+      "status": "implemented_pending_ci",
+      "branch": "experiment/municipal-v292-development-boundary-20261128",
+      "tests_defined": 4,
+      "control": {
+        "run": 46157947150,
+        "artifact": 15268218502
+      },
+      "cutoff_exclusive": "2023-01-01",
+      "new_fits": 0,
+      "new_scores": 0,
+      "limitations": [
+        "Logical parquet row filtering is not physical separation of mixed files",
+        "No archived full feature table; compare historical keys, targets, and ex ante weights only",
+        "Historical vintage and geographic provenance remain incomplete"
+      ],
+      "parent_recheck": {
+        "run": 46189420085,
+        "conclusion": "success"
+      }
     }
   ],
   "backlog": [
-    "P0 V29.2: prevent any 2023+ outcome read at preparation boundary; separate experimental wrapper, no changes to frozen pipeline. Test future/same-day poisoning invariance with synthetic fixtures and compare only historical keys/features to archived controls.",
+    "P0 V29.2: verify synthetic tests and real pinned population/weight comparison; later verify full feature equivalence with a historical-only pinned snapshot or justified replay. Physical separation of mixed source files remains distinct.",
     "P1: resume pre-vote source verification, particularly geographic margins; prior national corroboration incomplete.",
     "P2: local contrasts remain bottleneck; inspect previously tested local families and select independent information source rather than more national head tuning."
   ]
