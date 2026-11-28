@@ -1,7 +1,7 @@
 {
   "version": "V28",
-  "status": "pilot_corroboration_measured_strict_certification_blocked",
-  "active": "V28.4b_or_V29",
+  "status": "pdf_corroboration_measured_strict_certification_blocked",
+  "active": "V29.1",
   "best_exploratory": 6.950427808889042,
   "population": {
     "objects": 66,
@@ -9,10 +9,10 @@
     "rows": 138868
   },
   "backlog": [
-    "P1 V28.4b : rechercher archives figées/rapports originaux gfs.bern, licences et preuve de millésime; V28.4a corrobore le oui national, pas tous les champs. Ne pas répéter les six articles.",
-    "P2 Comparaison des seuls signaux certifiés si gate satisfait; sinon V29 indépendant, pas de nouveaux blends V16.3.",
-    "P3 Si certification bloquée, ouvrir V29 pour amélioration du niveau national structurel sans sondages (diagnostic d'abord des expériences V16.3 et V28.3b; éviter redondance).",
-    "P4 fög V28.2a et SECO V26 restent en quarantaine; aucune promotion ni test final."
+    "P1 V29.1 : audit des têtes nationales historiques et des objectifs avant nouveau benchmark; aucun mélange V16.3 répété.",
+    "P2 V28.4b : acquisition binaire des deux PDF via runner si disponible, hash et licence; aucun signal admis sur la seule date déclarée.",
+    "P3 Comparaison des seuls signaux strictement certifiés si gate satisfait.",
+    "P4 fög V28.2a et SECO V26 en quarantaine; aucune promotion ni test final."
   ],
   "source_inventory": {
     "roster_objects": 66,
@@ -266,6 +266,27 @@
         "run": 46162741199,
         "conclusion": "success"
       }
+    },
+    {
+      "version": "V28.4b",
+      "status": "pdf_corroborated_not_certified",
+      "results": "reports/experiments/v28_campaign/V28.4b-pdf-corroboration.json",
+      "rows": 8,
+      "numeric_cells": 56,
+      "numeric_matches": 56,
+      "publication_matches": 8,
+      "fieldwork_matches": 8,
+      "late_chart_rows": 2,
+      "late_chart_all_match": 2,
+      "strict_certified": 0,
+      "new_admitted_inputs": 0,
+      "tests_passed": 8,
+      "prior_ci": {
+        "run": 46168070152,
+        "conclusion": "success",
+        "jobs": 3
+      },
+      "no_fit": true
     }
   ],
   "source_candidate_audit": "reports/experiments/v28_campaign/V28.2a-source-audit.json"
