@@ -149,3 +149,5 @@ Meilleur minimum descriptif V24.1 : 6,950427808889042 pp; V25.1a mesurée sans n
 [V28.4b](../v28_campaign/V28.4b-pdf-corroboration.json) : 56/56 valeurs et totaux concordants, 8 tests, deux PDF sans hash ni licence confirmée; aucun fit. [V29](../v29_campaign/README.md) préspécifiée, meilleur exploratoire inchangé.
 
 [V29.1](../v29_campaign/README.md) : deux têtes nationales structurelles préspécifiées implémentées, validation et score à vérifier. Contrôle V28.3b; meilleur V24.1 inchangé. Aucun test final.
+
+[V29.1 r1](../v29_campaign/README.md) : premier benchmark échoué (Ridge NaN), 4 tests ciblés réussis, CI générale 1/3 (I001). Imputation médiane entraînement seul et test de non-fuite ajoutés; nouvelle mesure à vérifier. Aucun score nouveau, V24.1 inchangée.

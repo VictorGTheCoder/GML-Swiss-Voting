@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "implementation_pending_ci",
+  "status": "corrected_pending_ci",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -8,7 +8,7 @@
   "runs": [
     {
       "version": "V29.1",
-      "status": "implemented_not_measured",
+      "status": "failed_first_attempt_corrected_pending_ci",
       "configs": [
         "structural",
         "national_xgb",
@@ -25,12 +25,35 @@
       "tests_defined": 4,
       "previous_ci": 46173705706,
       "objective": "Historical weighted national target; same municipal profiles",
-      "no_final_test": true
+      "no_final_test": true,
+      "failed_run": 46179397414,
+      "failed_job": 141085305866,
+      "failed_commit": "bea366d2f588cda37b17fd926753739385fbc071",
+      "tests_passed_first_attempt": 4,
+      "first_failure": "Ridge rejects NaN from institutional features; no scores or output artifact",
+      "repository_checks": {
+        "run": 46179397356,
+        "success": 1,
+        "failure": 2,
+        "reason": "I001 import order"
+      },
+      "retry": {
+        "imputation": "train_median_keep_empty_zero",
+        "tests_defined": 5,
+        "unchanged": [
+          "XGBoost native missing values",
+          "alpha",
+          "local profiles",
+          "population",
+          "chronology"
+        ],
+        "status": "pending"
+      }
     }
   ],
   "backlog": [
-    "Verify historical reconciliation and CI",
-    "Evaluate paired date gains vs structural control",
-    "Analyze failures and choose independent next experiment"
+    "P0: verify corrected V29.1 run and all gates; no duplicate jobs",
+    "P1: assess paired date gains vs structural control and fold/domain errors",
+    "P2: choose independent source or structural experiment after results"
   ]
 }

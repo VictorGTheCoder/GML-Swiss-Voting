@@ -55,3 +55,20 @@ def test_heads_train_only_and_weighted_reconciliation(monkeypatch):
     np.testing.assert_allclose(levels[:, 0], [.4, .4])
     p, w = np.array([.2, .4, .6]), np.array([1., 2., 3.])
     np.testing.assert_allclose(np.average(shift_to(p, w, levels[0, 1]), weights=w), levels[0, 1])
+
+
+def test_heads_missing_values_imputed_from_train_only(monkeypatch):
+    def fake(proto, tx, y, vx, objective):
+        assert np.isnan(tx).any() and np.isnan(vx).any()
+        return np.full((len(vx), 1), y.mean())
+
+    monkeypatch.setattr("scripts.modeling.national_head_v291.scaled_heads", fake)
+    tx = np.array([[0., np.nan], [2., np.nan], [np.nan, np.nan]])
+    target = np.array([.2, .6, .4])
+    vx = np.array([[np.nan, 500.], [1., -500.], [1., np.nan]])
+    first = national_heads(None, tx, target, vx)
+    assert np.isfinite(first).all()
+    np.testing.assert_allclose(first[:, 1], [.4, .4, .4])
+    # Adding extreme validation rows cannot change earlier predictions.
+    extended = np.vstack([vx, [[1e8, 1e8], [-1e8, -1e8]]])
+    np.testing.assert_allclose(national_heads(None, tx, target, extended)[:3], first)

@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from sklearn.impute import SimpleImputer
 from sklearn.linear_model import Ridge
 from sklearn.preprocessing import StandardScaler
 from threadpoolctl import threadpool_limits
@@ -19,8 +20,8 @@ from scripts.modeling.expectations_v101 import REFERENCE, multiscale
 from scripts.modeling.local_profiles_v7 import historical_matrix, metric_basis
 from scripts.modeling.object_profile_v2 import ObjectProfileRegressor
 from scripts.modeling.procedure_v113 import INSTITUTION, RAW, SOURCE, encode_extra, match_procedure
-from scripts.modeling.remaining_priorities_v9 import text_features
 from scripts.modeling.regional_anchor_v8 import shift_to
+from scripts.modeling.remaining_priorities_v9 import text_features
 from scripts.modeling.robust_v241 import scaled_heads
 from scripts.modeling.semantic_poll_comparison_v4 import paired_date_bootstrap, sha
 from scripts.modeling.semantic_training_v5 import PLAN
@@ -60,9 +61,15 @@ def historical_national_targets(train, ballots, ids, cutoff):
 def national_heads(proto, tx, target, vx):
     """Two predeclared heads; no query outcomes, scale fit only on train."""
     xgb = scaled_heads(proto, tx, target[:, None], vx, "reg:squarederror")[:, 0]
-    scale = StandardScaler().fit(tx)
-    ridge = Ridge(alpha=10.).fit(scale.transform(tx), target)
-    predictions = np.column_stack([xgb, ridge.predict(scale.transform(vx))])
+    # XGBoost consumes native missing values; Ridge requires finite inputs.
+    # Preserve columns and existing missingness flags; an all-missing train
+    # column is filled with zero and receives no learned slope.
+    imputer = SimpleImputer(strategy="median", keep_empty_features=True).fit(tx)
+    train_imputed = imputer.transform(tx)
+    query_imputed = imputer.transform(vx)
+    scale = StandardScaler().fit(train_imputed)
+    ridge = Ridge(alpha=10.).fit(scale.transform(train_imputed), target)
+    predictions = np.column_stack([xgb, ridge.predict(scale.transform(query_imputed))])
     if not np.isfinite(predictions).all():
         raise ValueError("Nonfinite national prediction")
     return np.clip(predictions, 0, 1)
@@ -132,7 +139,10 @@ def run(base, acquisition, old_acquisition, fusion, frozen, output):
             ordered["raw"] = reconstruct(h, basis, fold["val_idx"], fold["val_muni"])
             selection.append({"fold": window["name"], "retained": chosen,
                               "train_coverage": extra_train[chosen].notna().sum().to_dict(),
-                              "eval_coverage": extra_query[chosen].notna().sum().to_dict()})
+                              "eval_coverage": extra_query[chosen].notna().sum().to_dict(),
+                              "ridge_train_missing": int(np.isnan(tx).sum()),
+                              "ridge_eval_missing": int(np.isnan(vx).sum()),
+                              "ridge_all_missing_train_columns": int(np.isnan(tx).all(axis=0).sum())})
             for vote, group in ordered.groupby("vote_id"):
                 day, v, _, _, _ = case_map[vote]
                 g = group.set_index("municipality_id", verify_integrity=True).reindex(v.municipality_id)
@@ -203,7 +213,8 @@ def run(base, acquisition, old_acquisition, fusion, frozen, output):
     predictions.drop(columns=errors).to_parquet(output / "predictions.parquet", index=False)
     pd.DataFrame(summary).to_csv(output / "summary.csv", index=False)
     manifest = {"status": "complete", "strict_forecast_ready": False, "comparison_targets_loaded": False,
-                "configs": CONFIGS, "scope": "national head only", "ridge_alpha": 10., "no_other_source_certification": True, "coverage": coverage, "corpus_sha256": sha(path),
+                "configs": CONFIGS, "scope": "national head only", "ridge_alpha": 10.,
+                "ridge_imputation": "train_median_keep_empty_zero", "no_other_source_certification": True, "coverage": coverage, "corpus_sha256": sha(path),
                 "procedure_source_sha256": sha(SOURCE), "source_coverage": source_coverage,
                 "selection": selection,
                 "evidence_sha256": sha(output / "document_evidence.csv"),
