@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "v29_2_verified_v29_3_pending",
+  "status": "v29_3_byte_gate_failed_diagnostic_pending",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -194,7 +194,7 @@
     },
     {
       "version": "V29.3",
-      "status": "implemented_pending_ci",
+      "status": "historical_byte_gate_failed",
       "branch": "experiment/municipal-v293-source-snapshot-20261129",
       "objective": "Materialize only the five admitted source projections into a separate historical-only store; verify complete on-disk readback and pinned hashes; prepare from this store alone and compare the prepared parquet hash to V29.2.",
       "tests_defined": 3,
@@ -205,11 +205,29 @@
         "No OS-level sandbox; only preparation source root isolated",
         "No full legacy feature table; byte equality if obtained pertains to V29.2 only",
         "No publication or final test"
-      ]
+      ],
+      "evidence": {
+        "run": 46199950340,
+        "job": 141149671033,
+        "tests_passed": 3,
+        "artifact": 15285482366,
+        "artifact_digest": "sha256:1a9a497d47439fbc4e36a7d48dda14a2e3cdb0dc43b88f4e1cfe559710f7febf",
+        "ci_run": 46199950343,
+        "ci_success": 3,
+        "commit": "38cac227be73525cfcffe0bc01d7b902c56b3b38"
+      },
+      "results_path": "reports/experiments/v29_campaign/V29.3-initial-audit.json",
+      "retry": {
+        "status": "implemented_pending_ci",
+        "tests_defined": 5,
+        "hypothesis": "Distinguish cross-run serialization differences from actual logical differences using same-environment filtered direct control and exact per-column readback; historical byte gate remains explicit.",
+        "new_fits": 0,
+        "new_scores": 0
+      }
     }
   ],
   "backlog": [
-    "P0 V29.3: verify physical source projection snapshot, readback, pinned hashes and prepared table digest; if mismatch, investigate without opening reserved data. Later integrate isolated sources into research loaders and prevent access at runner level.",
+    "P0 V29.3 r1: original pinned byte digest failed; inspect same-run exact comparison, direct and snapshot bytes versus historical pin; do not mark original gate passed unless hash matches. Integrate isolated sources only after logical comparison and population checks; separately resolve historical digest and OS isolation.",
     "P1: resume pre-vote source verification, particularly geographic margins; prior national corroboration incomplete.",
     "P2: local contrasts remain bottleneck; inspect previously tested local families and select independent information source rather than more national head tuning."
   ]

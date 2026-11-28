@@ -2,7 +2,7 @@ import pandas as pd
 import pytest
 
 from scripts.modeling.development_boundary_v292 import CUTOFF, fingerprint
-from scripts.modeling.source_snapshot_v293 import validate, write_checked
+from scripts.modeling.source_snapshot_v293 import compare_prepared, validate, write_checked
 
 
 def source():
@@ -34,3 +34,25 @@ def test_extra_columns_rejected_on_validation():
     frame, expected = source()
     with pytest.raises(ValueError, match="schema"):
         validate(frame.assign(forbidden=1), expected, ("vote_date", CUTOFF))
+
+def test_logical_comparison_ignores_compression_not_values(tmp_path):
+    frame = pd.DataFrame({"value": [1.0, float("nan"), 2.0], "name": ["a", "b", "c"]})
+    left, right = tmp_path / "left.parquet", tmp_path / "right.parquet"
+    frame.to_parquet(left, compression="snappy", index=False)
+    frame.to_parquet(right, compression="gzip", index=False)
+    assert compare_prepared(left, right)["equal"]
+    frame.loc[0, "value"] += 1e-12
+    frame.to_parquet(right, index=False)
+    result = compare_prepared(left, right)
+    assert not result["equal"]
+    assert result["different_columns"] == ["value"]
+
+
+def test_logical_comparison_rejects_row_order_and_schema(tmp_path):
+    frame = pd.DataFrame({"value": [1, 2]})
+    left, right = tmp_path / "left.parquet", tmp_path / "right.parquet"
+    frame.to_parquet(left, index=False)
+    frame.iloc[::-1].to_parquet(right, index=False)
+    assert not compare_prepared(left, right)["equal"]
+    frame.rename(columns={"value": "other"}).to_parquet(right, index=False)
+    assert not compare_prepared(left, right)["schema_equal"]
