@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "v29_2_implemented_pending_audit",
+  "status": "v29_2_verified_v29_3_pending",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -150,7 +150,7 @@
     },
     {
       "version": "V29.2",
-      "status": "implemented_pending_ci",
+      "status": "completed_population_audit",
       "branch": "experiment/municipal-v292-development-boundary-20261128",
       "tests_defined": 4,
       "control": {
@@ -168,11 +168,48 @@
       "parent_recheck": {
         "run": 46189420085,
         "conclusion": "success"
-      }
+      },
+      "evidence": {
+        "run": 46194348691,
+        "job": 141132082197,
+        "tests_passed": 4,
+        "artifact": 15282398939,
+        "artifact_digest": "sha256:b962e7bf8a36db8773513a4ee8b37b6eaac2ba40d980f57cc05309bef87fbe13",
+        "ci_run": 46194348540,
+        "ci_success": 3,
+        "commit": "e6cec34b39bd23ae29b4eda1028263a43a7c5b2f"
+      },
+      "comparison": {
+        "rows": 138868,
+        "objects": 66,
+        "dates": 23,
+        "max_target_delta": 0,
+        "max_weight_delta": 0
+      },
+      "prepared_rows": 759706,
+      "prepared_objects": 362,
+      "prepared_dates": 126,
+      "last_date": "2022-09-25",
+      "results_path": "reports/experiments/v29_campaign/V29.2-results.json"
+    },
+    {
+      "version": "V29.3",
+      "status": "implemented_pending_ci",
+      "branch": "experiment/municipal-v293-source-snapshot-20261129",
+      "objective": "Materialize only the five admitted source projections into a separate historical-only store; verify complete on-disk readback and pinned hashes; prepare from this store alone and compare the prepared parquet hash to V29.2.",
+      "tests_defined": 3,
+      "new_fits": 0,
+      "new_scores": 0,
+      "limitations": [
+        "Same retrospective sources, no new vintage certification",
+        "No OS-level sandbox; only preparation source root isolated",
+        "No full legacy feature table; byte equality if obtained pertains to V29.2 only",
+        "No publication or final test"
+      ]
     }
   ],
   "backlog": [
-    "P0 V29.2: verify synthetic tests and real pinned population/weight comparison; later verify full feature equivalence with a historical-only pinned snapshot or justified replay. Physical separation of mixed source files remains distinct.",
+    "P0 V29.3: verify physical source projection snapshot, readback, pinned hashes and prepared table digest; if mismatch, investigate without opening reserved data. Later integrate isolated sources into research loaders and prevent access at runner level.",
     "P1: resume pre-vote source verification, particularly geographic margins; prior national corroboration incomplete.",
     "P2: local contrasts remain bottleneck; inspect previously tested local families and select independent information source rather than more national head tuning."
   ]

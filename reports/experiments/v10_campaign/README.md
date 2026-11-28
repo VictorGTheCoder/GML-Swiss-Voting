@@ -155,3 +155,8 @@ Meilleur minimum descriptif V24.1 : 6,950427808889042 pp; V25.1a mesurée sans n
 [V29.1 clôturée](../v29_campaign/V29.1-results.json) : XGBoost 9,7544 pp, Ridge 12,7089 pp, structure 9,3216 pp ; 5 tests, CI 3/3. V29.2 : périmètre de préparation à cloisonner (préparation générique jusqu'en 2025, fit et scoring filtrés jusqu'en 2022). Meilleur exploratoire V24.1 inchangé. Aucun test final.
 
 [V29.2](../v29_campaign/README.md) : wrapper borné à 2022 et workflow d'audit sans fit implémentés sur branche empilée; validation réelle à vérifier. Pas d'équivalence complète ni certification revendiquée.
+
+
+### 29 novembre — suivi V29
+
+[V29.2 : cloisonnement vérifié sur la population historique, V29.3 : magasin de sources séparé](../v29_campaign/README.md). Meilleur exploratoire V24.1 : 6,9504 pp, non certifié. Aucun nouveau score.
