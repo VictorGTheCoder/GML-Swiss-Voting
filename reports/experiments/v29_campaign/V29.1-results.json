@@ -1,0 +1,242 @@
+{
+  "version": "V29.1",
+  "status": "completed_exploratory_no_gain",
+  "evaluated_commit": "6141868bd7ed6bece437843526354a7e5f09f522",
+  "run": 46184503835,
+  "job": 141101259892,
+  "artifact": 15279455679,
+  "artifact_digest": "sha256:dd3f5f4c82a41ab9a0e8c67494bad99872f478c64e20c531a0aebee3bcc2ba06",
+  "tests_passed": 5,
+  "repository_checks": {
+    "run": 46184503829,
+    "success": 3,
+    "failure": 0
+  },
+  "population": {
+    "objects": 66,
+    "dates": 23,
+    "rows": 138868
+  },
+  "training_objects": [
+    240,
+    270,
+    282
+  ],
+  "evaluation_objects": [
+    30,
+    12,
+    24
+  ],
+  "summary": [
+    {
+      "variant": "reference",
+      "objects": 66,
+      "covered_objects": 66,
+      "mae_pp": 7.229527497606816,
+      "centered_mae_pp": 5.370058554693702,
+      "national_mae_pp": 3.775669209992063,
+      "canton_mae_pp": 5.703708259264074,
+      "gain_interval": [
+        0,
+        0
+      ],
+      "vs_structural_interval": [
+        0.6072963346884177,
+        3.610396190031879
+      ]
+    },
+    {
+      "variant": "replay",
+      "objects": 66,
+      "covered_objects": 66,
+      "mae_pp": 6.950427808889041,
+      "centered_mae_pp": 5.289253543823442,
+      "national_mae_pp": 3.772388336313257,
+      "canton_mae_pp": 5.493756152418615,
+      "gain_interval": [
+        -0.03620932070685716,
+        0.6865750589504652
+      ],
+      "vs_structural_interval": [
+        1.0291553214708897,
+        3.803422219684713
+      ]
+    },
+    {
+      "variant": "structural",
+      "objects": 66,
+      "covered_objects": 66,
+      "mae_pp": 9.321595094040534,
+      "centered_mae_pp": 5.665644838641589,
+      "national_mae_pp": 6.682627908889106,
+      "canton_mae_pp": 7.9127348817086505,
+      "gain_interval": [
+        -3.610396190031878,
+        -0.6072963346884175
+      ],
+      "vs_structural_interval": [
+        0,
+        0
+      ]
+    },
+    {
+      "variant": "national_xgb",
+      "objects": 66,
+      "covered_objects": 66,
+      "mae_pp": 9.754421015597895,
+      "centered_mae_pp": 5.665644838641589,
+      "national_mae_pp": 7.266498305235455,
+      "canton_mae_pp": 8.448460350693786,
+      "gain_interval": [
+        -3.936112384439282,
+        -1.1147824697930684
+      ],
+      "vs_structural_interval": [
+        -0.8412122707829105,
+        -0.06121388987597669
+      ]
+    },
+    {
+      "variant": "national_ridge",
+      "objects": 66,
+      "covered_objects": 66,
+      "mae_pp": 12.708924088713308,
+      "centered_mae_pp": 5.678568317342744,
+      "national_mae_pp": 10.87600401844588,
+      "canton_mae_pp": 11.672376349936703,
+      "gain_interval": [
+        -7.837119998874496,
+        -3.3180186227855897
+      ],
+      "vs_structural_interval": [
+        -5.512710397552363,
+        -1.701399999108031
+      ]
+    }
+  ],
+  "folds": {
+    "2016-2018": {
+      "national_ridge": 10.904690073,
+      "national_xgb": 9.4128275102,
+      "reference": 8.152475601,
+      "replay": 7.5718010491,
+      "structural": 8.692125352
+    },
+    "2019-2020": {
+      "national_ridge": 12.6703828767,
+      "national_xgb": 7.6493040592,
+      "reference": 7.1500595705,
+      "replay": 6.9489150604,
+      "structural": 7.3298737866
+    },
+    "2021-2022": {
+      "national_ridge": 14.9834872144,
+      "national_xgb": 11.2339713756,
+      "reference": 6.1155763319,
+      "replay": 6.1744676328,
+      "structural": 11.1042929254
+    }
+  },
+  "domains": {
+    "1": {
+      "national_ridge": 14.6471195237,
+      "national_xgb": 8.1806749702,
+      "reference": 6.4792925574,
+      "replay": 6.7794893673,
+      "structural": 8.2782336954
+    },
+    "2": {
+      "national_ridge": 8.422296926,
+      "national_xgb": 12.4191813098,
+      "reference": 5.8630062992,
+      "replay": 5.7946774153,
+      "structural": 13.2404914541
+    },
+    "3": {
+      "national_ridge": 12.6681793683,
+      "national_xgb": 8.0140769753,
+      "reference": 7.1680352648,
+      "replay": 6.9107578098,
+      "structural": 7.7839496137
+    },
+    "4": {
+      "national_ridge": 20.8490962023,
+      "national_xgb": 12.6063732427,
+      "reference": 12.6797406891,
+      "replay": 10.1556390565,
+      "structural": 9.92952651
+    },
+    "5": {
+      "national_ridge": 13.7537373233,
+      "national_xgb": 9.9655296801,
+      "reference": 10.1693907323,
+      "replay": 10.0412711485,
+      "structural": 10.011243785
+    },
+    "6": {
+      "national_ridge": 13.2695008343,
+      "national_xgb": 12.7005433566,
+      "reference": 7.7105377573,
+      "replay": 6.9802969551,
+      "structural": 11.3573506193
+    },
+    "7": {
+      "national_ridge": 8.3491945776,
+      "national_xgb": 7.1847259576,
+      "reference": 6.5839010403,
+      "replay": 6.8864450089,
+      "structural": 7.2227036875
+    },
+    "8": {
+      "national_ridge": 10.768432582,
+      "national_xgb": 9.1328975535,
+      "reference": 6.2725889719,
+      "replay": 6.10484027,
+      "structural": 8.31657715
+    },
+    "9": {
+      "national_ridge": 10.3138469568,
+      "national_xgb": 7.6589805282,
+      "reference": 5.6367797301,
+      "replay": 5.5813494941,
+      "structural": 8.2523163468
+    },
+    "10": {
+      "national_ridge": 12.4161832225,
+      "national_xgb": 9.4122983053,
+      "reference": 6.9000078832,
+      "replay": 6.6653724257,
+      "structural": 8.9073166642
+    },
+    "11": {
+      "national_ridge": 5.000854875,
+      "national_xgb": 15.6802768754,
+      "reference": 7.8350434359,
+      "replay": 7.6769318263,
+      "structural": 13.1156548148
+    },
+    "12": {
+      "national_ridge": 17.0034322662,
+      "national_xgb": 10.1206465233,
+      "reference": 4.8426383255,
+      "replay": 4.8108862982,
+      "structural": 9.8867641288
+    }
+  },
+  "source_coverage": {
+    "message_to_parliament_logdays": 277,
+    "parliament_to_vote_logdays": 306,
+    "parliamentary_initiative": 306,
+    "chamber_share_gap": 304,
+    "nr_binary_seat_fraction": 304,
+    "sr_binary_seat_fraction": 304
+  },
+  "source_coverage_scope": "entire historical model input, not 66 evaluation objects",
+  "limitations": [
+    "Repeated development dates; bootstrap descriptive only",
+    "Strict historical provenance incomplete",
+    "Generic preparation loaded and wrote outcomes through 2025-09-28 before downstream date filter; no evidence of 2023+ in fitting or scoring from reviewed code, but preparation not isolated from reserved targets. Treat as a protocol exposure incident, not a validated leakage-free run.",
+    "Artifact digest verified against upload log and API metadata; archive contents not independently downloaded in this passage."
+  ],
+  "next": "V29.2: isolated development preparation audit and hardening before new benchmark; no rerun of V29.1 unless necessary to establish invariance."
+}

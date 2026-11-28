@@ -13,3 +13,23 @@ V16.3 vérifiée : sa tête conserve la moyenne communale, puis combine agrégat
 [Benchmark initial](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46179397414) : échec après 4 tests ciblés réussis, quatre téléchargements d'artefacts et préparation réussis. Première fenêtre : cible historique construite sans déclencher le garde-fou de jointure, puis Ridge échoue sur les NaN des entrées institutionnelles (encode_extra conserve volontairement les NaN et leurs indicateurs). Aucun score ni artefact de résultats. [CI générale](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46179397356) : 1/3 jobs réussis, lint I001 sur les deux autres; tests complets non exécutés dans ces jobs.
 
 Correctif préalablement documenté avant toute mesure : imputation médiane ajustée exclusivement sur les entrées du pli d'entraînement, colonnes intégralement manquantes conservées et imputées à zéro; standardisation ensuite ajustée sur entraînement uniquement. Indicateurs d'absence existants conservés; XGBoost natif inchangé, alpha 10 et profils locaux inchangés. Nouveau test de non-fuite par ajout de lignes de validation extrêmes et contrôle des colonnes entièrement manquantes. Comptage des NaN par pli dans selection.json; ordre des imports corrigé. Pas de score, pas de promotion, pas de test final. Vérifier les cinq tests et l'ensemble des contrôles historiques au prochain résultat du benchmark corrigé.
+
+## V29.1 r1 — résultats mesurés le 28 novembre 2026
+
+[Benchmark réussi](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46184503835), 5/5 tests ciblés; [CI générale 3/3](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46184503829). [Artefact](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46184503835/artifacts/15279455679) (digest SHA256 concordant entre API et log d'upload). [Résultats complets issus des logs](V29.1-results.json). Les garde-fous de jointure des bulletins historiques, de replay structurel et de population 66 objets / 23 dates / 138868 lignes ont réussi. Les fichiers par objet, canton, commune, date, pli et sélection sont produits par le benchmark et contenus dans l'artefact déclaré; archive non téléchargée indépendamment lors de cette vérification.
+
+| Variante | MAE communale | MAE centrée | MAE nationale | MAE cantonale | IC gain vs structure |
+|---|---:|---:|---:|---:|---|
+| reference | 7.2295 | 5.3701 | 3.7757 | 5.7037 | [0.6073; 3.6104] |
+| replay | 6.9504 | 5.2893 | 3.7724 | 5.4938 | [1.0292; 3.8034] |
+| structural | 9.3216 | 5.6656 | 6.6826 | 7.9127 | [0.0000; 0.0000] |
+| national_xgb | 9.7544 | 5.6656 | 7.2665 | 8.4485 | [-0.8412; -0.0612] |
+| national_ridge | 12.7089 | 5.6786 | 10.8760 | 11.6724 | [-5.5127; -1.7014] |
+
+Hypothèse rejetée sur développement : XGBoost +0,4328 pp et Ridge +3,3873 pp vs structure (IC appariés par date défavorables). XGBoost se dégrade sur les trois plis; Ridge particulièrement en 2021–2022 (14,9835 pp vs 11,1043 structure). Le domaine 11 est une exception descriptive pour Ridge, sans base pour une sélection post hoc. Contrastes centrés pratiquement inchangés, comme prévu. La modification de la cible nationale seule ne fournit pas l'information manquante. Ne pas retuner ces deux bras sur les mêmes dates. V24.1 reste meilleur exploratoire 6,950427808889042 pp, non certifié.
+
+### Incident de périmètre en amont — V29.2 prioritaire
+
+Le log de préparation indique 797596 lignes / 380 objets / 133 dates jusqu'au 28.09.2025. Le chemin générique municipal_v2.prepare lit les sources complètes et matérialise le parquet avant le filtre de prepare_data (< 2023), puis load_ballots lit explicitement 1990–2022 et les fenêtres du benchmark sont antérieures à 2023. L'historique de build est décalé par date. Cela ne démontre pas une fuite dans les têtes ou les scores; cependant les résultats réservés ont été lus à la préparation et le cloisonnement strict n'est pas assuré. Aucun score 2023+ consulté ni calculé dans cet audit. Ne pas qualifier cette expérience de validation finale ou de preuve de non-fuite. Ne pas modifier le modèle gelé.
+
+V29.2 (préspécification): isoler la préparation de développement par lecture filtrée des résultats à la source avant jointures et calculs; traiter les tables mixtes contenant des résultats avec une projection/borne adaptée. Tester sur fixtures synthétiques le rejet des dates hors périmètre, l'invariance aux observations futures et de même date, et vérifier les clés et les variables historiques autorisées contre le contrôle historique. Aucun nouveau fit nécessaire pour ce contrôle. Toute divergence doit être explicitée avant réutilisation. En parallèle, la certification des marges de sondages reste prioritaire. Aucun résultat final ni promotion.

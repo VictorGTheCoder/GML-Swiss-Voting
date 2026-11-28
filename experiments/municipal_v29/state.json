@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "corrected_pending_ci",
+  "status": "completed_exploratory_no_gain",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -8,7 +8,7 @@
   "runs": [
     {
       "version": "V29.1",
-      "status": "failed_first_attempt_corrected_pending_ci",
+      "status": "completed_exploratory_no_gain",
       "configs": [
         "structural",
         "national_xgb",
@@ -47,13 +47,111 @@
           "population",
           "chronology"
         ],
-        "status": "pending"
-      }
+        "status": "success",
+        "run": 46184503835,
+        "job": 141101259892,
+        "tests_passed": 5,
+        "artifact": 15279455679,
+        "artifact_digest": "sha256:dd3f5f4c82a41ab9a0e8c67494bad99872f478c64e20c531a0aebee3bcc2ba06",
+        "repository_checks": {
+          "run": 46184503829,
+          "success": 3,
+          "failure": 0
+        }
+      },
+      "results": [
+        {
+          "variant": "reference",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 7.229527497606816,
+          "centered_mae_pp": 5.370058554693702,
+          "national_mae_pp": 3.775669209992063,
+          "canton_mae_pp": 5.703708259264074,
+          "gain_interval": [
+            0,
+            0
+          ],
+          "vs_structural_interval": [
+            0.6072963346884177,
+            3.610396190031879
+          ]
+        },
+        {
+          "variant": "replay",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 6.950427808889041,
+          "centered_mae_pp": 5.289253543823442,
+          "national_mae_pp": 3.772388336313257,
+          "canton_mae_pp": 5.493756152418615,
+          "gain_interval": [
+            -0.03620932070685716,
+            0.6865750589504652
+          ],
+          "vs_structural_interval": [
+            1.0291553214708897,
+            3.803422219684713
+          ]
+        },
+        {
+          "variant": "structural",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 9.321595094040534,
+          "centered_mae_pp": 5.665644838641589,
+          "national_mae_pp": 6.682627908889106,
+          "canton_mae_pp": 7.9127348817086505,
+          "gain_interval": [
+            -3.610396190031878,
+            -0.6072963346884175
+          ],
+          "vs_structural_interval": [
+            0,
+            0
+          ]
+        },
+        {
+          "variant": "national_xgb",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 9.754421015597895,
+          "centered_mae_pp": 5.665644838641589,
+          "national_mae_pp": 7.266498305235455,
+          "canton_mae_pp": 8.448460350693786,
+          "gain_interval": [
+            -3.936112384439282,
+            -1.1147824697930684
+          ],
+          "vs_structural_interval": [
+            -0.8412122707829105,
+            -0.06121388987597669
+          ]
+        },
+        {
+          "variant": "national_ridge",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 12.708924088713308,
+          "centered_mae_pp": 5.678568317342744,
+          "national_mae_pp": 10.87600401844588,
+          "canton_mae_pp": 11.672376349936703,
+          "gain_interval": [
+            -7.837119998874496,
+            -3.3180186227855897
+          ],
+          "vs_structural_interval": [
+            -5.512710397552363,
+            -1.701399999108031
+          ]
+        }
+      ],
+      "protocol_exposure": "Generic preparation loaded and wrote outcomes through 2025-09-28 before downstream date filter; no evidence of 2023+ in fitting or scoring from reviewed code, but preparation not isolated from reserved targets. Treat as a protocol exposure incident, not a validated leakage-free run."
     }
   ],
   "backlog": [
-    "P0: verify corrected V29.1 run and all gates; no duplicate jobs",
-    "P1: assess paired date gains vs structural control and fold/domain errors",
-    "P2: choose independent source or structural experiment after results"
+    "P0 V29.2: prevent any 2023+ outcome read at preparation boundary; separate experimental wrapper, no changes to frozen pipeline. Test future/same-day poisoning invariance with synthetic fixtures and compare only historical keys/features to archived controls.",
+    "P1: resume pre-vote source verification, particularly geographic margins; prior national corroboration incomplete.",
+    "P2: local contrasts remain bottleneck; inspect previously tested local families and select independent information source rather than more national head tuning."
   ]
 }
