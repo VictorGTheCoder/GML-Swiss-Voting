@@ -147,3 +147,5 @@ Meilleur minimum descriptif V24.1 : 6,950427808889042 pp; V25.1a mesurée sans n
 - 28.11.2026 — [V28.4a](../v28_campaign/README.md) : 16 vagues corroborées, 3 dates; aucune certification stricte, aucun fit.
 
 [V28.4b](../v28_campaign/V28.4b-pdf-corroboration.json) : 56/56 valeurs et totaux concordants, 8 tests, deux PDF sans hash ni licence confirmée; aucun fit. [V29](../v29_campaign/README.md) préspécifiée, meilleur exploratoire inchangé.
+
+[V29.1](../v29_campaign/README.md) : deux têtes nationales structurelles préspécifiées implémentées, validation et score à vérifier. Contrôle V28.3b; meilleur V24.1 inchangé. Aucun test final.

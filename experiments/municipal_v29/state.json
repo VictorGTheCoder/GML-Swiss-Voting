@@ -1,0 +1,36 @@
+{
+  "campaign": "V29",
+  "status": "implementation_pending_ci",
+  "best_exploratory": {
+    "version": "V24.1",
+    "mae_pp": 6.950427808889042
+  },
+  "runs": [
+    {
+      "version": "V29.1",
+      "status": "implemented_not_measured",
+      "configs": [
+        "structural",
+        "national_xgb",
+        "national_ridge"
+      ],
+      "comparators": [
+        "V8.1",
+        "V24.1"
+      ],
+      "artifact_control": {
+        "run": 46157947150,
+        "artifact": 15268218502
+      },
+      "tests_defined": 4,
+      "previous_ci": 46173705706,
+      "objective": "Historical weighted national target; same municipal profiles",
+      "no_final_test": true
+    }
+  ],
+  "backlog": [
+    "Verify historical reconciliation and CI",
+    "Evaluate paired date gains vs structural control",
+    "Analyze failures and choose independent next experiment"
+  ]
+}
