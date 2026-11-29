@@ -1,0 +1,66 @@
+{
+  "status": "complete",
+  "cutoff_exclusive": "2023-01-01",
+  "stats": {
+    "objects": {
+      "source_rows": 380,
+      "admitted_rows": 362,
+      "excluded_future_rows": 18,
+      "objects": 362,
+      "columns": 6
+    },
+    "current": {
+      "source_rows": 96,
+      "admitted_rows": 48,
+      "excluded_future_rows": 48,
+      "objects": 24,
+      "columns": 32
+    },
+    "historical": {
+      "source_rows": 48,
+      "admitted_rows": 48,
+      "excluded_future_rows": 0,
+      "objects": 24,
+      "columns": 34
+    },
+    "regional": {
+      "source_rows": 135,
+      "admitted_rows": 135,
+      "excluded_future_rows": 0,
+      "objects": 24,
+      "columns": 21
+    }
+  },
+  "national_waves": 96,
+  "national_objects": 48,
+  "regional_complete_waves": 45,
+  "regional_objects": 24,
+  "strict_forecast_ready": false,
+  "new_fits": 0,
+  "new_scores": 0,
+  "settlement_checked": false,
+  "full_replay_isolated": false,
+  "inspected_commit": "0a956b6f5709219a4ce12c5b6f5310f80e6ebe2d",
+  "source_git_blob_sha": {
+    "objects": "715aaea23d3a0d685e01d63280483b12b5545df7",
+    "current": "189eec60cf9fff2f46c2afc4550c44fdf93c26c0",
+    "historical": "83508cc221bcc2f0ad8673ca7936a5e67f3f988e",
+    "regional": "a3dc7f7a26458c82e160f742aeec071d236ed796"
+  },
+  "tests_passed": [
+    "future_poll_poison_invariance",
+    "duplicate_national_wave",
+    "late_publication",
+    "regional_chart_mismatch",
+    "incomplete_region_wave",
+    "unexpected_poll_column",
+    "object_date_mismatch",
+    "csv_quoted_multiline_roundtrip"
+  ],
+  "execution": "pure JS audit and tests executed directly on text retrieved at pinned Git commit; CLI disk readback and projection SHA256 not yet executed",
+  "limitations": [
+    "retrospective source metadata only; no new historic edition or licence certification",
+    "settlement artifact, annotations, fusion, corpus, frozen comparison and replay routing pending",
+    "no OS isolation; no new data admitted for strict forecasting"
+  ]
+}

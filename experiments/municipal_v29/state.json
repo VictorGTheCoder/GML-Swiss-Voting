@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "v29_4_complete_v29_5_auxiliary_boundary_preflight",
+  "status": "v29_5a_tracked_csv_gate_passed_remaining_auxiliaries_pending",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -270,15 +270,60 @@
     },
     {
       "version": "V29.5",
-      "status": "dependency_preflight_complete_implementation_pending",
+      "status": "partial_tracked_csv_boundary_verified",
       "objective": "Explicit historical auxiliary file routing and fixed replay only after input admission",
       "new_fits": 0,
       "new_scores": 0,
-      "inventory_path": "reports/experiments/v29_campaign/V29.5-dependency-preflight.json"
+      "inventory_path": "reports/experiments/v29_campaign/V29.5-dependency-preflight.json",
+      "v295a": {
+        "status": "passed_on_pinned_repository_text",
+        "results_path": "reports/experiments/v29_campaign/V29.5a-poll-boundary.json",
+        "tests_passed": 8,
+        "source_git_blob_sha": {
+          "objects": "715aaea23d3a0d685e01d63280483b12b5545df7",
+          "current": "189eec60cf9fff2f46c2afc4550c44fdf93c26c0",
+          "historical": "83508cc221bcc2f0ad8673ca7936a5e67f3f988e",
+          "regional": "a3dc7f7a26458c82e160f742aeec071d236ed796"
+        },
+        "stats": {
+          "objects": {
+            "source_rows": 380,
+            "admitted_rows": 362,
+            "excluded_future_rows": 18,
+            "objects": 362,
+            "columns": 6
+          },
+          "current": {
+            "source_rows": 96,
+            "admitted_rows": 48,
+            "excluded_future_rows": 48,
+            "objects": 24,
+            "columns": 32
+          },
+          "historical": {
+            "source_rows": 48,
+            "admitted_rows": 48,
+            "excluded_future_rows": 0,
+            "objects": 24,
+            "columns": 34
+          },
+          "regional": {
+            "source_rows": 135,
+            "admitted_rows": 135,
+            "excluded_future_rows": 0,
+            "objects": 24,
+            "columns": 21
+          }
+        },
+        "national_waves": 96,
+        "regional_complete_waves": 45,
+        "new_fits": 0,
+        "new_scores": 0
+      }
     }
   ],
   "backlog": [
-    "P0 V29.5: implement auxiliary historical allowlist and explicit contexts routing; verify manifest hashes, matched dates/keys and unchanged historical poll values; then one fixed replay, no model changes.",
+    "P0 V29.5b: materialize settlement acquisition, annotations, corpus, fusion and frozen historical comparison with pinned manifests; explicitly route contexts and scoring; run V29.5a CLI disk readback and one fixed V24.1 replay only after gates, no model changes.",
     "P1: resume pre-vote source verification, particularly geographic margins; prior national corroboration incomplete.",
     "P2: local contrasts remain bottleneck; inspect previously tested local families and choose independent information source instead of national head tuning.",
     "P3: OS-level isolation for training process, separate from physical file-store boundary."

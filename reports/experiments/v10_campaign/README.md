@@ -166,3 +166,5 @@ Meilleur minimum descriptif V24.1 : 6,950427808889042 pp; V25.1a mesurée sans n
 [V29.3 r1 clôturée](../v29_campaign/V29.3-r1-results.json) : trois empreintes identiques à V29.2, 113 colonnes / 759706 lignes exactement concordantes, 5 tests et CI 3/3. V29.4 : projections auxiliaires du replay et scoring depuis le magasin isolé implémentés, validation en attente. Aucun nouveau score, V24.1 inchangée.
 
 [V29.4 clôturée](../v29_campaign/V29.4-results.json) : 3 tests, CI 3/3, recouvrement exact, scoring historique 642939 lignes / 306 objets sans participation; [V29.5 inventaire](../v29_campaign/V29.5-dependency-preflight.json) de dix entrées auxiliaires, routage à implémenter. Aucun nouveau score, V24.1 inchangée.
+
+- V29.5a : [contrôle des quatre CSV suivis](../v29_campaign/V29.5a-poll-boundary.json), 8 contrôles passés, pas de nouveau fit ni score; isolation auxiliaire partielle.
