@@ -364,9 +364,38 @@
         "reserved_targets_opened": false
       },
       "evidence_blob": "4d7937cc044903f58e26d42a12c38ab378836d7f"
+    },
+    {
+      "version": "V30.5a",
+      "status": "historical_legal_document_candidates_verified_visually_not_admitted",
+      "inspected_commit": "93536179caeab587390936f88940b749209f0c2f",
+      "evidence_blob": "8eb487de717d7daf90f28cccb1711c7c04c80c68",
+      "artifact": "reports/experiments/v30_campaign/V30.5a-historical-legal-candidates.json",
+      "objects": 8,
+      "dates": 3,
+      "legal_pages": 23,
+      "checks": {
+        "eight_unique_objects": true,
+        "three_dates": true,
+        "pre2016": true,
+        "publication_chronology": true,
+        "unique_archive_ids": true,
+        "legal_page_counts": true,
+        "no_admissions": true
+      },
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "initial_train_membership_verified": 0,
+      "local_download": "DNS curl 6",
+      "ci_previous": {
+        "run": 46275989684,
+        "conclusion": "success"
+      }
     }
   ],
   "backlog": [
+    "P1 V30.5a: eight original legal scans recovered visually on three 1990–91 dates via direct Swissvotes attachments; next check eligible historical roster, existing corpus overlap, bytes and legal-text reuse before admission; avoid 90.6 GB ADS full download. Scale only if joint coverage train/validation sufficient.",
     "P1 V30.4a: vérifier l'artefact existant du workflow push dès accès disponible, ne pas relancer. V30.4b: 12/12 références à candidat unique après date de l'acte final, identité PDF et portée toujours non certifiées. Suspendre toute nouvelle requête Fedlex indistincte; pas de couverture train sur ce pilote.",
     "P0: preserve V2 capture and reconstruct frozen baseline/weights without reserved target access; separate authorized prospective scoring; no promotion.",
     "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
