@@ -71,3 +71,26 @@ Nouvelle voie concrète, distincte de Fedlex V18 et des téléchargements de bro
 | V30.4a/b | CI générale [46275989684](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46275989684) réussie; résultat métier workflow push toujours non observé | Aucun rerun; accès artefact existant seulement |
 
 Prochaine étape : contrôler la correspondance des huit identifiants dans le roster d'entraînement admissible V29.6 et la couverture documentaire existante, puis étendre la collecte aux dates de validation et à d'autres dates du train selon une règle de couverture fixée avant score. Comparer texte légal allemand et titre allemand à support identique, budget TF-IDF16 fixe et vocabulaire entraînement seul; aucun benchmark tant que couverture et admission insuffisantes. Les objets du pilote appartiennent à la période initiale de train mais leur admissibilité effective n'est pas établie. Sept contrôles de cohérence du manifeste passent; aucun test de modèle ni nouveau score. V30.2/3a restent suspendues; meilleur comparable V24.1 6,950427808889042 pp. Prévisions V2 non modifiées, aucune cible réservée ouverte, disponibilité OFS définitive non vérifiée. Aucun merge, promotion ou test final.
+
+
+## V30.5b — Couverture documentaire réellement mesurée (29.11.2026)
+
+Les deux ZIP historiques ont été téléchargés via GitHub Actions et leurs SHA256 recalculés, conformes aux empreintes épinglées : [replay V29.6](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46231617702/artifacts/15298455821) et [acquisition V10.8](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/45367633898/artifacts/14906199977). Les empreintes de page_matches.csv et text_corpus.parquet concordent avec le manifeste. Seuls le roster de couverture et les correspondances de pages historiques sont analysés, aucun résultat cible. Les 217 correspondances sont uniques et concordent exactement sur objet/date avec les 217 indicateurs usable_summary=true du roster de 306 objets.
+
+| Période | Objets | Dates | Page associée | Sans page | Dates avec lacune |
+|---|---:|---:|---:|---:|---:|
+| 1990–2015 (train initial) | 240 | 79 | 158 | 82 | 32 |
+| 2016–2018 | 30 | 11 | 25 | 5 | 3 |
+| 2019–2020 | 12 | 5 | 11 | 1 | 1 |
+| 2021–2022 | 24 | 7 | 23 | 1 | 1 |
+
+Les huit identifiants V30.5a, convertis sans arrondi (365.00→3650, etc.), appartiennent tous au train initial, avec dates exactes et aucun résumé/page associé. Leur admission éventuelle ferait passer la couverture documentaire du train de 158/240 (65,8 %) à 166/240 (69,2 %), sans augmenter le nombre d'objets. Ce n'est pas une admission ni un gain mesuré. Les 7 lacunes de validation sur 5 dates concernent les correspondances de pages V10.8, distinctes des 25 lacunes d'identité exacte de V12. La lecture des champs textuels du parquet n'a pas abouti faute de moteur local ; ne pas conclure à l'égalité entre document_text et title_text.
+
+[Code reproductible](../../../experiments/municipal_v30/coverage_v305b.py) : exécuter avec les deux ZIP épinglés dans l'ordre replay, acquisition texte. Audit réel et test négatif (permutation des ZIP rejetée) réussis. [Résultats](V30.5b-coverage-results.json). CI du parent [46282236258](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46282236258) réussie. Aucun entraînement.
+
+| Source | Preuve / couverture / coût | Décision |
+|---|---|---|
+| Swissvotes / AFS, actes officiels | 8/8 objets du train sans page, 3 dates; potentiel sur 82 lacunes initiales et 7 validation. L'art. 5 al. 1 let. a LDA exclut les actes officiels du droit d'auteur ([texte](https://www.droit-bilingue.ch/fr-en/2/23/231.1-5-8.html), [IPI](https://www.ige.ch/en/intellectual-property/all-ip-rights-at-a-glance/copyright)). Les [AFS](https://www.bar.admin.ch/en/official-publications-and-other-digitised-documents) préviennent que leur OCR automatique peut contenir des erreurs. | Distinction texte officiel vs fichier numérisé, notice et conditions d'accès ; ne pas republier les PDF. DNS local toujours bloqué (curl 6), aucun hash PDF. Prochaine acquisition binaire/OCR bornée via runner réseau; vérifier pages et identité avant admission, langue comparable; pas d'optimisation selon erreurs. |
+| Corpus V10.8 | 217/306 correspondances attestées par deux artefacts hachés ; 158/240 train, 59/66 validation ; preuve temporelle individuelle non acquise. | Conserver inchangé. Contrôle apparié texte légal vs titre, puis ajout au corpus gelé, à couverture constante, uniquement si acquisition et admission suffisantes. |
+
+P0 V2 inchangé, pas de cible réservée ouverte ni scoring ; V30.2/3a toujours suspendues. Meilleur score exploratoire V24.1 6,950427808889042 pp, replay 6,950427808889041. Aucune modification de main, fusion, promotion ou test final.
