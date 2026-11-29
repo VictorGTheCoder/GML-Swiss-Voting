@@ -229,12 +229,41 @@
         "run": 46240702459,
         "successful_jobs": 3
       }
+    },
+    {
+      "version": "V30.3a",
+      "status": "partial_textual_candidate_recovery_not_admitted",
+      "inspected_commit": "6bbeee5f05a3f886cf4e1e9c9b175ef3bd0d81a5",
+      "artifact": "reports/experiments/v30_campaign/V30.3a-candidate-evidence.json",
+      "artifact_git_blob": "b3dc91e67b7c7129efd7bc3340faf260fc04243e",
+      "existing_regional_rows": 135,
+      "existing_regional_rows_pre2021": 0,
+      "candidate_keys": 12,
+      "explicit_yes_total_values": 9,
+      "explicit_no_total_values": 2,
+      "objects": 4,
+      "dates": 2,
+      "complete_five_category_waves": 0,
+      "admitted_rows": 0,
+      "tests": [
+        "pinned_source_blobs",
+        "exact_object_date_wave_fieldwork_publication_join",
+        "fixed_J11",
+        "unique_candidate_keys",
+        "no_overlap_with_existing_regional_rows",
+        "bounds_and_missing_preserved"
+      ],
+      "new_fits": 0,
+      "new_scores": 0,
+      "strict_forecast_ready": false
     }
   ],
   "backlog": [
-    "P1 V30.2: admit the three missing E-ID second-wave settlement margins as separately attributed PDF-only candidates; preserve artifact and old baseline, compare fixed matched ablation with/without candidate; validate historical publication caveat.",
-    "P1: expand pre-2021 geographic poll coverage, prioritize development dates where geographic margins absent; audit original PDFs and publication evidence.",
-    "P1: audit remaining historical margin dates and archival editions; distinguish numeric corroboration from historical binary certification.",
-    "P2: OS isolation and remaining vintage checks."
+    "P0: preserve V2 capture and reconstruct frozen baseline/weights without reserved target access; separate authorized prospective scoring; no promotion.",
+    "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
+    "P1 V30.3a: 11 explicit partial geographic values on 4 objects / 2 dates J-11; 0 complete five-category waves; stop repeating failed APS chart retrieval. Only resume on genuinely new access path.",
+    "P1: shift next passage to official historical documentary coverage and older training objects; V12 gaps, target-blind roster; no repeated downloads without new proof.",
+    "P1: fixed matched ablation with/without admitted new source on full population and covered support; preserve reference.",
+    "P2: OS isolation and remaining vintage checks, proportional to impact."
   ]
 }
