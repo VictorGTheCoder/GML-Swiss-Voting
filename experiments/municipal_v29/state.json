@@ -435,7 +435,7 @@
     },
     {
       "version": "V29.6",
-      "status": "implemented_pending_ci",
+      "status": "completed_fixed_reproduction",
       "objective": "Fixed V24.1 replay using only reconstructed, pinned historical source and auxiliary stores. Same model parameters, no new selection.",
       "parent": "2b871dc5a68df98490764d5fca8923bf71d748de",
       "branch": "experiment/municipal-v296-isolated-replay-20261129",
@@ -447,12 +447,121 @@
         "No OS-level access sandbox",
         "Existing retrospective provenance caveats remain",
         "Input reconstruction is necessary because previous audit published manifests only"
-      ]
+      ],
+      "reproduced_training_windows": 3,
+      "evidence": {
+        "run": 46231617702,
+        "job": 141248448513,
+        "artifact": 15298455821,
+        "artifact_digest": "sha256:92af3a8fa72aacd6458917e1d7c2378fbc795b835dec033d1e73239b8f2aed69",
+        "commit": "ec93aa16781904ccd38b35cdd9ba59348a2fbc2f",
+        "tests_passed": 3,
+        "ci_run": 46231617647,
+        "ci_success": 1,
+        "ci_failure": 2
+      },
+      "results_path": "reports/experiments/v29_campaign/V29.6-results.json",
+      "scores": [
+        {
+          "variant": "reference",
+          "objects": 66,
+          "covered_objects": 48,
+          "mae_pp": 7.229527497606816,
+          "centered_mae_pp": 5.370058554693702,
+          "national_mae_pp": 3.775669209992063,
+          "canton_mae_pp": 5.703708259264074,
+          "gain_interval": [
+            0,
+            0
+          ],
+          "vs_replay_interval": [
+            -0.686575058950465,
+            0.03620932070685717
+          ]
+        },
+        {
+          "variant": "replay",
+          "objects": 66,
+          "covered_objects": 48,
+          "mae_pp": 6.950427808889041,
+          "centered_mae_pp": 5.289253543823442,
+          "national_mae_pp": 3.772388336313257,
+          "canton_mae_pp": 5.493756152418615,
+          "gain_interval": [
+            -0.03620932070685716,
+            0.6865750589504652
+          ],
+          "vs_replay_interval": [
+            0,
+            0
+          ]
+        },
+        {
+          "variant": "national_only",
+          "objects": 66,
+          "covered_objects": 48,
+          "mae_pp": 7.344937085893139,
+          "centered_mae_pp": 5.665644838641589,
+          "national_mae_pp": 3.772388336313277,
+          "canton_mae_pp": 5.788734781451499,
+          "gain_interval": [
+            -0.5958122302014277,
+            0.4248058936845163
+          ],
+          "vs_replay_interval": [
+            -0.689298700106872,
+            -0.12912288986665996
+          ]
+        },
+        {
+          "variant": "margins_only",
+          "objects": 66,
+          "covered_objects": 24,
+          "mae_pp": 8.874079281818661,
+          "centered_mae_pp": 5.289253543823442,
+          "national_mae_pp": 6.682627908889097,
+          "canton_mae_pp": 7.703868405740747,
+          "gain_interval": [
+            -3.1264546923922465,
+            -0.23437974059801844
+          ],
+          "vs_replay_interval": [
+            -3.269419904905111,
+            -0.6334807397849188
+          ]
+        },
+        {
+          "variant": "structural",
+          "objects": 66,
+          "covered_objects": 0,
+          "mae_pp": 9.321595094040534,
+          "centered_mae_pp": 5.665644838641589,
+          "national_mae_pp": 6.682627908889106,
+          "canton_mae_pp": 7.9127348817086505,
+          "gain_interval": [
+            -3.610396190031878,
+            -0.6072963346884175
+          ],
+          "vs_replay_interval": [
+            -3.8034222196847125,
+            -1.0291553214708895
+          ]
+        }
+      ],
+      "comparison": {
+        "rows": 138868,
+        "objects": 66,
+        "dates": 23,
+        "max_target_delta": 0,
+        "max_weight_delta": 0
+      },
+      "lint_fix": "Import formatting only; recheck pending"
     }
   ],
   "backlog": [
-    "P0 V29.6: verify fixed replay CI, exact same population and tolerance against pinned V24.1; resolve discrepancies rather than retune.",
-    "P1: verify geographic survey margins independently, then resume ex-ante source acquisition and research on local contrasts.",
-    "P2: assess actual source publication vintages and OS-level isolation. No final test without authorization."
+    "P0: confirm repository checks following import-only repair; fixed replay succeeded, no new selection.",
+    "P1 V30.1: independently certify geographic survey margins and publication cutoffs against original charts; report exact matched objects, discrepancy and missingness, separate language/settlement, no tuning on development errors.",
+    "P1: acquire new pre-vote information for local contrasts and uncovered dates; preregister matched ablation and nested chronology before fitting.",
+    "P2: independent historical vintages and OS-level isolation; no final test without authorization."
   ]
 }

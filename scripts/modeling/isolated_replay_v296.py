@@ -24,7 +24,14 @@ from scripts.modeling.replay_supplement_v294 import scoring_ballots
 from scripts.modeling.robust_v241 import scaled_heads
 from scripts.modeling.semantic_poll_comparison_v4 import paired_date_bootstrap, sha
 from scripts.modeling.semantic_training_v5 import PLAN, prepare_data
-from scripts.modeling.spatial_margins_v81 import CROSSWALK, REGIONS, latest_settlement, load_regional, load_settlement, regional_target
+from scripts.modeling.spatial_margins_v81 import (
+    CROSSWALK,
+    REGIONS,
+    latest_settlement,
+    load_regional,
+    load_settlement,
+    regional_target,
+)
 from scripts.modeling.temporal_drift_v6 import recency_weights
 
 METRICS = ("mae_pp", "centered_mae_pp", "national_mae_pp", "canton_mae_pp")
