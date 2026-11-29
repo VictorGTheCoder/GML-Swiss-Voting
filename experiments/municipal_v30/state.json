@@ -283,15 +283,97 @@
       "new_fits": 0,
       "new_scores": 0,
       "local_download": "DNS error curl 6"
+    },
+    {
+      "version": "V30.4b",
+      "status": "remaining_legal_reference_disambiguated_metadata_only",
+      "inspected_commit": "4bc3c06f6b134654e82cddc11a34dd2e19f3e72e",
+      "prior_manifest_blob": "4586a1e3d2891ee3914b19ddfa6d81d8ace21f14",
+      "source": {
+        "url": "https://www.parlament.ch/centers/documents/fr/ed-pa-verhandlungen-2015-hs-1-f.pdf",
+        "publication_context": "Résumé des délibérations, session d'automne 2015, première partie",
+        "printed_page": 79,
+        "physical_page": 79,
+        "affair": "15.021",
+        "reference": "FF 2015 6513",
+        "final_act_date": "2015-09-25",
+        "earlier_message_date": "2015-02-18",
+        "visual_confirmation": true
+      },
+      "vote_date": "2016-02-28",
+      "candidates": [
+        {
+          "act": "https://fedlex.data.admin.ch/eli/fga/2015/493",
+          "document_date": "2015-02-18",
+          "publication_date": "2015-03-24",
+          "sha256": "5146ce7705f64970a94320739917404405b8c6206f79eb3da8d1efc0e6925190",
+          "decision": "excluded_by_final_act_date"
+        },
+        {
+          "act": "https://fedlex.data.admin.ch/eli/fga/2015/494",
+          "document_date": "2015-02-18",
+          "publication_date": "2015-03-24",
+          "sha256": "965478aaff333fe0f67191a3d0e18a15c1dc96f2cdebeecd7b988b8683114074",
+          "decision": "excluded_by_final_act_date"
+        },
+        {
+          "act": "https://fedlex.data.admin.ch/eli/fga/2015/1695",
+          "document_date": "2015-09-25",
+          "publication_date": "2015-10-06",
+          "sha256": "c9092167b40db22fbf3da28f1b6def26d9625057d0f5cf4a7cb96d930726e28a",
+          "decision": "unique_final_act_candidate_not_admitted"
+        }
+      ],
+      "unique_references_before": 11,
+      "unique_references_after": 12,
+      "pdf_identity_verified": false,
+      "training_coverage": 0,
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "tests": {
+        "pinned_manifest": true,
+        "unique_reference": true,
+        "three_prior_candidates": true,
+        "unique_final_act_date": true,
+        "final_act_published_pre_vote": true,
+        "excluded_two_earlier_proposals": true,
+        "all_references_unique_after_filter": true
+      },
+      "ci_previous": {
+        "run": 46271161737,
+        "conclusion": "success"
+      },
+      "workflow_v304a": {
+        "status": "not_observable",
+        "reason": "connector lists pull_request only; direct Actions page failed; Desktop Commander monthly limit; do not rerun duplicate"
+      },
+      "prospective": {
+        "status": "frozen_capture_unchanged",
+        "historical_baseline_artifact_search": [
+          {
+            "run": 45184663188,
+            "artifacts": 0
+          },
+          {
+            "run": 45182557773,
+            "artifacts": 0
+          }
+        ],
+        "baseline": "not recovered",
+        "reserved_targets_opened": false
+      },
+      "evidence_blob": "4d7937cc044903f58e26d42a12c38ab378836d7f"
     }
   ],
   "backlog": [
-    "P1 V30.4a: verify geometric footer experiment artifact and mirrored FF 2015 2487; inspect actual identity and legal scope, do not admit merely because footer matches. If no useful result, suspend Fedlex again; no repeat of SPARQL.",
+    "P1 V30.4a: vérifier l'artefact existant du workflow push dès accès disponible, ne pas relancer. V30.4b: 12/12 références à candidat unique après date de l'acte final, identité PDF et portée toujours non certifiées. Suspendre toute nouvelle requête Fedlex indistincte; pas de couverture train sur ce pilote.",
     "P0: preserve V2 capture and reconstruct frozen baseline/weights without reserved target access; separate authorized prospective scoring; no promotion.",
     "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
     "P1 V30.3a: 11 explicit partial geographic values on 4 objects / 2 dates J-11; 0 complete five-category waves; stop repeating failed APS chart retrieval. Only resume on genuinely new access path.",
     "P1: shift next passage to official historical documentary coverage and older training objects; V12 gaps, target-blind roster; no repeated downloads without new proof.",
     "P1: fixed matched ablation with/without admitted new source on full population and covered support; preserve reference.",
-    "P2: OS isolation and remaining vintage checks, proportional to impact."
+    "P2: OS isolation and remaining vintage checks, proportional to impact.",
+    "P0 V2: les runs 45184663188 et 45182557773 ne publient aucun artefact; rechercher le dataset/poids figés via un autre emplacement vérifiable, sans régénération ni cible réservée."
   ]
 }
