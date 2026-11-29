@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "v29_3_byte_gate_failed_diagnostic_pending",
+  "status": "v29_3_complete_v29_4_supplement_pending",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -194,7 +194,7 @@
     },
     {
       "version": "V29.3",
-      "status": "historical_byte_gate_failed",
+      "status": "completed_historical_byte_and_content_audit",
       "branch": "experiment/municipal-v293-source-snapshot-20261129",
       "objective": "Materialize only the five admitted source projections into a separate historical-only store; verify complete on-disk readback and pinned hashes; prepare from this store alone and compare the prepared parquet hash to V29.2.",
       "tests_defined": 3,
@@ -218,17 +218,44 @@
       },
       "results_path": "reports/experiments/v29_campaign/V29.3-initial-audit.json",
       "retry": {
-        "status": "implemented_pending_ci",
+        "status": "success",
         "tests_defined": 5,
         "hypothesis": "Distinguish cross-run serialization differences from actual logical differences using same-environment filtered direct control and exact per-column readback; historical byte gate remains explicit.",
         "new_fits": 0,
-        "new_scores": 0
+        "new_scores": 0,
+        "evidence": {
+          "run": 46204152053,
+          "job": 141162853207,
+          "tests_passed": 5,
+          "artifact": 15287161152,
+          "artifact_digest": "sha256:40c466248e22a2b9f799f44c742f44162a602e513ad425679dea62b4a8ba2a38",
+          "ci_run": 46204152073,
+          "ci_success": 3,
+          "commit": "111fa02282691bb6bdf69af9dab928a6f4d497d6"
+        },
+        "results_path": "reports/experiments/v29_campaign/V29.3-r1-results.json",
+        "historical_byte_gate_passed": true,
+        "columns_checked": 113
       }
+    },
+    {
+      "version": "V29.4",
+      "status": "implemented_pending_ci",
+      "objective": "Audit supplemental inputs for isolated replay: procedure and typology projections, scoring-only historical OFS without unused turnout counts; exact overlap with five pinned source snapshots.",
+      "tests_defined": 3,
+      "new_fits": 0,
+      "new_scores": 0,
+      "limitations": [
+        "Not full replay or OS isolation",
+        "Poll and semantic auxiliary files not yet routed",
+        "Retrospective source vintages remain unverified"
+      ]
     }
   ],
   "backlog": [
-    "P0 V29.3 r1: original pinned byte digest failed; inspect same-run exact comparison, direct and snapshot bytes versus historical pin; do not mark original gate passed unless hash matches. Integrate isolated sources only after logical comparison and population checks; separately resolve historical digest and OS isolation.",
+    "P0 V29.4: verify supplemental snapshots and exact overlaps; then explicitly route all auxiliary paths and run a single fixed replay from isolated inputs, no model changes.",
     "P1: resume pre-vote source verification, particularly geographic margins; prior national corroboration incomplete.",
-    "P2: local contrasts remain bottleneck; inspect previously tested local families and select independent information source rather than more national head tuning."
+    "P2: local contrasts remain bottleneck; inspect previously tested local families and choose independent information source instead of national head tuning.",
+    "P3: OS-level isolation for training process, separate from physical file-store boundary."
   ]
 }

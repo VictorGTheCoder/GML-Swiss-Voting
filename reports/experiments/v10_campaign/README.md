@@ -162,3 +162,5 @@ Meilleur minimum descriptif V24.1 : 6,950427808889042 pp; V25.1a mesurée sans n
 [V29.2 : cloisonnement vérifié sur la population historique, V29.3 : magasin de sources séparé](../v29_campaign/README.md). Meilleur exploratoire V24.1 : 6,9504 pp, non certifié. Aucun nouveau score.
 
 - V29.3 (29.11.2026) : cinq projections historiques relues et conformes, mais identité binaire du parquet préparé non établie. Diagnostic r1 de comparaison logique exhaustive dans le même environnement ; [journal V29](../v29_campaign/README.md#v293--incident-de-reproductibilité-29-novembre-2026). Aucun nouveau score.
+
+[V29.3 r1 clôturée](../v29_campaign/V29.3-r1-results.json) : trois empreintes identiques à V29.2, 113 colonnes / 759706 lignes exactement concordantes, 5 tests et CI 3/3. V29.4 : projections auxiliaires du replay et scoring depuis le magasin isolé implémentés, validation en attente. Aucun nouveau score, V24.1 inchangée.
