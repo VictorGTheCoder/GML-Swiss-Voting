@@ -1,0 +1,38 @@
+name: V30.5g bounded legal expansion
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - .github/workflows/municipal-v305g-legal-expansion.yml
+      - experiments/municipal_v30/acquire_legal_expansion_v305g.py
+permissions:
+  contents: read
+concurrency:
+  group: v305g-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  candidates:
+    if: github.event.pull_request.number == 96
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: One-shot gate
+        id: gate
+        run: |
+          if [ "$(git log -1 --format=%s)" = "V30.5g: launch seven new legal document acquisitions" ]; then
+            echo 'run=true' >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.gate.outputs.run == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-deu
+      - if: steps.gate.outputs.run == 'true'
+        run: python3 experiments/municipal_v30/acquire_legal_expansion_v305g.py
+      - uses: actions/upload-artifact@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          name: v305g-legal-expansion-candidates
+          path: artifacts/v305g/
+          if-no-files-found: error
