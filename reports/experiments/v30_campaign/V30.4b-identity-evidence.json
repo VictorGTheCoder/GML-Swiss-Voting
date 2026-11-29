@@ -1,0 +1,80 @@
+{
+  "version": "V30.4b",
+  "status": "remaining_legal_reference_disambiguated_metadata_only",
+  "inspected_commit": "4bc3c06f6b134654e82cddc11a34dd2e19f3e72e",
+  "prior_manifest_blob": "4586a1e3d2891ee3914b19ddfa6d81d8ace21f14",
+  "source": {
+    "url": "https://www.parlament.ch/centers/documents/fr/ed-pa-verhandlungen-2015-hs-1-f.pdf",
+    "publication_context": "Résumé des délibérations, session d'automne 2015, première partie",
+    "printed_page": 79,
+    "physical_page": 79,
+    "affair": "15.021",
+    "reference": "FF 2015 6513",
+    "final_act_date": "2015-09-25",
+    "earlier_message_date": "2015-02-18",
+    "visual_confirmation": true
+  },
+  "vote_date": "2016-02-28",
+  "candidates": [
+    {
+      "act": "https://fedlex.data.admin.ch/eli/fga/2015/493",
+      "document_date": "2015-02-18",
+      "publication_date": "2015-03-24",
+      "sha256": "5146ce7705f64970a94320739917404405b8c6206f79eb3da8d1efc0e6925190",
+      "decision": "excluded_by_final_act_date"
+    },
+    {
+      "act": "https://fedlex.data.admin.ch/eli/fga/2015/494",
+      "document_date": "2015-02-18",
+      "publication_date": "2015-03-24",
+      "sha256": "965478aaff333fe0f67191a3d0e18a15c1dc96f2cdebeecd7b988b8683114074",
+      "decision": "excluded_by_final_act_date"
+    },
+    {
+      "act": "https://fedlex.data.admin.ch/eli/fga/2015/1695",
+      "document_date": "2015-09-25",
+      "publication_date": "2015-10-06",
+      "sha256": "c9092167b40db22fbf3da28f1b6def26d9625057d0f5cf4a7cb96d930726e28a",
+      "decision": "unique_final_act_candidate_not_admitted"
+    }
+  ],
+  "unique_references_before": 11,
+  "unique_references_after": 12,
+  "pdf_identity_verified": false,
+  "training_coverage": 0,
+  "admitted_rows": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "tests": {
+    "pinned_manifest": true,
+    "unique_reference": true,
+    "three_prior_candidates": true,
+    "unique_final_act_date": true,
+    "final_act_published_pre_vote": true,
+    "excluded_two_earlier_proposals": true,
+    "all_references_unique_after_filter": true
+  },
+  "ci_previous": {
+    "run": 46271161737,
+    "conclusion": "success"
+  },
+  "workflow_v304a": {
+    "status": "not_observable",
+    "reason": "connector lists pull_request only; direct Actions page failed; Desktop Commander monthly limit; do not rerun duplicate"
+  },
+  "prospective": {
+    "status": "frozen_capture_unchanged",
+    "historical_baseline_artifact_search": [
+      {
+        "run": 45184663188,
+        "artifacts": 0
+      },
+      {
+        "run": 45182557773,
+        "artifacts": 0
+      }
+    ],
+    "baseline": "not recovered",
+    "reserved_targets_opened": false
+  }
+}
