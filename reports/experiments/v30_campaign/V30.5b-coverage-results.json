@@ -1,0 +1,126 @@
+{
+  "version": "V30.5b",
+  "status": "verified_historical_roster_and_matched_page_gap",
+  "inspected_commit": "382fc86821e8a40495b2739df46a82bdcd612eea",
+  "script_commit": "b63e1d3a78ea82a72fff38e26e74394e1f902a50",
+  "artifacts": [
+    {
+      "run": 46231617702,
+      "id": 15298455821,
+      "sha256": "92af3a8fa72aacd6458917e1d7c2378fbc795b835dec033d1e73239b8f2aed69"
+    },
+    {
+      "run": 45367633898,
+      "id": 14906199977,
+      "sha256": "58e2b80b46763d3cbc0adb944585a9d8efe6ced5e13d4ed7e84a31cbc5fad494"
+    }
+  ],
+  "roster_sha256": "bca1429bc69cedf3fc4d759ce33d8a97be200bf26745e2c0df3a8c5f2fb93cb4",
+  "matches_sha256": "0dbc9f4cf1dc819244e6b6c34a48e5eebfb901148aa095451fc8b2df85890fad",
+  "text_corpus_sha256": "f9458deb8bba815f1b7ecd7b620bb43559ae874a31733a11bdec7d4ae711f487",
+  "objects": 306,
+  "matched": 217,
+  "periods": [
+    {
+      "start": "1990-01-01",
+      "end": "2015-12-31",
+      "objects": 240,
+      "dates": 79,
+      "matched": 158,
+      "missing": 82,
+      "missing_dates": 32
+    },
+    {
+      "start": "2016-01-01",
+      "end": "2018-12-31",
+      "objects": 30,
+      "dates": 11,
+      "matched": 25,
+      "missing": 5,
+      "missing_dates": 3
+    },
+    {
+      "start": "2019-01-01",
+      "end": "2020-12-31",
+      "objects": 12,
+      "dates": 5,
+      "matched": 11,
+      "missing": 1,
+      "missing_dates": 1
+    },
+    {
+      "start": "2021-01-01",
+      "end": "2022-12-31",
+      "objects": 24,
+      "dates": 7,
+      "matched": 23,
+      "missing": 1,
+      "missing_dates": 1
+    }
+  ],
+  "pilot": [
+    {
+      "vote_id": "3650",
+      "vote_date": "1990-09-23",
+      "usable_summary": false
+    },
+    {
+      "vote_id": "3660",
+      "vote_date": "1990-09-23",
+      "usable_summary": false
+    },
+    {
+      "vote_id": "3670",
+      "vote_date": "1990-09-23",
+      "usable_summary": false
+    },
+    {
+      "vote_id": "3680",
+      "vote_date": "1990-09-23",
+      "usable_summary": false
+    },
+    {
+      "vote_id": "3690",
+      "vote_date": "1991-03-03",
+      "usable_summary": false
+    },
+    {
+      "vote_id": "3700",
+      "vote_date": "1991-03-03",
+      "usable_summary": false
+    },
+    {
+      "vote_id": "3710",
+      "vote_date": "1991-06-02",
+      "usable_summary": false
+    },
+    {
+      "vote_id": "3720",
+      "vote_date": "1991-06-02",
+      "usable_summary": false
+    }
+  ],
+  "tests": {
+    "real_artifact_audit": "passed",
+    "swapped_zip_digest_rejection": "passed"
+  },
+  "rights": {
+    "scope": "Text of laws and official enactments excluded from copyright under LDA art. 5(1)(a); no assumption about rights in digitized files, archive notice or access conditions",
+    "statute": "https://www.droit-bilingue.ch/fr-en/2/23/231.1-5-8.html",
+    "ipi": "https://www.ige.ch/en/intellectual-property/all-ip-rights-at-a-glance/copyright",
+    "archives": "https://www.bar.admin.ch/en/official-publications-and-other-digitised-documents"
+  },
+  "blockers": [
+    "Direct Swissvotes PDF download local DNS curl 6; no new PDF hash",
+    "Parquet engine unavailable locally; no document_text/title_text content equality claimed; page support only"
+  ],
+  "new_admissions": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false,
+  "best_exploratory_mae_pp": 6.950427808889042,
+  "prior_ci": {
+    "run": 46282236258,
+    "conclusion": "success"
+  }
+}
