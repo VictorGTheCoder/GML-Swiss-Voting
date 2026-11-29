@@ -555,13 +555,20 @@
         "max_target_delta": 0,
         "max_weight_delta": 0
       },
-      "lint_fix": "Import formatting only; recheck pending"
+      "lint_fix": "Corrective CI and fixed replay both successful",
+      "recheck": {
+        "commit": "c6c7616c942c3a9d3381dd7d4fb197f2cabdf3a1",
+        "ci_run": 46236137705,
+        "ci_success": 3,
+        "replay_run": 46236137680,
+        "replay_artifact": 15300610556
+      }
     }
   ],
   "backlog": [
-    "P0: confirm repository checks following import-only repair; fixed replay succeeded, no new selection.",
-    "P1 V30.1: independently certify geographic survey margins and publication cutoffs against original charts; report exact matched objects, discrepancy and missingness, separate language/settlement, no tuning on development errors.",
+    "P1 V30.1: March 2021 pilot corroborated; see V30 state, extend settlement and historical dates",
     "P1: acquire new pre-vote information for local contrasts and uncovered dates; preregister matched ablation and nested chronology before fitting.",
     "P2: independent historical vintages and OS-level isolation; no final test without authorization."
-  ]
+  ],
+  "next_campaign": "experiments/municipal_v30/state.json"
 }
