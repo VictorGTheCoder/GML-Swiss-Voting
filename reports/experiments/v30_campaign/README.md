@@ -94,3 +94,30 @@ Les huit identifiants V30.5a, convertis sans arrondi (365.00→3650, etc.), appa
 | Corpus V10.8 | 217/306 correspondances attestées par deux artefacts hachés ; 158/240 train, 59/66 validation ; preuve temporelle individuelle non acquise. | Conserver inchangé. Contrôle apparié texte légal vs titre, puis ajout au corpus gelé, à couverture constante, uniquement si acquisition et admission suffisantes. |
 
 P0 V2 inchangé, pas de cible réservée ouverte ni scoring ; V30.2/3a toujours suspendues. Meilleur score exploratoire V24.1 6,950427808889042 pp, replay 6,950427808889041. Aucune modification de main, fusion, promotion ou test final.
+
+
+## V30.5c–d — Acquisition binaire débloquée et résultat métier vérifié (29.11.2026)
+
+V30.5c : [run 46292775441](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46292775441), 8 redirections HTTP 302 rejetées sur 8 demandes, 0 PDF. V30.5d : [commit c48d2be](https://github.com/VictorGTheCoder/GML-Swiss-Voting/commit/c48d2be3da15bf57cb94d3c3c33c417cd5131327), restriction des redirections aux pièces jointes HTTPS Swissvotes et contrôle de référence d'archive avec espaces. [Run 46292917642](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46292917642), job 141440340224 : 9 autocontrôles, acquisition et upload réussis ; CI générale [46292917769](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46292917769) réussie. [Artefact métier 15323131248](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46292917642/artifacts/15323131248) téléchargé et SHA256 ZIP recalculé conforme : d3ec8fa5a2550a9d2b83ff30b3d7efe7153415e411eb69ff8d6f487420ca7f85. SHA256 de manifest.json : f274de4333c298d2d02233a1cc2a97dc97ea551a8469d9440f423d4dd7d1dd48. Le manifeste contient les empreintes PDF et texte de chaque page. Les octets PDF eux-mêmes n'ont pas été exportés.
+
+| Objet Swissvotes | SHA256 PDF mesuré par le runner | Pages légales | Contrôle mécanique |
+|---|---|---:|---|
+| 365.00 | 7d5e026108722a4a33b421c5a03b31d4a734004358dc93524d52f6e04018d6c4 | 1 | oui |
+| 366.00 | 997104a4e721b365f9826e96d6227b325ea44fcb5a8982aec4370549aa83be2d | 1 | oui |
+| 367.00 | 6e5466c9284da445586851ed02f463a823ae6b98c83e629b48a5f98d6039b9b1 | 1 | oui |
+| 368.00 | 5e04eb90d5208489d65afe0b7331e6e1a25c32f2f9016b86a008f0b5b40b868d | 7 | non : 28 mots page 949 |
+| 369.00 | 6ccd1577b7c729bf444e6d899426ccf3ec09cc56d14010bde1bca54221435a08 | 1 | oui |
+| 370.00 | e9b4d02f3d679b1bab7378baaf89e6a7fbd31c6086f7f43c04706eae7e36bd02 | 2 | oui |
+| 371.00 | 9f30e3c88324791869c48d6de17f66f0757c873e6de82c53c6abfc0d53d086d6 | 6 | oui |
+| 372.00 | 9a147c347549f18d62704b0536d7b2666e096a6e872cf95aebf87aa3eb294062 | 4 | non : 27 mots page 562 |
+
+**8/8 PDF téléchargés et extraits, 8/8 références d'archive corroborées, 23/23 numéros de page corroborés, 21/23 pages au seuil de 30 mots, 6/8 actes passent tous les contrôles mécaniques.** Sur les deux exceptions, inspection visuelle indépendante du rendu actuel : [368.00 page physique 7, imprimée 949](https://swissvotes.ch/vote/368.00/abstimmungstext-de.pdf#page=7) et [372.00 page physique 4, imprimée 562](https://swissvotes.ch/vote/372.00/abstimmungstext-de.pdf#page=4). Les deux pages sont des clôtures avec signatures parlementaires, date de publication, échéance référendaire, référence et numéro ; pas de dispositions normatives nouvelles. Les dates de publication lues sont respectivement 17.10.1989 et 16.10.1990. Le seuil uniforme de 30 mots provoque donc vraisemblablement deux faux négatifs de densité. Ne pas modifier rétroactivement le résultat 6/8, ne pas abaisser globalement le seuil ; prévoir une exception explicite limitée aux pages terminales de clôture vérifiées. Le rendu actuel ne démontre pas l'identité binaire avec le runner ; relecture sur octets épinglés requise pour admission.
+
+### Carte des sources et backlog — décision
+| Source | Couverture / coût / redondance | Décision |
+|---|---|---|
+| Swissvotes / AFS, actes allemands historiques | 8/8 objets du train initial sans page V10.8, 3 dates, 23 pages. Accès runner désormais démontré, OCR nécessaire pour 2 pages terminales seulement ; recouvrement sémantique avec titres non mesuré. | 0 admission à ce stade. Prochaine étape : produire texte légal exploitable sur PDF à SHA256 épinglé, conserver provenance, vérifier portée du oui et intégrité OCR, distinguer pages normatives et clôture, ne pas redistribuer les scans. Étendre ensuite aux 82 lacunes train et 7 validation selon roster historique, sans choisir sur erreurs ; ablation préspécifiée à couverture constante. |
+| V30.2 / 3a | Pas de nouvelle preuve de droits/édition | Suspendues ; ne pas répéter les audits. |
+| V2 prospectif | Aucun accès cible ni changement de capture | P0 parallèle : références historiques et poids figés manquants ; autorisation distincte avant ouverture. |
+
+Pas de nouveau fit, score ni promotion. V24.1 reste à 6,950427808889042 pp (replay V29.6 6,950427808889041), descriptif sur dates réutilisées. Les dix étapes V10 restent terminées selon state.json. La couverture potentielle 166/240 du train n'est pas une couverture admise : le texte extrait n'est pas encore conservé en corpus. Aucun changement aux comparateurs, à main ou aux cibles réservées.
