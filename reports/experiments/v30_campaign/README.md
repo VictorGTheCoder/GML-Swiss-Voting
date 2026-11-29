@@ -163,3 +163,18 @@ Les deux pages de clôture ont été exclues avec les empreintes prévues ; les 
 | V2 prospectif | Aucun accès cible ni modification de capture ; références et poids encore manquants ; disponibilité définitive non vérifiée. |
 
 Prochaine priorité : élargissement effectif de la collecte au roster restant, puis admission et ablation à couverture constante préspécifiée, plutôt qu'un nouvel audit des huit mêmes PDF. Aucun nouveau fit, score, admission ou promotion. Meilleur exploratoire V24.1 6,950427808889042 pp, replay V29.6 6,950427808889041, comparateurs inchangés. Aucun résultat 2023+, test final ou fusion.
+
+## V30.5g — Extension effective des références d'archives (29.11.2026)
+
+Head de #96 vérifié à 0a5abf16bce50dc6824fc69ea5c263331bac856d avant écriture ; #95 et #94 toujours ouverts. Les trois jobs de la CI 46309527382 sont réussis. Les workflows V30.5d/e du même head sont terminés ; aucun rerun des huit PDF du pilote.
+
+Sur les 14 nouvelles demandes historiques ciblées dans le roster V30.5f, 7 PDF d'actes originaux ont été ouverts et leurs première page et notice AFS finale inspectées visuellement : 360, 364, 373, 382, 389, 393, 399. Jointure exacte aux lacunes du train, 6 nouvelles dates, 71 pages légales (dont 49 pour 364), publications antérieures au vote, références AFS uniques. Les sept autres URL étaient inaccessibles au lecteur web (absence de document non démontrée) ; voir [manifeste](V30.5g-expansion-candidates.json). Trois liens d'actes modernes de validation ont également répondu (5970, 6280, 6530), sans nouvelle admission ni réaudit approfondi de Fedlex. Aucun résultat électoral lu.
+
+| Source | Couverture / coût / redondance | Décision |
+|---|---|---|
+| Swissvotes / AFS | 8 textes pilotes vérifiés + 7 nouvelles références sur 6 dates distinctes, dont 71 pages à acquérir ; potentiel 173/240 train si tous les 15 textes sont admis (72,1 %), contre 158/240 existants. | Candidats uniquement, textes binaires non encore acquis pour les sept nouveaux. Réutiliser l'extracteur existant, conserver les échecs de pagination/densité en quarantaine, aucune exception automatique. Vérifier portée, droits, qualité et redondance avant ablation. |
+| Autres lacunes | 67 train hors des 7 nouvelles références et 7 validation ; 7 URL inaccessibles au lecteur web parmi les demandes ci-dessus. | Priorité à d'autres dates et à l'acquisition par runner des URL manquantes, sans boucles de requêtes identiques ; validation moderne : confronter aux références V30.4 avant nouveau téléchargement. |
+| V30.2 / 3a | Aucun élément nouveau | Suspendues. |
+| V2 | Aucun accès à une cible réservée ; capture non modifiée. | Références et poids historiques encore manquants ; disponibilité définitive non vérifiée. |
+
+[Programme](../../../experiments/municipal_v30/acquire_legal_expansion_v305g.py) : acquisition bornée des sept nouveaux PDF via les mêmes restrictions de redirection ; contrôle du roster, date de publication dans la notice, nombre de pages et référence AFS ; empreintes PDF et textuelles, export candidat uniquement, y compris signalement des pages insuffisantes. Aucun texte de notice exporté au corpus. Résultat du workflow one-shot à vérifier sur artefact, pas de score ni admission. Prochaine priorité : lire le résultat réel et élargir par date les références, puis admission et ablation appariée à couverture égale. Meilleur score exploratoire inchangé 6,950427808889042 pp ; replay 6,950427808889041. Aucun fit, test final, accès 2023+, promotion ou fusion.
