@@ -121,3 +121,16 @@ V30.5c : [run 46292775441](https://github.com/VictorGTheCoder/GML-Swiss-Voting/a
 | V2 prospectif | Aucun accès cible ni changement de capture | P0 parallèle : références historiques et poids figés manquants ; autorisation distincte avant ouverture. |
 
 Pas de nouveau fit, score ni promotion. V24.1 reste à 6,950427808889042 pp (replay V29.6 6,950427808889041), descriptif sur dates réutilisées. Les dix étapes V10 restent terminées selon state.json. La couverture potentielle 166/240 du train n'est pas une couverture admise : le texte extrait n'est pas encore conservé en corpus. Aucun changement aux comparateurs, à main ou aux cibles réservées.
+
+
+## V30.5e — Matérialisation des textes candidats sur octets épinglés (29.11.2026)
+
+Le ZIP V30.5d (15323131248) et son manifeste ont été relus avec les SHA256 publiés ; le ZIP V29.6 (15298455821) et son roster sont également conformes aux empreintes publiées. Les 89 lacunes documentaires historiques sont confirmées (82 train initial / 7 validation, 32 / 5 dates), dont 8 déjà téléchargées sans export textuel. La nouvelle exécution est justifiée par ce changement de sortie : produire une table candidate de textes légaux allemands, sans PDF, sans notice d'archive, sans cibles et sans admission automatique. Les huit empreintes PDF mesurées sont épinglées ; chaque fichier changé est rejeté. Les deux pages terminales 949 et 562 ne sont exclues que si leur SHA256 textuel reproduit exactement V30.5d et que leur position terminale est vérifiée. Le seuil de 30 mots reste inchangé pour toute autre page. Le programme exporte des textes candidats et un manifeste par objet (identité, dates, source, hash, méthode, couverture) ; dix contrôles ciblés prévus. Les droits concernent le texte des actes officiels, pas la redistribution des scans ; pas d'admission sans contrôle manuel de portée et qualité.
+
+| Source | Couverture / coût / décision |
+|---|---|
+| Swissvotes / AFS | 8 objets / 3 dates initiales, 23 pages, 21 pages potentiellement conservées ; re-téléchargement unique des 8 PDF nécessaire car l'artefact précédent ne contenait que des empreintes. Aucun autre objet demandé. Candidats seulement. |
+| V30.2 / 3a | Suspendues faute de preuve nouvelle. |
+| V2 | Aucun accès aux cibles réservées ; capture inchangée. |
+
+[Programme](../../../experiments/municipal_v30/extract_legal_text_v305e.py) et [workflow one-shot](../../../.github/workflows/municipal-v305e-legal-text.yml). Résultat métier et tests CI à vérifier, aucun score ou document admis à la rédaction. CI générale du parent 46298220974 réussie ; le workflow V30.5d 46298220957 n'a produit aucun artefact (gate de non-répétition). Prochaine étape : vérifier la table candidate, puis élargir la collecte aux 81 autres lacunes, avec identités exactes et dates de publication, avant toute ablation ; ne pas réentraîner sur 8 objets isolés sans hypothèse de couverture. Meilleur comparable inchangé 6,950427808889042 pp.
