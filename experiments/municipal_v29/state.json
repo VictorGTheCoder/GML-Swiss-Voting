@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "v29_5b_annotation_gate_passed_artifacts_pending",
+  "status": "v29_5c_auxiliary_store_implemented_validation_pending",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -374,11 +374,52 @@
           "Artifact inputs and settlement pending"
         ],
         "results_path": "reports/experiments/v29_campaign/V29.5b-semantic-boundary.json"
+      },
+      "v295c": {
+        "status": "implemented_pending_ci",
+        "parent": "9f787363ac98b8193e286ce68238c99c6c9d0adf",
+        "branch": "experiment/municipal-v295-auxiliary-store-20261129",
+        "previous_workflows": [
+          46223249605,
+          46223249657,
+          46223249864
+        ],
+        "pinned_artifacts": [
+          {
+            "run": 45367633898,
+            "id": 14906199977,
+            "name": "v1089-acquisition-text"
+          },
+          {
+            "run": 45292731014,
+            "id": 14873834489,
+            "name": "poll-acquisition-v81"
+          },
+          {
+            "run": 45293115635,
+            "id": 14875157414,
+            "name": "national-fusion-v81"
+          },
+          {
+            "run": 46060624437,
+            "id": 15228766542,
+            "name": "v241-robust-heads"
+          }
+        ],
+        "tests_defined": 7,
+        "tracked_tests_to_reexecute": 17,
+        "new_fits": 0,
+        "new_scores": 0,
+        "limitations": [
+          "Manifest hashes and API digest metadata, not independent archive hash computation",
+          "Full routing and replay not implemented",
+          "No independent source vintage certification"
+        ]
       }
     }
   ],
   "backlog": [
-    "P0 V29.5c: materialize settlement acquisition, corpus, fusion and frozen historical comparison with pinned manifests; explicitly route contexts and scoring; execute V29.5a/b CLI disk readback and one fixed V24.1 replay only after gates, no model changes.",
+    "P0 V29.5c: verify new audit CI, inspect actual manifests and disk readback; if successful route all admitted files explicitly and execute one fixed V24.1 replay. Do not rerun admission unnecessarily.",
     "P1: resume pre-vote source verification, particularly geographic margins; prior national corroboration incomplete.",
     "P2: local contrasts remain bottleneck; inspect previously tested local families and choose independent information source instead of national head tuning.",
     "P3: OS-level isolation for training process, separate from physical file-store boundary."
