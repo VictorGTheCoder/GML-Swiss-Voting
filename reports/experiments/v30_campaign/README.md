@@ -134,3 +134,32 @@ Le ZIP V30.5d (15323131248) et son manifeste ont été relus avec les SHA256 pub
 | V2 | Aucun accès aux cibles réservées ; capture inchangée. |
 
 [Programme](../../../experiments/municipal_v30/extract_legal_text_v305e.py) et [workflow one-shot](../../../.github/workflows/municipal-v305e-legal-text.yml). Résultat métier et tests CI à vérifier, aucun score ou document admis à la rédaction. CI générale du parent 46298220974 réussie ; le workflow V30.5d 46298220957 n'a produit aucun artefact (gate de non-répétition). Prochaine étape : vérifier la table candidate, puis élargir la collecte aux 81 autres lacunes, avec identités exactes et dates de publication, avant toute ablation ; ne pas réentraîner sur 8 objets isolés sans hypothèse de couverture. Meilleur comparable inchangé 6,950427808889042 pp.
+
+
+## V30.5f — Corpus pilote effectivement matérialisé et relu (29.11.2026)
+
+[Run V30.5e 46304087737](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46304087737), job 141475368040 réussi ; [artefact 15327117800](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46304087737/artifacts/15327117800) téléchargé, SHA256 ZIP recalculé et concordant avec l'API. Le ZIP contient uniquement manifest.json et candidate_legal_text.jsonl. Le SHA256 du corpus est 53238c3825f06a42d2458840cc08e35e353cd0e33a598ed03f7376474ec3bc53. Les huit textes existent, leurs empreintes individuelles et leurs nombres de mots sont recalculés, et leur jointure exacte au roster V29.6 épinglé est vérifiée. Le script [de readback](../../../experiments/municipal_v30/verify_v305f.py) a été exécuté sur les deux ZIP réels et rejette leur permutation. Dix autocontrôles du runner et les trois jobs de [CI générale 46304087757](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46304087757) ont réussi.
+
+| Objet | Mots (regex du programme) | Pages conservées |
+|---|---:|---:|
+| 365.00 | 190 | 1 |
+| 366.00 | 153 | 1 |
+| 367.00 | 182 | 1 |
+| 368.00 | 1212 | 6 |
+| 369.00 | 116 | 1 |
+| 370.00 | 349 | 2 |
+| 371.00 | 1266 | 6 |
+| 372.00 | 641 | 3 |
+| Total | 4109 | 21 |
+
+Les deux pages de clôture ont été exclues avec les empreintes prévues ; les textes restants présentent des imperfections de reconnaissance (p.ex. numéros d'articles) et conservent des signatures et notes sur certaines pages normatives. Les en-têtes correspondent aux actes attendus. Il ne s'agit pas encore d'une validation exhaustive de la portée juridique, de la qualité de transcription ou des conditions de redistribution. Les PDF eux-mêmes ne figurent pas dans l'artefact, leurs hashes sont ceux du runner. Pas d'admission automatique, ni de réextraction de ces huit textes. La couverture V10.8 admise n'est pas modifiée.
+
+### Carte des sources / backlog actualisé
+| Source | Couverture, coût, décision |
+|---|---|
+| Swissvotes / AFS | 8 textes allemands candidats sur 3 dates de train, 4 109 mots, 21 pages. Artefact haché et vérifié, expirant le 27.02.2027 selon API. Aucun scan redistribué. Vérifier portée/qualité et conditions d'usage avant admission, conserver manifeste et accès reproductible. |
+| Extension documentaire | Le [roster d'acquisition restant](V30.5f-readback-results.json) fixe les 81 autres objets : 74 train sur 29 dates, 7 validation sur 5 dates. Privilégier couverture de dates indépendantes, inclure les 7 lacunes de développement sans sélection par erreur, vérifier les identifiants fractionnaires au lieu de les arrondir. Collecte bornée par lots et conservation de candidats textuels pour éviter de nouveaux téléchargements. |
+| V30.2 / 3a | Suspendues sans nouvelle preuve. |
+| V2 prospectif | Aucun accès cible ni modification de capture ; références et poids encore manquants ; disponibilité définitive non vérifiée. |
+
+Prochaine priorité : élargissement effectif de la collecte au roster restant, puis admission et ablation à couverture constante préspécifiée, plutôt qu'un nouvel audit des huit mêmes PDF. Aucun nouveau fit, score, admission ou promotion. Meilleur exploratoire V24.1 6,950427808889042 pp, replay V29.6 6,950427808889041, comparateurs inchangés. Aucun résultat 2023+, test final ou fusion.
