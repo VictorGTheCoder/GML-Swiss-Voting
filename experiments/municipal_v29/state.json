@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "v29_3_complete_v29_4_supplement_pending",
+  "status": "v29_4_complete_v29_5_auxiliary_boundary_preflight",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -240,7 +240,7 @@
     },
     {
       "version": "V29.4",
-      "status": "implemented_pending_ci",
+      "status": "completed_supplement_audit",
       "objective": "Audit supplemental inputs for isolated replay: procedure and typology projections, scoring-only historical OFS without unused turnout counts; exact overlap with five pinned source snapshots.",
       "tests_defined": 3,
       "new_fits": 0,
@@ -249,11 +249,36 @@
         "Not full replay or OS isolation",
         "Poll and semantic auxiliary files not yet routed",
         "Retrospective source vintages remain unverified"
-      ]
+      ],
+      "evidence": {
+        "run": 46209523940,
+        "job": 141179835721,
+        "tests_passed": 3,
+        "artifact": 15288754465,
+        "artifact_digest": "sha256:034d1751e252b4359c10252e9790602e3442416992ffaa7667a571e27a1ca56d",
+        "ci_run": 46209523857,
+        "ci_success": 3,
+        "commit": "e16401ef420d42c10b6384ed0577f7d3a1fdfb18"
+      },
+      "results_path": "reports/experiments/v29_campaign/V29.4-results.json",
+      "procedure_rows": 680,
+      "typology_rows": 2110,
+      "scoring_rows": 642939,
+      "scoring_objects": 306,
+      "scoring_last_date": "2022-09-25",
+      "overlap_exact": true
+    },
+    {
+      "version": "V29.5",
+      "status": "dependency_preflight_complete_implementation_pending",
+      "objective": "Explicit historical auxiliary file routing and fixed replay only after input admission",
+      "new_fits": 0,
+      "new_scores": 0,
+      "inventory_path": "reports/experiments/v29_campaign/V29.5-dependency-preflight.json"
     }
   ],
   "backlog": [
-    "P0 V29.4: verify supplemental snapshots and exact overlaps; then explicitly route all auxiliary paths and run a single fixed replay from isolated inputs, no model changes.",
+    "P0 V29.5: implement auxiliary historical allowlist and explicit contexts routing; verify manifest hashes, matched dates/keys and unchanged historical poll values; then one fixed replay, no model changes.",
     "P1: resume pre-vote source verification, particularly geographic margins; prior national corroboration incomplete.",
     "P2: local contrasts remain bottleneck; inspect previously tested local families and choose independent information source instead of national head tuning.",
     "P3: OS-level isolation for training process, separate from physical file-store boundary."
