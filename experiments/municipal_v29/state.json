@@ -1,6 +1,6 @@
 {
   "campaign": "V29",
-  "status": "v29_5c_auxiliary_store_implemented_validation_pending",
+  "status": "v29_6_isolated_replay_implemented_pending_ci",
   "best_exploratory": {
     "version": "V24.1",
     "mae_pp": 6.950427808889042
@@ -270,7 +270,7 @@
     },
     {
       "version": "V29.5",
-      "status": "partial_tracked_csv_and_annotation_boundaries_verified",
+      "status": "completed_auxiliary_artifact_admission",
       "objective": "Explicit historical auxiliary file routing and fixed replay only after input admission",
       "new_fits": 0,
       "new_scores": 0,
@@ -376,7 +376,7 @@
         "results_path": "reports/experiments/v29_campaign/V29.5b-semantic-boundary.json"
       },
       "v295c": {
-        "status": "implemented_pending_ci",
+        "status": "success",
         "parent": "9f787363ac98b8193e286ce68238c99c6c9d0adf",
         "branch": "experiment/municipal-v295-auxiliary-store-20261129",
         "previous_workflows": [
@@ -414,14 +414,45 @@
           "Manifest hashes and API digest metadata, not independent archive hash computation",
           "Full routing and replay not implemented",
           "No independent source vintage certification"
-        ]
+        ],
+        "results_path": "reports/experiments/v29_campaign/V29.5c-results.json",
+        "evidence": {
+          "run": 46227514542,
+          "job": 141235778416,
+          "artifact": 15296497048,
+          "artifact_digest": "sha256:5e42d7dc07aea31a25fa94004c0b7efda6a4a68f988bcf1052be147ff57d161b",
+          "ci_run": 46227514459,
+          "ci_success": 3,
+          "tests_passed": 7,
+          "tracked_tests_passed": 17,
+          "commit": "2b871dc5a68df98490764d5fca8923bf71d748de"
+        },
+        "files_verified": 16,
+        "settlement_rows": 141,
+        "settlement_waves": 47,
+        "corpus_objects": 306
       }
+    },
+    {
+      "version": "V29.6",
+      "status": "implemented_pending_ci",
+      "objective": "Fixed V24.1 replay using only reconstructed, pinned historical source and auxiliary stores. Same model parameters, no new selection.",
+      "parent": "2b871dc5a68df98490764d5fca8923bf71d748de",
+      "branch": "experiment/municipal-v296-isolated-replay-20261129",
+      "tests_defined": 3,
+      "new_scores": 0,
+      "new_fits": 0,
+      "limitations": [
+        "Document evidence audit is not repeated; original document text is read from pinned corpus directly, equivalent to original_text variant",
+        "No OS-level access sandbox",
+        "Existing retrospective provenance caveats remain",
+        "Input reconstruction is necessary because previous audit published manifests only"
+      ]
     }
   ],
   "backlog": [
-    "P0 V29.5c: verify new audit CI, inspect actual manifests and disk readback; if successful route all admitted files explicitly and execute one fixed V24.1 replay. Do not rerun admission unnecessarily.",
-    "P1: resume pre-vote source verification, particularly geographic margins; prior national corroboration incomplete.",
-    "P2: local contrasts remain bottleneck; inspect previously tested local families and choose independent information source instead of national head tuning.",
-    "P3: OS-level isolation for training process, separate from physical file-store boundary."
+    "P0 V29.6: verify fixed replay CI, exact same population and tolerance against pinned V24.1; resolve discrepancies rather than retune.",
+    "P1: verify geographic survey margins independently, then resume ex-ante source acquisition and research on local contrasts.",
+    "P2: assess actual source publication vintages and OS-level isolation. No final test without authorization."
   ]
 }
