@@ -256,9 +256,37 @@
       "new_fits": 0,
       "new_scores": 0,
       "strict_forecast_ready": false
+    },
+    {
+      "version": "V30.4a",
+      "status": "independent_printed_reference_corroboration_network_recheck_pending",
+      "inspected_commit": "cf41afb99faf9bf98138f5eb0546b54978d7417c",
+      "prior_manifest_blob": "4586a1e3d2891ee3914b19ddfa6d81d8ace21f14",
+      "source": {
+        "url": "https://politchronik.swiss/references/827934/download?filename=FF%2C+2015%2C+p.+2487+ss._1051_20150320.pdf&inline=true&locale=fr",
+        "printed_page": 2487,
+        "physical_page": 1,
+        "document_date": "2015-03-20",
+        "vote_date": "2016-02-28",
+        "affair": "13.091",
+        "visually_verified": true,
+        "binary_identity_verified": false
+      },
+      "new_evidence": "The archived first page has a separate publication identifier and page number on the same footer baseline; the old layout line exact-equality check may falsely reject this layout. Geometric token check pre-specified; no claim about actual prior PDF extraction until CI.",
+      "objects_in_recheck": 12,
+      "pinned_pdfs": 14,
+      "new_mirrors": 1,
+      "synthetic_and_manifest_tests_passed": 10,
+      "script_commit": "8400ddb9c5aa66db1c9a6f26e12986f0e51ccb0a",
+      "workflow_commit": "cbb863e246685a560d169bb4e5a3a3736c0f7d49",
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "local_download": "DNS error curl 6"
     }
   ],
   "backlog": [
+    "P1 V30.4a: verify geometric footer experiment artifact and mirrored FF 2015 2487; inspect actual identity and legal scope, do not admit merely because footer matches. If no useful result, suspend Fedlex again; no repeat of SPARQL.",
     "P0: preserve V2 capture and reconstruct frozen baseline/weights without reserved target access; separate authorized prospective scoring; no promotion.",
     "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
     "P1 V30.3a: 11 explicit partial geographic values on 4 objects / 2 dates J-11; 0 complete five-category waves; stop repeating failed APS chart retrieval. Only resume on genuinely new access path.",
