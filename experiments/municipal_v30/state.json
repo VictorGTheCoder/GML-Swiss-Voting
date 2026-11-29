@@ -392,10 +392,36 @@
         "run": 46275989684,
         "conclusion": "success"
       }
+    },
+    {
+      "version": "V30.5b",
+      "status": "verified_train_and_validation_documentary_gap",
+      "inspected_commit": "382fc86821e8a40495b2739df46a82bdcd612eea",
+      "artifact": "reports/experiments/v30_campaign/V30.5b-coverage-results.json",
+      "result_commit": "bbc766156949f7a8e0f00fff1a90853e0931d63b",
+      "initial_train_objects": 240,
+      "initial_train_matched": 158,
+      "initial_train_missing": 82,
+      "initial_train_missing_dates": 32,
+      "validation_objects": 66,
+      "validation_matched": 59,
+      "validation_missing": 7,
+      "validation_missing_dates": 5,
+      "pilot_train_matched": 8,
+      "pilot_previously_uncovered": 8,
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "tests_passed": 2,
+      "prior_ci": {
+        "run": 46282236258,
+        "conclusion": "success"
+      },
+      "reserved_targets_opened": false
     }
   ],
   "backlog": [
-    "P1 V30.5a: eight original legal scans recovered visually on three 1990–91 dates via direct Swissvotes attachments; next check eligible historical roster, existing corpus overlap, bytes and legal-text reuse before admission; avoid 90.6 GB ADS full download. Scale only if joint coverage train/validation sufficient.",
+    "P1 V30.5b: verified 8/8 pilot objects in the 240-object initial train, all without matched brochure page. 82 train gaps on 32 dates; 7 validation gaps on 5 dates. Next: bounded binary/OCR acquisition on a runner with network, then comparable German legal text/title control with training-only fit; prioritize broad date coverage and 7 validation gaps, no admission from roster check. Art. 5 LDA official text exception documented; no assumption about attachment terms. No repeat local DNS downloads.",
     "P1 V30.4a: vérifier l'artefact existant du workflow push dès accès disponible, ne pas relancer. V30.4b: 12/12 références à candidat unique après date de l'acte final, identité PDF et portée toujours non certifiées. Suspendre toute nouvelle requête Fedlex indistincte; pas de couverture train sur ce pilote.",
     "P0: preserve V2 capture and reconstruct frozen baseline/weights without reserved target access; separate authorized prospective scoring; no promotion.",
     "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
