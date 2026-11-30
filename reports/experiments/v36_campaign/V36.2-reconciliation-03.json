@@ -8,7 +8,13 @@
     "recalculated_this_pass": true,
     "roster": 257,
     "plan_key_date_fnv64": "54e37f1038b179b9",
-    "plan_key_date_bytes": 4111
+    "plan_key_date_bytes": 4111,
+    "annotation_json_sha256": "78a3f10d18eff92bfca3d8f69f4cd790ab1b0f0f9d9cd4c22257bc1d3f25001f",
+    "archive_key_date_fnv64": "54e37f1038b179b9",
+    "archive_key_date_bytes": 4111,
+    "unique_pairs": 257,
+    "canonicalization": "lexicographic sort of vote_id|vote_date, LF join, no final LF, UTF-8, FNV-1a 64; prior reconciliation used a different fingerprint convention",
+    "fingerprint_match": true
   },
   "source_map": {
     "workflow_run": 46440304183,
@@ -50,7 +56,10 @@
     "shared_pdf_scope_not_rechecked": 4,
     "independent_review_completed": 0,
     "admitted": 0,
-    "prior_104_pending": 104
+    "prior_104_pending": 104,
+    "review_keys_dates_match": 6,
+    "second_reading_cumulative": 10,
+    "effects_this_pass": 25
   },
   "reviews": [
     {
