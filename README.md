@@ -13,6 +13,16 @@ Projet GML de la HEIG-VD consacré à l'analyse et à la prédiction des **résu
 
 Le projet porte sur les **votations fédérales**, avec des prédictions **par commune** ; ce n'est pas un modèle de prédiction des votations cantonales à partir de C2D.
 
+## Modèle de référence V24.1
+
+**Version retenue : V24.1.** La reproduction V29.6 confirme une MAE communale de **6,9504 points** sur les 66 objets de développement (2016–2022). Le test rétrospectif 2023–2024 donne **8,4601 points** sur 15 objets. Il ne constitue pas un test indépendant vierge.
+
+- [Fiche du modèle, limites et reproduction](docs/project/model_v24.1.md)
+- [Registre des expérimentations et organisation des branches](docs/project/research_archive.md)
+- [Résultats historiques V29.6](reports/experiments/v29_campaign/V29.6-results.json)
+
+Les anciennes campagnes de recherche restent traçables dans le dépôt. Leurs workflows sont conservés à l'identique sous `experiments/archive/workflows/v24.1/`, hors déclenchement automatique. Le workflow actif de reproduction V24.1 et les vérifications générales sont distincts.
+
 ## Enrichissement et investigation V3 — 23 novembre 2026
 
 L'ajout de 48 observations de sondages pour 24 objets de 2016–2020 porte la
