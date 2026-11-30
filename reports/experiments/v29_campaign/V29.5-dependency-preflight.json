@@ -1,0 +1,67 @@
+{
+  "status": "static_dependency_preflight",
+  "inspected_commit": "e16401ef420d42c10b6384ed0577f7d3a1fdfb18",
+  "dependencies": [
+    {
+      "path": "data/processed/municipal_v3/object_features.csv",
+      "consumer": "semantic_training_v5.prepare_data",
+      "gate": "project vote_id, vote_date and three extra_domain_tokens fields; retain historical keys only; prove unique and full historical support"
+    },
+    {
+      "path": "data/annotations/yes_effects_historical_v5.json",
+      "consumer": "semantic_labels_v5.load_history",
+      "gate": "validate schema and historical object membership; retain only admitted records"
+    },
+    {
+      "path": "data/annotations/yes_effects_v4.json",
+      "consumer": "semantic_training_v5.prepare_data",
+      "gate": "validate schema and historical object membership; retain only admitted records"
+    },
+    {
+      "path": "data/external/polls/srg_gfs_polls.csv",
+      "consumer": "load_expanded_polls and contexts",
+      "gate": "mixed-date file; historical filter before routing; preserve exact pre-vote wave data"
+    },
+    {
+      "path": "data/external/polls_historical_v3/polls.csv",
+      "consumer": "load_expanded_polls",
+      "gate": "historical filter and no duplicate vote_key/wave across sources"
+    },
+    {
+      "path": "data/external/polls_regional_v8/regional_polls.csv",
+      "consumer": "load_regional",
+      "gate": "historical filter, complete region waves and exact metadata match to national polls"
+    },
+    {
+      "path": "settlement_polls.csv",
+      "consumer": "load_settlement",
+      "gate": "verify acquisition manifest, historical dates and exact national wave match"
+    },
+    {
+      "path": "national_predictions.parquet",
+      "consumer": "contexts",
+      "gate": "verify fusion manifest and exact keys/targets on historical control; no future target rows"
+    },
+    {
+      "path": "text_corpus.parquet",
+      "consumer": "anchor_ablation_v283b.run",
+      "gate": "verify source manifest and 306 historical objects; original documentary vintage caveats"
+    },
+    {
+      "path": "predictions.parquet",
+      "consumer": "read_artifact",
+      "gate": "pinned V24.1 comparison only; 138868 rows, 66 objects, 23 dates, no dates >=2023"
+    }
+  ],
+  "hardcoded_paths": [
+    "contexts: EXTRAS, HISTORICAL, V4, CURRENT_POLLS, HISTORICAL_POLLS, regional_polls.csv, typology",
+    "anchor_ablation_v283b: procedure SOURCE, load_ballots()"
+  ],
+  "limits": [
+    "Static inventory, no source admission or replay yet",
+    "No OS sandbox",
+    "No newly verified historical publication vintages"
+  ],
+  "new_fits": 0,
+  "new_scores": 0
+}

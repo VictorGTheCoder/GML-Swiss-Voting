@@ -1,0 +1,164 @@
+{
+  "pdf": "https://cockpit.gfsbern.ch/wp-content/uploads/2021/02/grafiksammlung.pdf",
+  "report": "https://cockpit.gfsbern.ch/de/cockpit/srg_trend_032021-2/",
+  "publication_evidence": "https://www.srf.ch/news/srg-umfrage-die-umfrageergebnisse-auf-einen-blick",
+  "publication_date": "2021-02-24",
+  "vote_date": "2021-03-07",
+  "pages_zero_based": [
+    22,
+    39,
+    56
+  ],
+  "fields": [
+    "yes_certain",
+    "yes_lean",
+    "undecided",
+    "no_lean",
+    "no_certain"
+  ],
+  "order": [
+    "de/1",
+    "de/2",
+    "fr/1",
+    "fr/2",
+    "it/1",
+    "it/2"
+  ],
+  "values": {
+    "6380": [
+      [
+        40,
+        14,
+        2,
+        12,
+        32
+      ],
+      [
+        41,
+        9,
+        3,
+        9,
+        38
+      ],
+      [
+        43,
+        20,
+        7,
+        12,
+        18
+      ],
+      [
+        28,
+        18,
+        5,
+        17,
+        32
+      ],
+      [
+        47,
+        21,
+        2,
+        13,
+        17
+      ],
+      [
+        42,
+        20,
+        2,
+        9,
+        27
+      ]
+    ],
+    "6390": [
+      [
+        29,
+        25,
+        6,
+        19,
+        21
+      ],
+      [
+        24,
+        18,
+        4,
+        17,
+        37
+      ],
+      [
+        18,
+        29,
+        21,
+        19,
+        13
+      ],
+      [
+        14,
+        25,
+        8,
+        26,
+        27
+      ],
+      [
+        32,
+        34,
+        11,
+        16,
+        7
+      ],
+      [
+        25,
+        28,
+        6,
+        20,
+        21
+      ]
+    ],
+    "6400": [
+      [
+        26,
+        28,
+        12,
+        18,
+        16
+      ],
+      [
+        31,
+        24,
+        6,
+        15,
+        24
+      ],
+      [
+        13,
+        28,
+        13,
+        23,
+        23
+      ],
+      [
+        15,
+        28,
+        9,
+        24,
+        24
+      ],
+      [
+        22,
+        28,
+        16,
+        21,
+        13
+      ],
+      [
+        25,
+        25,
+        6,
+        23,
+        21
+      ]
+    ]
+  },
+  "retrieved": "2026-11-29",
+  "license": "Public access; redistribution license not verified. Numeric facts only, no PDF copy.",
+  "limitations": "Wave 1 corroborated by second-wave report, not independently at January publication; no archived binary verification."
+}

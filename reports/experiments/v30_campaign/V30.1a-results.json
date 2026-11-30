@@ -1,0 +1,33 @@
+{
+  "version": "V30.1a",
+  "status": "partial_numeric_corroboration",
+  "inspected_commit": "c6c7616c942c3a9d3381dd7d4fb197f2cabdf3a1",
+  "csv_git_blob_sha": "a3dc7f7a26458c82e160f742aeec071d236ed796",
+  "total_regional_rows": 135,
+  "matched_rows": 18,
+  "objects": 3,
+  "matched_waves": 6,
+  "source_numeric_cells": 90,
+  "derived_totals": 36,
+  "mismatches": [],
+  "max_delta_pp": 0,
+  "matched_rows_with_post_vote_chart_update": 6,
+  "all_regional_rows_with_post_vote_chart_update": 45,
+  "all_regional_rows_historical_version_verified": 0,
+  "strict_forecast_ready": false,
+  "new_fits": 0,
+  "new_scores": 0,
+  "tests": [
+    "exact_source_comparison",
+    "numeric_mismatch",
+    "missing",
+    "duplicate",
+    "late_publication"
+  ],
+  "limitations": [
+    "No archived PDF hash or historical capture verified",
+    "First-wave values corroborated at second wave only",
+    "Settlement margins and remaining dates pending",
+    "No change to modeling inputs or vintage flags"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "status": "passed_on_pinned_repository_text",
+  "inspected_commit": "325463936da522ee4de9b0471d7b8fb8eba1aba6",
+  "source_git_blob_sha": {
+    "data/processed/municipal_v3/object_features.csv": "715aaea23d3a0d685e01d63280483b12b5545df7",
+    "data/annotations/yes_effects_historical_v5.json": "49acde2f2dcf21ba9e7ccec3541fe5f1d7c1e977",
+    "data/annotations/yes_effects_v4.json": "10b369c5d6498cd67a05ed94c028b2dba584b772"
+  },
+  "stats": {
+    "history": {
+      "input_votes": 80,
+      "admitted_votes": 80,
+      "excluded_votes": 0,
+      "input_sources": 33,
+      "admitted_sources": 33,
+      "effects": 81,
+      "conditional_references": 0,
+      "dates": 33
+    },
+    "current": {
+      "input_votes": 42,
+      "admitted_votes": 25,
+      "excluded_votes": 17,
+      "input_sources": 13,
+      "admitted_sources": 7,
+      "effects": 27,
+      "conditional_references": 4,
+      "dates": 7
+    }
+  },
+  "roster_objects": 362,
+  "annotated_objects": 105,
+  "tests_passed": [
+    "future_annotation_poison",
+    "unknown_effect_field",
+    "duplicate_vote",
+    "roster_mismatch",
+    "late_editorial_cutoff",
+    "invented_publication",
+    "invalid_conditional_reference",
+    "promoted_review",
+    "source_and_vote_boundary"
+  ],
+  "logical_roundtrip": true,
+  "strict_forecast_ready": false,
+  "new_fits": 0,
+  "new_scores": 0,
+  "disk_readback_executed": false,
+  "limitations": [
+    "No independent content or historical edition verification",
+    "Exact schema and chronological gate, not evidence of absence of outcome-derived free text",
+    "Artifact inputs and settlement pending"
+  ]
+}

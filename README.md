@@ -13,6 +13,50 @@ Projet GML de la HEIG-VD consacré à l'analyse et à la prédiction des **résu
 
 Le projet porte sur les **votations fédérales**, avec des prédictions **par commune** ; ce n'est pas un modèle de prédiction des votations cantonales à partir de C2D.
 
+## Modèle de référence V24.1
+
+**Version retenue : V24.1.** La reproduction V29.6 confirme une MAE communale de **6,9504 points** sur les 66 objets de développement (2016–2022). Le test rétrospectif 2023–2024 donne **8,4601 points** sur 15 objets. Il ne constitue pas un test indépendant vierge.
+
+- [Fiche du modèle, limites et reproduction](docs/project/model_v24.1.md)
+- [Registre des expérimentations et organisation des branches](docs/project/research_archive.md)
+- [Résultats historiques V29.6](reports/experiments/v29_campaign/V29.6-results.json)
+
+Les anciennes campagnes de recherche restent traçables dans le dépôt. Leurs workflows sont conservés à l'identique sous `experiments/archive/workflows/v24.1/`, hors déclenchement automatique. Le workflow actif de reproduction V24.1 et les vérifications générales sont distincts.
+
+## Enrichissement et investigation V3 — 23 novembre 2026
+
+L'ajout de 48 observations de sondages pour 24 objets de 2016–2020 porte la
+couverture du développement de 24 à 48 objets sur 66. Avec la tendance déjà
+fixée en V2, la MAE passe de **8,1181 à 7,6183 points**. L'objectif de quatre
+points reste non atteint ; ces résultats réutilisent le développement.
+
+La campagne compare aussi 32 nouvelles variables d'objet, un encodage des thèmes
+comme ensembles et six prototypes communaux. L'audit porte sur les variables
+brutes puis sur les colonnes réellement encodées. Chaque hypothèse, y compris
+les résultats défavorables, est conservée avec sa configuration et ses preuves.
+
+- [Résultats, corrélations et priorités de données](reports/datasets/municipal_v3_20261123/report.md)
+- [Commandes de reproduction V3](docs/project/municipal_v3.md)
+- [Collecte historique et provenance](data/external/polls_historical_v3/README.md)
+- [Registre synthétique des résultats](reports/datasets/municipal_v3_20261123/results.json)
+
+Le candidat V2 et sa capture prospective restent inchangés.
+
+## Expériences de modèles V2 — 23 novembre 2026
+
+La campagne V2 compare XGBoost, CatBoost, les profils communaux, la sélection
+de variables et les sondages publiés avant le vote. Elle conserve les essais
+réussis et interrompus, puis gèle un candidat avant sa comparaison rétrospective.
+
+- [Résultats mesurés et décision de sélection](reports/datasets/municipal_v2_20261123/report.md)
+- [Installation, commandes et prévision d'un nouvel objet](docs/project/municipal_v2.md)
+- [Méthodologie et outils](docs/project/municipal_v2_methodology.md)
+- [Audit des données et de leur disponibilité](docs/project/municipal_v2_data_audit.md)
+- [Registre complet des essais](reports/datasets/municipal_v2_20261123/experiments.csv)
+
+La période 2023–2025 a déjà été examinée auparavant et reste une comparaison
+rétrospective. Le statut de disponibilité historique stricte reste faux.
+
 ## Données retenues
 
 Le périmètre des sources **Must** est défini dans [docs/project/datasets.md](docs/project/datasets.md). L'inclusion effective d'une variable dans un modèle dépendra de sa disponibilité, de la qualité de sa jointure et de son admissibilité temporelle.

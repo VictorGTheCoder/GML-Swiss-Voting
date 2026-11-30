@@ -1,0 +1,71 @@
+{
+  "status": "passed_artifact_admission_only",
+  "pins": {
+    "text": [
+      45367633898,
+      14906199977,
+      "v1089-acquisition-text",
+      "58e2b80b46763d3cbc0adb944585a9d8efe6ced5e13d4ed7e84a31cbc5fad494"
+    ],
+    "settlement": [
+      45292731014,
+      14873834489,
+      "poll-acquisition-v81",
+      "957bc315c3c674c2e5d0d70b120b24388538f6e36dd30211e01faf9a15c3eae6"
+    ],
+    "fusion": [
+      45293115635,
+      14875157414,
+      "national-fusion-v81",
+      "074b027cb8c70c34bb9bc3eb2a608be5247c4675a2694c56c6fd4197064621ab"
+    ],
+    "frozen": [
+      46060624437,
+      15228766542,
+      "v241-robust-heads",
+      "93b6c94bbb7605e9a1f431540a04d4cfa0644a020831915aab8e93cb152002d7"
+    ]
+  },
+  "historical_cutoff_exclusive": "2023-01-01",
+  "settlement_rows": 141,
+  "settlement_waves": 47,
+  "settlement_objects": 24,
+  "corpus_objects": 306,
+  "prediction_rows": 138868,
+  "prediction_objects": 66,
+  "prediction_dates": 23,
+  "target_match_exact": true,
+  "files_sha256": {
+    "settlement/settlement_polls.csv": "94b4ffe8380348cfed5808da17e67b8e166c30bcca46b1b3b4f8bfacb01c9d7f",
+    "settlement/manifest.json": "528cdb2cd65349f0a5b400ba0e324e1307597b680abde1252277772d32839314",
+    "fusion/national_predictions.parquet": "97be851f1709a5975cec09696a5fd66ad874eadc611b4f6a732543173830e403",
+    "fusion/manifest.json": "fe1c7c385460e6a95b45a82e320eb91c29dc72db605d4897add3c7438d6532fd",
+    "text/text_corpus.parquet": "f9458deb8bba815f1b7ecd7b620bb43559ae874a31733a11bdec7d4ae711f487",
+    "text/manifest.json": "bdf9038d4f5c86c937b7082bf03325be7788506429934b267dd9cf7eba88a924",
+    "frozen/predictions.parquet": "5d2d01af91bda7bebfa7dd51fd705e531ea8d86b9bd1b1458e1a048e9b1138e0",
+    "frozen/manifest.json": "e6833ac13f44aed1317b8cdd0c3badb99efbf65ad1f113a30e6232fd8ac692a1",
+    "polls/current.csv": "7f913d7185d5ad43ed6ade3366bd4a363a84fc5040d61f345e92d559bf2a4f4f",
+    "polls/historical.csv": "9e5481aed8ac75001450272fd06dffccdd4ebca831fb719d3fece02d02d6aa07",
+    "polls/manifest.json": "eed0e92eabb0d21b7167e68fb91c7cf4e9f7cf91f2f46f71d85967b2e0b00fe8",
+    "polls/objects.csv": "b9c17451f06f9134ae70d7c0600ddf76ad0a0490fb31a40017eb9ce61023dc19",
+    "polls/regional.csv": "2e39a9a73c24d4cec40fc17ef587ce8b72f92b7413b9213174877f546c97e8f3",
+    "semantics/current.json": "e3adb5a785c2da6067e46765051c879d3659d463315db082b451cce87a26c45b",
+    "semantics/history.json": "492cb03e1efd1e984e5a54cd05a3dfa9e9083108ad703e8baedb4fa167c1e960",
+    "semantics/manifest.json": "98969e55bf9e178d2cc880f973672c759cd24159cca9c2687e7a6e213ea165b7"
+  },
+  "strict_forecast_ready": false,
+  "full_replay_isolated": false,
+  "new_fits": 0,
+  "new_scores": 0,
+  "evidence": {
+    "run": 46227514542,
+    "job": 141235778416,
+    "artifact": 15296497048,
+    "artifact_digest": "sha256:5e42d7dc07aea31a25fa94004c0b7efda6a4a68f988bcf1052be147ff57d161b",
+    "ci_run": 46227514459,
+    "ci_success": 3,
+    "tests_passed": 7,
+    "tracked_tests_passed": 17,
+    "commit": "2b871dc5a68df98490764d5fca8923bf71d748de"
+  }
+}

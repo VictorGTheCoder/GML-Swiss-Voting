@@ -1,0 +1,574 @@
+{
+  "campaign": "V29",
+  "status": "v29_6_isolated_replay_implemented_pending_ci",
+  "best_exploratory": {
+    "version": "V24.1",
+    "mae_pp": 6.950427808889042
+  },
+  "runs": [
+    {
+      "version": "V29.1",
+      "status": "completed_exploratory_no_gain",
+      "configs": [
+        "structural",
+        "national_xgb",
+        "national_ridge"
+      ],
+      "comparators": [
+        "V8.1",
+        "V24.1"
+      ],
+      "artifact_control": {
+        "run": 46157947150,
+        "artifact": 15268218502
+      },
+      "tests_defined": 4,
+      "previous_ci": 46173705706,
+      "objective": "Historical weighted national target; same municipal profiles",
+      "no_final_test": true,
+      "failed_run": 46179397414,
+      "failed_job": 141085305866,
+      "failed_commit": "bea366d2f588cda37b17fd926753739385fbc071",
+      "tests_passed_first_attempt": 4,
+      "first_failure": "Ridge rejects NaN from institutional features; no scores or output artifact",
+      "repository_checks": {
+        "run": 46179397356,
+        "success": 1,
+        "failure": 2,
+        "reason": "I001 import order"
+      },
+      "retry": {
+        "imputation": "train_median_keep_empty_zero",
+        "tests_defined": 5,
+        "unchanged": [
+          "XGBoost native missing values",
+          "alpha",
+          "local profiles",
+          "population",
+          "chronology"
+        ],
+        "status": "success",
+        "run": 46184503835,
+        "job": 141101259892,
+        "tests_passed": 5,
+        "artifact": 15279455679,
+        "artifact_digest": "sha256:dd3f5f4c82a41ab9a0e8c67494bad99872f478c64e20c531a0aebee3bcc2ba06",
+        "repository_checks": {
+          "run": 46184503829,
+          "success": 3,
+          "failure": 0
+        }
+      },
+      "results": [
+        {
+          "variant": "reference",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 7.229527497606816,
+          "centered_mae_pp": 5.370058554693702,
+          "national_mae_pp": 3.775669209992063,
+          "canton_mae_pp": 5.703708259264074,
+          "gain_interval": [
+            0,
+            0
+          ],
+          "vs_structural_interval": [
+            0.6072963346884177,
+            3.610396190031879
+          ]
+        },
+        {
+          "variant": "replay",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 6.950427808889041,
+          "centered_mae_pp": 5.289253543823442,
+          "national_mae_pp": 3.772388336313257,
+          "canton_mae_pp": 5.493756152418615,
+          "gain_interval": [
+            -0.03620932070685716,
+            0.6865750589504652
+          ],
+          "vs_structural_interval": [
+            1.0291553214708897,
+            3.803422219684713
+          ]
+        },
+        {
+          "variant": "structural",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 9.321595094040534,
+          "centered_mae_pp": 5.665644838641589,
+          "national_mae_pp": 6.682627908889106,
+          "canton_mae_pp": 7.9127348817086505,
+          "gain_interval": [
+            -3.610396190031878,
+            -0.6072963346884175
+          ],
+          "vs_structural_interval": [
+            0,
+            0
+          ]
+        },
+        {
+          "variant": "national_xgb",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 9.754421015597895,
+          "centered_mae_pp": 5.665644838641589,
+          "national_mae_pp": 7.266498305235455,
+          "canton_mae_pp": 8.448460350693786,
+          "gain_interval": [
+            -3.936112384439282,
+            -1.1147824697930684
+          ],
+          "vs_structural_interval": [
+            -0.8412122707829105,
+            -0.06121388987597669
+          ]
+        },
+        {
+          "variant": "national_ridge",
+          "objects": 66,
+          "covered_objects": 66,
+          "mae_pp": 12.708924088713308,
+          "centered_mae_pp": 5.678568317342744,
+          "national_mae_pp": 10.87600401844588,
+          "canton_mae_pp": 11.672376349936703,
+          "gain_interval": [
+            -7.837119998874496,
+            -3.3180186227855897
+          ],
+          "vs_structural_interval": [
+            -5.512710397552363,
+            -1.701399999108031
+          ]
+        }
+      ],
+      "protocol_exposure": "Generic preparation loaded and wrote outcomes through 2025-09-28 before downstream date filter; no evidence of 2023+ in fitting or scoring from reviewed code, but preparation not isolated from reserved targets. Treat as a protocol exposure incident, not a validated leakage-free run."
+    },
+    {
+      "version": "V29.2",
+      "status": "completed_population_audit",
+      "branch": "experiment/municipal-v292-development-boundary-20261128",
+      "tests_defined": 4,
+      "control": {
+        "run": 46157947150,
+        "artifact": 15268218502
+      },
+      "cutoff_exclusive": "2023-01-01",
+      "new_fits": 0,
+      "new_scores": 0,
+      "limitations": [
+        "Logical parquet row filtering is not physical separation of mixed files",
+        "No archived full feature table; compare historical keys, targets, and ex ante weights only",
+        "Historical vintage and geographic provenance remain incomplete"
+      ],
+      "parent_recheck": {
+        "run": 46189420085,
+        "conclusion": "success"
+      },
+      "evidence": {
+        "run": 46194348691,
+        "job": 141132082197,
+        "tests_passed": 4,
+        "artifact": 15282398939,
+        "artifact_digest": "sha256:b962e7bf8a36db8773513a4ee8b37b6eaac2ba40d980f57cc05309bef87fbe13",
+        "ci_run": 46194348540,
+        "ci_success": 3,
+        "commit": "e6cec34b39bd23ae29b4eda1028263a43a7c5b2f"
+      },
+      "comparison": {
+        "rows": 138868,
+        "objects": 66,
+        "dates": 23,
+        "max_target_delta": 0,
+        "max_weight_delta": 0
+      },
+      "prepared_rows": 759706,
+      "prepared_objects": 362,
+      "prepared_dates": 126,
+      "last_date": "2022-09-25",
+      "results_path": "reports/experiments/v29_campaign/V29.2-results.json"
+    },
+    {
+      "version": "V29.3",
+      "status": "completed_historical_byte_and_content_audit",
+      "branch": "experiment/municipal-v293-source-snapshot-20261129",
+      "objective": "Materialize only the five admitted source projections into a separate historical-only store; verify complete on-disk readback and pinned hashes; prepare from this store alone and compare the prepared parquet hash to V29.2.",
+      "tests_defined": 3,
+      "new_fits": 0,
+      "new_scores": 0,
+      "limitations": [
+        "Same retrospective sources, no new vintage certification",
+        "No OS-level sandbox; only preparation source root isolated",
+        "No full legacy feature table; byte equality if obtained pertains to V29.2 only",
+        "No publication or final test"
+      ],
+      "evidence": {
+        "run": 46199950340,
+        "job": 141149671033,
+        "tests_passed": 3,
+        "artifact": 15285482366,
+        "artifact_digest": "sha256:1a9a497d47439fbc4e36a7d48dda14a2e3cdb0dc43b88f4e1cfe559710f7febf",
+        "ci_run": 46199950343,
+        "ci_success": 3,
+        "commit": "38cac227be73525cfcffe0bc01d7b902c56b3b38"
+      },
+      "results_path": "reports/experiments/v29_campaign/V29.3-initial-audit.json",
+      "retry": {
+        "status": "success",
+        "tests_defined": 5,
+        "hypothesis": "Distinguish cross-run serialization differences from actual logical differences using same-environment filtered direct control and exact per-column readback; historical byte gate remains explicit.",
+        "new_fits": 0,
+        "new_scores": 0,
+        "evidence": {
+          "run": 46204152053,
+          "job": 141162853207,
+          "tests_passed": 5,
+          "artifact": 15287161152,
+          "artifact_digest": "sha256:40c466248e22a2b9f799f44c742f44162a602e513ad425679dea62b4a8ba2a38",
+          "ci_run": 46204152073,
+          "ci_success": 3,
+          "commit": "111fa02282691bb6bdf69af9dab928a6f4d497d6"
+        },
+        "results_path": "reports/experiments/v29_campaign/V29.3-r1-results.json",
+        "historical_byte_gate_passed": true,
+        "columns_checked": 113
+      }
+    },
+    {
+      "version": "V29.4",
+      "status": "completed_supplement_audit",
+      "objective": "Audit supplemental inputs for isolated replay: procedure and typology projections, scoring-only historical OFS without unused turnout counts; exact overlap with five pinned source snapshots.",
+      "tests_defined": 3,
+      "new_fits": 0,
+      "new_scores": 0,
+      "limitations": [
+        "Not full replay or OS isolation",
+        "Poll and semantic auxiliary files not yet routed",
+        "Retrospective source vintages remain unverified"
+      ],
+      "evidence": {
+        "run": 46209523940,
+        "job": 141179835721,
+        "tests_passed": 3,
+        "artifact": 15288754465,
+        "artifact_digest": "sha256:034d1751e252b4359c10252e9790602e3442416992ffaa7667a571e27a1ca56d",
+        "ci_run": 46209523857,
+        "ci_success": 3,
+        "commit": "e16401ef420d42c10b6384ed0577f7d3a1fdfb18"
+      },
+      "results_path": "reports/experiments/v29_campaign/V29.4-results.json",
+      "procedure_rows": 680,
+      "typology_rows": 2110,
+      "scoring_rows": 642939,
+      "scoring_objects": 306,
+      "scoring_last_date": "2022-09-25",
+      "overlap_exact": true
+    },
+    {
+      "version": "V29.5",
+      "status": "completed_auxiliary_artifact_admission",
+      "objective": "Explicit historical auxiliary file routing and fixed replay only after input admission",
+      "new_fits": 0,
+      "new_scores": 0,
+      "inventory_path": "reports/experiments/v29_campaign/V29.5-dependency-preflight.json",
+      "v295a": {
+        "status": "passed_on_pinned_repository_text",
+        "results_path": "reports/experiments/v29_campaign/V29.5a-poll-boundary.json",
+        "tests_passed": 8,
+        "source_git_blob_sha": {
+          "objects": "715aaea23d3a0d685e01d63280483b12b5545df7",
+          "current": "189eec60cf9fff2f46c2afc4550c44fdf93c26c0",
+          "historical": "83508cc221bcc2f0ad8673ca7936a5e67f3f988e",
+          "regional": "a3dc7f7a26458c82e160f742aeec071d236ed796"
+        },
+        "stats": {
+          "objects": {
+            "source_rows": 380,
+            "admitted_rows": 362,
+            "excluded_future_rows": 18,
+            "objects": 362,
+            "columns": 6
+          },
+          "current": {
+            "source_rows": 96,
+            "admitted_rows": 48,
+            "excluded_future_rows": 48,
+            "objects": 24,
+            "columns": 32
+          },
+          "historical": {
+            "source_rows": 48,
+            "admitted_rows": 48,
+            "excluded_future_rows": 0,
+            "objects": 24,
+            "columns": 34
+          },
+          "regional": {
+            "source_rows": 135,
+            "admitted_rows": 135,
+            "excluded_future_rows": 0,
+            "objects": 24,
+            "columns": 21
+          }
+        },
+        "national_waves": 96,
+        "regional_complete_waves": 45,
+        "new_fits": 0,
+        "new_scores": 0
+      },
+      "v295b": {
+        "status": "passed_on_pinned_repository_text",
+        "inspected_commit": "325463936da522ee4de9b0471d7b8fb8eba1aba6",
+        "source_git_blob_sha": {
+          "data/processed/municipal_v3/object_features.csv": "715aaea23d3a0d685e01d63280483b12b5545df7",
+          "data/annotations/yes_effects_historical_v5.json": "49acde2f2dcf21ba9e7ccec3541fe5f1d7c1e977",
+          "data/annotations/yes_effects_v4.json": "10b369c5d6498cd67a05ed94c028b2dba584b772"
+        },
+        "stats": {
+          "history": {
+            "input_votes": 80,
+            "admitted_votes": 80,
+            "excluded_votes": 0,
+            "input_sources": 33,
+            "admitted_sources": 33,
+            "effects": 81,
+            "conditional_references": 0,
+            "dates": 33
+          },
+          "current": {
+            "input_votes": 42,
+            "admitted_votes": 25,
+            "excluded_votes": 17,
+            "input_sources": 13,
+            "admitted_sources": 7,
+            "effects": 27,
+            "conditional_references": 4,
+            "dates": 7
+          }
+        },
+        "roster_objects": 362,
+        "annotated_objects": 105,
+        "tests_passed": [
+          "future_annotation_poison",
+          "unknown_effect_field",
+          "duplicate_vote",
+          "roster_mismatch",
+          "late_editorial_cutoff",
+          "invented_publication",
+          "invalid_conditional_reference",
+          "promoted_review",
+          "source_and_vote_boundary"
+        ],
+        "logical_roundtrip": true,
+        "strict_forecast_ready": false,
+        "new_fits": 0,
+        "new_scores": 0,
+        "disk_readback_executed": false,
+        "limitations": [
+          "No independent content or historical edition verification",
+          "Exact schema and chronological gate, not evidence of absence of outcome-derived free text",
+          "Artifact inputs and settlement pending"
+        ],
+        "results_path": "reports/experiments/v29_campaign/V29.5b-semantic-boundary.json"
+      },
+      "v295c": {
+        "status": "success",
+        "parent": "9f787363ac98b8193e286ce68238c99c6c9d0adf",
+        "branch": "experiment/municipal-v295-auxiliary-store-20261129",
+        "previous_workflows": [
+          46223249605,
+          46223249657,
+          46223249864
+        ],
+        "pinned_artifacts": [
+          {
+            "run": 45367633898,
+            "id": 14906199977,
+            "name": "v1089-acquisition-text"
+          },
+          {
+            "run": 45292731014,
+            "id": 14873834489,
+            "name": "poll-acquisition-v81"
+          },
+          {
+            "run": 45293115635,
+            "id": 14875157414,
+            "name": "national-fusion-v81"
+          },
+          {
+            "run": 46060624437,
+            "id": 15228766542,
+            "name": "v241-robust-heads"
+          }
+        ],
+        "tests_defined": 7,
+        "tracked_tests_to_reexecute": 17,
+        "new_fits": 0,
+        "new_scores": 0,
+        "limitations": [
+          "Manifest hashes and API digest metadata, not independent archive hash computation",
+          "Full routing and replay not implemented",
+          "No independent source vintage certification"
+        ],
+        "results_path": "reports/experiments/v29_campaign/V29.5c-results.json",
+        "evidence": {
+          "run": 46227514542,
+          "job": 141235778416,
+          "artifact": 15296497048,
+          "artifact_digest": "sha256:5e42d7dc07aea31a25fa94004c0b7efda6a4a68f988bcf1052be147ff57d161b",
+          "ci_run": 46227514459,
+          "ci_success": 3,
+          "tests_passed": 7,
+          "tracked_tests_passed": 17,
+          "commit": "2b871dc5a68df98490764d5fca8923bf71d748de"
+        },
+        "files_verified": 16,
+        "settlement_rows": 141,
+        "settlement_waves": 47,
+        "corpus_objects": 306
+      }
+    },
+    {
+      "version": "V29.6",
+      "status": "completed_fixed_reproduction",
+      "objective": "Fixed V24.1 replay using only reconstructed, pinned historical source and auxiliary stores. Same model parameters, no new selection.",
+      "parent": "2b871dc5a68df98490764d5fca8923bf71d748de",
+      "branch": "experiment/municipal-v296-isolated-replay-20261129",
+      "tests_defined": 3,
+      "new_scores": 0,
+      "new_fits": 0,
+      "limitations": [
+        "Document evidence audit is not repeated; original document text is read from pinned corpus directly, equivalent to original_text variant",
+        "No OS-level access sandbox",
+        "Existing retrospective provenance caveats remain",
+        "Input reconstruction is necessary because previous audit published manifests only"
+      ],
+      "reproduced_training_windows": 3,
+      "evidence": {
+        "run": 46231617702,
+        "job": 141248448513,
+        "artifact": 15298455821,
+        "artifact_digest": "sha256:92af3a8fa72aacd6458917e1d7c2378fbc795b835dec033d1e73239b8f2aed69",
+        "commit": "ec93aa16781904ccd38b35cdd9ba59348a2fbc2f",
+        "tests_passed": 3,
+        "ci_run": 46231617647,
+        "ci_success": 1,
+        "ci_failure": 2
+      },
+      "results_path": "reports/experiments/v29_campaign/V29.6-results.json",
+      "scores": [
+        {
+          "variant": "reference",
+          "objects": 66,
+          "covered_objects": 48,
+          "mae_pp": 7.229527497606816,
+          "centered_mae_pp": 5.370058554693702,
+          "national_mae_pp": 3.775669209992063,
+          "canton_mae_pp": 5.703708259264074,
+          "gain_interval": [
+            0,
+            0
+          ],
+          "vs_replay_interval": [
+            -0.686575058950465,
+            0.03620932070685717
+          ]
+        },
+        {
+          "variant": "replay",
+          "objects": 66,
+          "covered_objects": 48,
+          "mae_pp": 6.950427808889041,
+          "centered_mae_pp": 5.289253543823442,
+          "national_mae_pp": 3.772388336313257,
+          "canton_mae_pp": 5.493756152418615,
+          "gain_interval": [
+            -0.03620932070685716,
+            0.6865750589504652
+          ],
+          "vs_replay_interval": [
+            0,
+            0
+          ]
+        },
+        {
+          "variant": "national_only",
+          "objects": 66,
+          "covered_objects": 48,
+          "mae_pp": 7.344937085893139,
+          "centered_mae_pp": 5.665644838641589,
+          "national_mae_pp": 3.772388336313277,
+          "canton_mae_pp": 5.788734781451499,
+          "gain_interval": [
+            -0.5958122302014277,
+            0.4248058936845163
+          ],
+          "vs_replay_interval": [
+            -0.689298700106872,
+            -0.12912288986665996
+          ]
+        },
+        {
+          "variant": "margins_only",
+          "objects": 66,
+          "covered_objects": 24,
+          "mae_pp": 8.874079281818661,
+          "centered_mae_pp": 5.289253543823442,
+          "national_mae_pp": 6.682627908889097,
+          "canton_mae_pp": 7.703868405740747,
+          "gain_interval": [
+            -3.1264546923922465,
+            -0.23437974059801844
+          ],
+          "vs_replay_interval": [
+            -3.269419904905111,
+            -0.6334807397849188
+          ]
+        },
+        {
+          "variant": "structural",
+          "objects": 66,
+          "covered_objects": 0,
+          "mae_pp": 9.321595094040534,
+          "centered_mae_pp": 5.665644838641589,
+          "national_mae_pp": 6.682627908889106,
+          "canton_mae_pp": 7.9127348817086505,
+          "gain_interval": [
+            -3.610396190031878,
+            -0.6072963346884175
+          ],
+          "vs_replay_interval": [
+            -3.8034222196847125,
+            -1.0291553214708895
+          ]
+        }
+      ],
+      "comparison": {
+        "rows": 138868,
+        "objects": 66,
+        "dates": 23,
+        "max_target_delta": 0,
+        "max_weight_delta": 0
+      },
+      "lint_fix": "Corrective CI and fixed replay both successful",
+      "recheck": {
+        "commit": "c6c7616c942c3a9d3381dd7d4fb197f2cabdf3a1",
+        "ci_run": 46236137705,
+        "ci_success": 3,
+        "replay_run": 46236137680,
+        "replay_artifact": 15300610556
+      }
+    }
+  ],
+  "backlog": [
+    "P1 V30.1: March 2021 pilot corroborated; see V30 state, extend settlement and historical dates",
+    "P1: acquire new pre-vote information for local contrasts and uncovered dates; preregister matched ablation and nested chronology before fitting.",
+    "P2: independent historical vintages and OS-level isolation; no final test without authorization."
+  ],
+  "next_campaign": "experiments/municipal_v30/state.json"
+}

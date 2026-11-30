@@ -1,0 +1,240 @@
+{
+  "campaign": "V30 — certification des marges géographiques",
+  "status": "active",
+  "best_exploratory": {
+    "version": "V24.1",
+    "mae_pp": 6.950427808889042
+  },
+  "runs": [
+    {
+      "version": "V30.1a",
+      "status": "partial_numeric_corroboration",
+      "inspected_commit": "c6c7616c942c3a9d3381dd7d4fb197f2cabdf3a1",
+      "csv_git_blob_sha": "a3dc7f7a26458c82e160f742aeec071d236ed796",
+      "total_regional_rows": 135,
+      "matched_rows": 18,
+      "objects": 3,
+      "matched_waves": 6,
+      "source_numeric_cells": 90,
+      "derived_totals": 36,
+      "mismatches": [],
+      "max_delta_pp": 0,
+      "matched_rows_with_post_vote_chart_update": 6,
+      "all_regional_rows_with_post_vote_chart_update": 45,
+      "all_regional_rows_historical_version_verified": 0,
+      "strict_forecast_ready": false,
+      "new_fits": 0,
+      "new_scores": 0,
+      "tests": [
+        "exact_source_comparison",
+        "numeric_mismatch",
+        "missing",
+        "duplicate",
+        "late_publication"
+      ],
+      "limitations": [
+        "No archived PDF hash or historical capture verified",
+        "First-wave values corroborated at second wave only",
+        "Settlement margins and remaining dates pending",
+        "No change to modeling inputs or vintage flags"
+      ]
+    },
+    {
+      "version": "V30.1b",
+      "status": "partial_numeric_corroboration_and_new_candidate_wave",
+      "inspected_commit": "45b07510a42ccce069cf57d8065bf4d2b421633b",
+      "source": {
+        "pdf": "https://cockpit.gfsbern.ch/wp-content/uploads/2021/02/grafiksammlung.pdf",
+        "pages_zero_based": [
+          21,
+          38,
+          55
+        ],
+        "publication_date": "2021-02-24",
+        "retrieved": "2026-11-29",
+        "historical_binary_verified": false,
+        "license": "Public access, redistribution licence not verified; no PDF copy."
+      },
+      "artifact": {
+        "run": 45292731014,
+        "id": 14873834489,
+        "zip_sha256": "957bc315c3c674c2e5d0d70b120b24388538f6e36dd30211e01faf9a15c3eae6",
+        "csv_sha256": "94b4ffe8380348cfed5808da17e67b8e166c30bcca46b1b3b4f8bfacb01c9d7f"
+      },
+      "total_rows": 141,
+      "matched_rows": 15,
+      "numeric_cells": 75,
+      "derived_totals": 30,
+      "mismatches": [],
+      "matched_post_vote_chart_updates": 6,
+      "all_post_vote_chart_updates": 48,
+      "candidates": [
+        {
+          "vote_key": "6390",
+          "wave": 2,
+          "region": "large",
+          "vote_date": "2021-03-07",
+          "published_at": "2021-02-24T06:00:00+01:00",
+          "yes_certain": 20,
+          "yes_lean": 20,
+          "undecided": 5,
+          "no_lean": 20,
+          "no_certain": 35,
+          "yes_total": 40,
+          "no_total": 55,
+          "historical_version_verified": false
+        },
+        {
+          "vote_key": "6390",
+          "wave": 2,
+          "region": "medium",
+          "vote_date": "2021-03-07",
+          "published_at": "2021-02-24T06:00:00+01:00",
+          "yes_certain": 22,
+          "yes_lean": 20,
+          "undecided": 4,
+          "no_lean": 20,
+          "no_certain": 34,
+          "yes_total": 42,
+          "no_total": 54,
+          "historical_version_verified": false
+        },
+        {
+          "vote_key": "6390",
+          "wave": 2,
+          "region": "rural",
+          "vote_date": "2021-03-07",
+          "published_at": "2021-02-24T06:00:00+01:00",
+          "yes_certain": 24,
+          "yes_lean": 20,
+          "undecided": 5,
+          "no_lean": 18,
+          "no_certain": 33,
+          "yes_total": 44,
+          "no_total": 51,
+          "historical_version_verified": false
+        }
+      ],
+      "first_wave_language": {
+        "pdf": "https://cockpit.gfsbern.ch/wp-content/uploads/2021/01/213003_srg_trend_07.03.2021_1w.pdf",
+        "pages_zero_based": [
+          16,
+          30,
+          42
+        ],
+        "publication_date": "2021-01-29",
+        "vote_date": "2021-03-07",
+        "regions": [
+          "de",
+          "fr",
+          "it"
+        ],
+        "values": {
+          "6380": [
+            [
+              40,
+              14,
+              2,
+              12,
+              32
+            ],
+            [
+              43,
+              20,
+              7,
+              12,
+              18
+            ],
+            [
+              47,
+              21,
+              2,
+              13,
+              17
+            ]
+          ],
+          "6390": [
+            [
+              29,
+              25,
+              6,
+              19,
+              21
+            ],
+            [
+              18,
+              29,
+              21,
+              19,
+              13
+            ],
+            [
+              32,
+              34,
+              11,
+              16,
+              7
+            ]
+          ],
+          "6400": [
+            [
+              26,
+              28,
+              12,
+              18,
+              16
+            ],
+            [
+              13,
+              28,
+              13,
+              23,
+              23
+            ],
+            [
+              22,
+              28,
+              16,
+              21,
+              13
+            ]
+          ]
+        },
+        "matched_rows": 9,
+        "numeric_cells": 45,
+        "mismatches": [],
+        "post_vote_chart_updates": 3,
+        "csv_git_blob_sha": "a3dc7f7a26458c82e160f742aeec071d236ed796"
+      },
+      "first_wave_settlement_independent_pdf": {
+        "page_zero_based": 17,
+        "object": "6380",
+        "matched_source_rows": 3,
+        "limitations": "Only this settlement chart located in first-wave PDF; other two not established."
+      },
+      "new_model_rows_admitted": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "tests": [
+        "zip_hash",
+        "csv_hash",
+        "real_comparison",
+        "numeric_mutation",
+        "missing",
+        "duplicate",
+        "late_publication"
+      ],
+      "strict_forecast_ready": false,
+      "prior_ci": {
+        "run": 46240702459,
+        "successful_jobs": 3
+      }
+    }
+  ],
+  "backlog": [
+    "P1 V30.2: admit the three missing E-ID second-wave settlement margins as separately attributed PDF-only candidates; preserve artifact and old baseline, compare fixed matched ablation with/without candidate; validate historical publication caveat.",
+    "P1: expand pre-2021 geographic poll coverage, prioritize development dates where geographic margins absent; audit original PDFs and publication evidence.",
+    "P1: audit remaining historical margin dates and archival editions; distinguish numeric corroboration from historical binary certification.",
+    "P2: OS isolation and remaining vintage checks."
+  ]
+}

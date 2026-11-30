@@ -1,0 +1,260 @@
+{
+  "version": "V28.4b",
+  "status": "pdf_corroborated_not_certified",
+  "parent": "e23a72d4110ebfb298c2340b555b6b582eb49dd2",
+  "source_blob": "189eec60cf9fff2f46c2afc4550c44fdf93c26c0",
+  "checked_on": "2026-11-28",
+  "evidence": {
+    "date": "2022-09-25",
+    "fields": [
+      "yes_certain",
+      "yes_lean",
+      "undecided",
+      "no_lean",
+      "no_certain",
+      "yes_total",
+      "no_total"
+    ],
+    "sources": [
+      {
+        "wave": 1,
+        "url": "https://cockpit.gfsbern.ch/wp-content/uploads/2022/08/223118_srg_trend_25.09.2022_vollversion.pdf",
+        "graph_page": 4,
+        "technical_page": 6,
+        "published": "2022-08-19T06:00:00+02:00",
+        "start": "2022-07-29",
+        "end": "2022-08-15",
+        "midpoint": "2022-08-08",
+        "n_total": 12015,
+        "n_chart": 10611,
+        "values": {
+          "6580": [
+            33,
+            18,
+            3,
+            14,
+            32
+          ],
+          "6590": [
+            36,
+            29,
+            6,
+            14,
+            15
+          ],
+          "6600": [
+            39,
+            25,
+            3,
+            12,
+            21
+          ],
+          "6610": [
+            25,
+            24,
+            16,
+            16,
+            19
+          ]
+        }
+      },
+      {
+        "wave": 2,
+        "url": "https://cockpit.gfsbern.ch/wp-content/uploads/2022/09/223118_srg_trend_25.09.2022_welle2_grafiksammlung-1.pdf",
+        "graph_page": 4,
+        "technical_page": 6,
+        "published": "2022-09-14T06:00:00+02:00",
+        "start": "2022-08-31",
+        "end": "2022-09-07",
+        "midpoint": "2022-09-04",
+        "n_total": 8642,
+        "n_chart": 7751,
+        "values": {
+          "6580": [
+            35,
+            12,
+            1,
+            11,
+            41
+          ],
+          "6590": [
+            44,
+            19,
+            3,
+            10,
+            24
+          ],
+          "6600": [
+            44,
+            15,
+            3,
+            9,
+            29
+          ],
+          "6610": [
+            29,
+            18,
+            9,
+            13,
+            31
+          ]
+        }
+      }
+    ]
+  },
+  "rows": [
+    {
+      "key": "6580",
+      "wave": 1,
+      "matches": {
+        "yes_certain": true,
+        "yes_lean": true,
+        "undecided": true,
+        "no_lean": true,
+        "no_certain": true,
+        "yes_total": true,
+        "no_total": true
+      },
+      "publication_match": true,
+      "fieldwork_match": true,
+      "late_chart": false
+    },
+    {
+      "key": "6590",
+      "wave": 1,
+      "matches": {
+        "yes_certain": true,
+        "yes_lean": true,
+        "undecided": true,
+        "no_lean": true,
+        "no_certain": true,
+        "yes_total": true,
+        "no_total": true
+      },
+      "publication_match": true,
+      "fieldwork_match": true,
+      "late_chart": false
+    },
+    {
+      "key": "6600",
+      "wave": 1,
+      "matches": {
+        "yes_certain": true,
+        "yes_lean": true,
+        "undecided": true,
+        "no_lean": true,
+        "no_certain": true,
+        "yes_total": true,
+        "no_total": true
+      },
+      "publication_match": true,
+      "fieldwork_match": true,
+      "late_chart": false
+    },
+    {
+      "key": "6610",
+      "wave": 1,
+      "matches": {
+        "yes_certain": true,
+        "yes_lean": true,
+        "undecided": true,
+        "no_lean": true,
+        "no_certain": true,
+        "yes_total": true,
+        "no_total": true
+      },
+      "publication_match": true,
+      "fieldwork_match": true,
+      "late_chart": false
+    },
+    {
+      "key": "6580",
+      "wave": 2,
+      "matches": {
+        "yes_certain": true,
+        "yes_lean": true,
+        "undecided": true,
+        "no_lean": true,
+        "no_certain": true,
+        "yes_total": true,
+        "no_total": true
+      },
+      "publication_match": true,
+      "fieldwork_match": true,
+      "late_chart": false
+    },
+    {
+      "key": "6590",
+      "wave": 2,
+      "matches": {
+        "yes_certain": true,
+        "yes_lean": true,
+        "undecided": true,
+        "no_lean": true,
+        "no_certain": true,
+        "yes_total": true,
+        "no_total": true
+      },
+      "publication_match": true,
+      "fieldwork_match": true,
+      "late_chart": true
+    },
+    {
+      "key": "6600",
+      "wave": 2,
+      "matches": {
+        "yes_certain": true,
+        "yes_lean": true,
+        "undecided": true,
+        "no_lean": true,
+        "no_certain": true,
+        "yes_total": true,
+        "no_total": true
+      },
+      "publication_match": true,
+      "fieldwork_match": true,
+      "late_chart": true
+    },
+    {
+      "key": "6610",
+      "wave": 2,
+      "matches": {
+        "yes_certain": true,
+        "yes_lean": true,
+        "undecided": true,
+        "no_lean": true,
+        "no_certain": true,
+        "yes_total": true,
+        "no_total": true
+      },
+      "publication_match": true,
+      "fieldwork_match": true,
+      "late_chart": false
+    }
+  ],
+  "summary": {
+    "rows": 8,
+    "numeric_cells": 56,
+    "numeric_matches": 56,
+    "publication_matches": 8,
+    "fieldwork_matches": 8,
+    "late_chart_rows": 2,
+    "late_chart_all_match": 2,
+    "strict_certified": 0,
+    "new_admitted_inputs": 0
+  },
+  "tests_passed": 8,
+  "prior_ci": {
+    "run": 46168070152,
+    "conclusion": "success",
+    "jobs": 3
+  },
+  "limitations": [
+    "PDF copies on publisher site currently accessible; declared dates visually verified, not immutable historical capture.",
+    "Both direct downloads failed with curl 6 DNS; no PDF hash yet.",
+    "Copyright notice SRG-Trend/gfs.bern; open reuse licence not established; no PDF redistribution or new model data.",
+    "Five raw categories plus two derived totals; 56 checks are not independent.",
+    "March 2021 download endpoint returned unsupported application/octet-stream in web reader."
+  ],
+  "no_fit": true
+}

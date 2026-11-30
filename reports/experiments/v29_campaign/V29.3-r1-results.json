@@ -1,0 +1,138 @@
+{
+  "status": "complete",
+  "sources": {
+    "ofs": {
+      "file_sha256": "61bc7e0164940a47e008f5c646c45758c8bdf5feda0175c4bd6805405cc35be4",
+      "rows": 966627,
+      "columns": [
+        "municipality_id",
+        "vote_id",
+        "vote_key",
+        "vote_date",
+        "canton",
+        "votes_yes",
+        "votes_no",
+        "is_special_unit",
+        "is_tiebreak_question",
+        "is_provisional",
+        "flag_valid_gt_ballots",
+        "flag_yes_no_gt_valid"
+      ],
+      "projection_sha256": "ddaa165a9fa4ceed8cc096a5eae40516492e6d4ba1975298e93a4b8ce81171a6"
+    },
+    "swissvotes": {
+      "file_sha256": "654ad89e6cd35447f7d4c6c82bb83c336bb6fbf6f2a4ac0c3b81fe9575ae4182",
+      "rows": 680,
+      "columns": [
+        "vote_key",
+        "swissvotes_id",
+        "vote_date",
+        "is_tiebreak_question",
+        "rechtsform",
+        "d1e1",
+        "d2e1",
+        "d3e1",
+        "p-fdp",
+        "p-cvp",
+        "p-sps",
+        "p-svp",
+        "p-evp",
+        "p-gps",
+        "p-glp",
+        "p-bdp",
+        "p-mitte",
+        "br-pos",
+        "bv-pos",
+        "nr-pos",
+        "sr-pos",
+        "nrja",
+        "nrnein",
+        "srja",
+        "srnein",
+        "ja-lager",
+        "nein-lager",
+        "d1e2",
+        "d1e3",
+        "d2e2",
+        "d2e3",
+        "d3e2",
+        "d3e3",
+        "titel_off_f",
+        "titel_kurz_f"
+      ],
+      "projection_sha256": "117a2c047270e966ce1995e95ad5a0fdbe3765ae8c5520e2fcebe1284deb7446"
+    },
+    "statpop": {
+      "file_sha256": "0c791658249aea3e153c38ee63302cdd24f0d327a5dae68af0eaaf9d2a80754c",
+      "rows": 25320,
+      "columns": [
+        "municipality_id",
+        "year",
+        "available_from",
+        "pop_total",
+        "share_foreign",
+        "share_0_19",
+        "share_20_39",
+        "share_40_64",
+        "share_65_plus",
+        "share_80_plus",
+        "mean_age"
+      ],
+      "projection_sha256": "9cc27f57400542087c919723bcfe7819fd141b189efbc54b8747bbbcaa0896f3"
+    },
+    "elections": {
+      "file_sha256": "6fb8dd7b293b7ea9eb1d0577617fce9d8a67bafa4f251e60879ba7943095bdd0",
+      "rows": 160275,
+      "columns": [
+        "municipality_id",
+        "election_year",
+        "party_code",
+        "party_share",
+        "is_special_unit"
+      ],
+      "projection_sha256": "d4a8219485107f1f7aafaeaf9857c63603f2184f40fefdaa3ad032476b320812"
+    },
+    "typologies": {
+      "file_sha256": "0eb3d077f4a3235018391b8f5754c3298bb4c4edee1ed7a00b5fa5f4cc9e92ac",
+      "rows": 2110,
+      "columns": [
+        "municipality_id",
+        "urban_rural",
+        "language_region"
+      ],
+      "projection_sha256": "e84a226dd212bb4fda8076a6609b4994ec38c8ced402e94b5e9fc7a8c5e1d090"
+    }
+  },
+  "prepared_rows": 759706,
+  "prepared_objects": 362,
+  "prepared_dates": 126,
+  "last_date": "2022-09-25",
+  "dataset_sha256": "67ff2d331efb91a177c99b2b3afda76f698bf5471d8887ae0ac9d9b0691d0d4f",
+  "v292_dataset_sha256": "67ff2d331efb91a177c99b2b3afda76f698bf5471d8887ae0ac9d9b0691d0d4f",
+  "exact_prepared_bytes_equal": true,
+  "direct_control_sha256": "67ff2d331efb91a177c99b2b3afda76f698bf5471d8887ae0ac9d9b0691d0d4f",
+  "direct_control_matches_historical_pin": true,
+  "same_run_bytes_equal": true,
+  "same_run_content_comparison": {
+    "equal": true,
+    "schema_equal": true,
+    "row_count_equal": true,
+    "columns_checked": 113,
+    "different_columns": []
+  },
+  "historical_byte_gate_passed": true,
+  "historical_source_files_separate": true,
+  "os_level_isolation": false,
+  "new_fits": 0,
+  "new_scores": 0,
+  "evidence": {
+    "run": 46204152053,
+    "job": 141162853207,
+    "tests_passed": 5,
+    "artifact": 15287161152,
+    "artifact_digest": "sha256:40c466248e22a2b9f799f44c742f44162a602e513ad425679dea62b4a8ba2a38",
+    "ci_run": 46204152073,
+    "ci_success": 3,
+    "commit": "111fa02282691bb6bdf69af9dab928a6f4d497d6"
+  }
+}
