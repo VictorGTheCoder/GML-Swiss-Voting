@@ -496,10 +496,28 @@
       "new_fits": 0,
       "new_scores": 0,
       "promoted": false
+    },
+    {
+      "version": "V30.6d",
+      "status": "measured_support_and_redundancy",
+      "result": "reports/experiments/v30_campaign/V30.6d-national-support-results.json",
+      "candidate_objects": 22,
+      "explicit_train": 13,
+      "explicit_validation": 4,
+      "duplicate_v8_yes": 4,
+      "national_coverage": [
+        48,
+        52
+      ],
+      "new_admissions": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "reserved_targets_opened": false
     }
   ],
   "backlog": [
     "P0 V30.6a : adaptateur de capture vérifié sur blobs réels ; récupérer le ZIP V2 exact (SHA épinglé), vérifier dataset/features et reconstruire baseline et poids en scoring isolé, sans cibles ; côté officiel sous autorisation distincte et preuve de statut définitif. Préparer une capture indépendante V24.1. Ne pas répéter la recherche distante avant rétablissement du quota.",
+    "P1 V30.6d : support national mesuré 48/66, potentiel 52/66 seulement ; 4 oui de validation déjà présents dans V8. Ne pas répéter cette ablation. Prioriser provenance des ancrages existants et preuve indépendante homogène sur train pré-2016 ; 13 candidats explicites ne changent pas le replay structurel gelé. Nouvelle calibration uniquement si diagnostic distinct et admission.",
     "P1 V30.5n: fixed TF-IDF16 ablation completed and read back. Small legal overlay does not improve local MAE; do not rerun or optimize coverage flag. 53 train and 4 validation candidates remain unadmitted. Resume documentary benchmark only with substantial new evidence and coverage; preserve pinned five-text overlay durably.",
     "P1 V30.4a: vérifier l'artefact existant du workflow push dès accès disponible, ne pas relancer. V30.4b: 12/12 références à candidat unique après date de l'acte final, identité PDF et portée toujours non certifiées. Suspendre toute nouvelle requête Fedlex indistincte; pas de couverture train sur ce pilote.",
     "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
