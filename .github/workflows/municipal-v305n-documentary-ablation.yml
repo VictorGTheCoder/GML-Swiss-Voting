@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
-    if: github.head_ref == 'experiment/municipal-prospective-v2-protocol-20261129' || github.ref == 'refs/heads/experiment/municipal-prospective-v2-protocol-20261129'
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.sha == '4512f5be822c0cceea4f0232e1f321eeb57e8ac9'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
