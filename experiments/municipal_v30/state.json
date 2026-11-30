@@ -459,19 +459,54 @@
       "strict_forecast_ready": false,
       "reserved_targets_opened": false,
       "promoted": false
+    },
+    {
+      "version": "V30.6a",
+      "status": "prospective_capture_canonicalization_verified_on_real_blobs",
+      "inspected_commit": "cef75008f98971399c2890aca35a54f53d9ebb24",
+      "code_commit": "d9282650f9e4be0f719d53a8b789feaae96f2f54",
+      "capture_git_blob": "ef8db97e9de643365d85930e7a2a6a16e48117dd",
+      "summary_git_blob": "3e3862f536432e5ad1a472925c584894f95632d1",
+      "rows": 8420,
+      "objects": 4,
+      "municipalities": 2105,
+      "padded_rows": 1956,
+      "padded_municipalities": 489,
+      "canonical_keys": 8420,
+      "collisions": 0,
+      "summary_objects": 4,
+      "max_unweighted_mean_delta": 6.661338147750939e-16,
+      "declared_weight_rows": 8420,
+      "verified_individual_weights": 0,
+      "pure_js_tests_passed": 14,
+      "node_io_tested": false,
+      "archive": {
+        "name": "GML_municipal_v2_20261123.zip",
+        "size_bytes": 25016574,
+        "sha256": "072f4bdea6fbab398fa9b4f17fd25ca051d0d02720fde5ca849cefacc96bc37e",
+        "recovered": false,
+        "blocker": "library search empty; remote monthly quota; previous CI runs have no artifacts"
+      },
+      "prior_ci": {
+        "run": 46364321272,
+        "successful_jobs": 3
+      },
+      "official_final_status": "unverified",
+      "reserved_targets_opened": false,
+      "new_fits": 0,
+      "new_scores": 0,
+      "promoted": false
     }
   ],
   "backlog": [
-    "P0: recover and verify frozen V2 baseline and ex-ante weights from an independent existing source, confirm only publication status without accessing reserved targets; separate authorized scoring. Prepare independent reproducible V24.1 capture.",
+    "P0 V30.6a : adaptateur de capture vérifié sur blobs réels ; récupérer le ZIP V2 exact (SHA épinglé), vérifier dataset/features et reconstruire baseline et poids en scoring isolé, sans cibles ; côté officiel sous autorisation distincte et preuve de statut définitif. Préparer une capture indépendante V24.1. Ne pas répéter la recherche distante avant rétablissement du quota.",
     "P1 V30.5n: fixed TF-IDF16 ablation completed and read back. Small legal overlay does not improve local MAE; do not rerun or optimize coverage flag. 53 train and 4 validation candidates remain unadmitted. Resume documentary benchmark only with substantial new evidence and coverage; preserve pinned five-text overlay durably.",
     "P1 V30.4a: vérifier l'artefact existant du workflow push dès accès disponible, ne pas relancer. V30.4b: 12/12 références à candidat unique après date de l'acte final, identité PDF et portée toujours non certifiées. Suspendre toute nouvelle requête Fedlex indistincte; pas de couverture train sur ce pilote.",
-    "P0: preserve V2 capture and reconstruct frozen baseline/weights without reserved target access; separate authorized prospective scoring; no promotion.",
     "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
     "P1 V30.3a: 11 explicit partial geographic values on 4 objects / 2 dates J-11; 0 complete five-category waves; stop repeating failed APS chart retrieval. Only resume on genuinely new access path.",
     "P1: shift next passage to official historical documentary coverage and older training objects; V12 gaps, target-blind roster; no repeated downloads without new proof.",
     "P1: fixed matched ablation with/without admitted new source on full population and covered support; preserve reference.",
-    "P2: OS isolation and remaining vintage checks, proportional to impact.",
-    "P0 V2: les runs 45184663188 et 45182557773 ne publient aucun artefact; rechercher le dataset/poids figés via un autre emplacement vérifiable, sans régénération ni cible réservée."
+    "P2: OS isolation and remaining vintage checks, proportional to impact."
   ],
   "latest_exploratory_numeric_minimum": {
     "version": "V30.5n matched_title",
