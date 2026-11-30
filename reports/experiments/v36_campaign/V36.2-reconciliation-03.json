@@ -1,0 +1,543 @@
+{
+  "version": "V36.2-reconciliation-03",
+  "date": "2026-11-30",
+  "base_commit": "644811981949cc2418b867a4ba719e753d29fedb",
+  "status": "candidate_only",
+  "archive": {
+    "sha256": "61cc93e51856f055b8adeed6cc253c449f440a4c028d1bf9e7ddffd9a2a4ae18",
+    "recalculated_this_pass": true,
+    "roster": 257,
+    "plan_key_date_fnv64": "54e37f1038b179b9",
+    "plan_key_date_bytes": 4111
+  },
+  "source_map": {
+    "workflow_run": 46440304183,
+    "jobs_success": 10,
+    "nonexpired_artifacts": 10,
+    "new_zip_downloads": 0,
+    "artifact_binary_recheck": false,
+    "brochures": [
+      "https://www.bk.admin.ch/dam/de/sd-web/xf0Z0N5rKQ0m/1986-09-28_erlaeuterungen_des_bundesrates.pdf",
+      "https://www.bk.admin.ch/dam/fr/sd-web/0F9fBNWFrlc5/erlaeuterungen_desbundesrates26091993.pdf",
+      "https://www.bk.admin.ch/dam/de/sd-web/7MLO9oDm0UxD/erlaeuterungen_desbundesrates24092000.pdf"
+    ]
+  },
+  "coverage": {
+    "total": 257,
+    "first_pass": 257,
+    "original_publication_evidence": 183,
+    "additional_chronology_evidence_prior": 3,
+    "additional_preballot_brochure_this_pass": 4,
+    "remaining_without_new_chronology_evidence": 67,
+    "by_split": {
+      "candidate_1981_1989": {
+        "total": 55,
+        "original": 55,
+        "new_chronology_this_pass": 0
+      },
+      "train_1990_2015": {
+        "total": 161,
+        "original": 113,
+        "new_chronology_this_pass": 4
+      },
+      "validation_2016_2022": {
+        "total": 41,
+        "original": 15,
+        "new_chronology_this_pass": 0
+      }
+    },
+    "shared_pdf_scope_second_read_this_pass": 4,
+    "shared_pdf_scope_not_rechecked": 4,
+    "independent_review_completed": 0,
+    "admitted": 0,
+    "prior_104_pending": 104
+  },
+  "reviews": [
+    {
+      "vote_id": "3391",
+      "vote_date": "1986-09-28",
+      "theme": "culture",
+      "text_sha256": "052c636688890d625106f320189bcd054424b2e54ea8a43496ecb37c979c5b46",
+      "source_url": "https://www.bk.admin.ch/dam/de/sd-web/xf0Z0N5rKQ0m/1986-09-28_erlaeuterungen_des_bundesrates.pdf",
+      "act_date": "1985-12-20",
+      "publication_date": null,
+      "scope_review": "art. 1 initiative uniquement",
+      "visual_review": "text_only_screenshot_timeout",
+      "availability_type": "brochure officielle préparée pour le scrutin; date exacte de diffusion non attestée",
+      "effects": [
+        {
+          "subtheme": "création et patrimoine",
+          "instrument_family": "institution_procedure",
+          "direction": "étendre",
+          "scope": "Mandat fédéral de soutien à la création, de protection du patrimoine et d'accès à la culture.",
+          "article": "art. 27septies al. 1–2",
+          "printed_page": 2,
+          "numbers": [],
+          "conditions": "Respect de la souveraineté culturelle cantonale, des minorités et régions défavorisées."
+        },
+        {
+          "subtheme": "budget culturel",
+          "instrument_family": "financement_soutien",
+          "direction": "introduire",
+          "scope": "Affectation annuelle d'une fraction des dépenses budgétées fédérales.",
+          "article": "art. 27septies al. 3",
+          "printed_page": 2,
+          "numbers": [
+            {
+              "value": 1,
+              "unit": "%",
+              "meaning": "fraction annuelle"
+            },
+            {
+              "value": 25,
+              "unit": "%",
+              "meaning": "variation possible du montant"
+            }
+          ],
+          "conditions": "Ajustement par le Parlement selon situation financière."
+        },
+        {
+          "subtheme": "mise en œuvre",
+          "instrument_family": "echeance_transition",
+          "direction": "introduire",
+          "scope": "Dispositions d'exécution par loi ou arrêté de portée générale; dépenses transitoires suivant droit existant.",
+          "article": "al. 4 et disposition transitoire",
+          "printed_page": 2,
+          "numbers": [],
+          "conditions": null
+        }
+      ],
+      "remaining": "Capture visuelle échouée; relire acte et comparer au droit antérieur; ne pas confondre avec contre-projet.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "3392",
+      "vote_date": "1986-09-28",
+      "theme": "culture",
+      "text_sha256": "052c636688890d625106f320189bcd054424b2e54ea8a43496ecb37c979c5b46",
+      "source_url": "https://www.bk.admin.ch/dam/de/sd-web/xf0Z0N5rKQ0m/1986-09-28_erlaeuterungen_des_bundesrates.pdf",
+      "act_date": "1985-12-20",
+      "publication_date": null,
+      "scope_review": "art. 2 contre-projet uniquement",
+      "visual_review": "text_only_screenshot_timeout",
+      "availability_type": "brochure officielle préparée pour le scrutin; date exacte de diffusion non attestée",
+      "effects": [
+        {
+          "subtheme": "prise en compte culturelle",
+          "instrument_family": "institution_procedure",
+          "direction": "introduire",
+          "scope": "Obligation de considérer besoins culturels et diversité dans l'ensemble des tâches fédérales.",
+          "article": "art. 27septies al. 1",
+          "printed_page": 2,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "soutien culturel",
+          "instrument_family": "financement_soutien",
+          "direction": "étendre",
+          "scope": "Habilitation à soutenir les cantons et acteurs privés et à prendre des mesures propres.",
+          "article": "art. 27septies al. 2",
+          "printed_page": 2,
+          "numbers": [],
+          "conditions": "Pas de quota chiffré ni d'obligation de financement dans cette clause."
+        }
+      ],
+      "remaining": "Capture visuelle échouée; revue du droit antérieur et tiers.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "3970",
+      "vote_date": "1993-09-26",
+      "theme": "assurance maladie",
+      "text_sha256": null,
+      "source_url": "https://www.bk.admin.ch/dam/fr/sd-web/0F9fBNWFrlc5/erlaeuterungen_desbundesrates26091993.pdf",
+      "act_date": "1992-10-09",
+      "publication_date": null,
+      "scope_review": "texte soumis p.21–23; arrêté urgent déjà en vigueur",
+      "visual_review": "printed_pages_21_23_seen_22_missing",
+      "availability_type": "brochure officielle préparée pour le scrutin; date exacte de diffusion non attestée",
+      "effects": [
+        {
+          "subtheme": "tarifs ambulatoires",
+          "instrument_family": "prix_normes",
+          "direction": "maintenir",
+          "scope": "Maintien du plafonnement des tarifs 1993 au niveau de référence.",
+          "article": "art. 1",
+          "printed_page": 21,
+          "numbers": [],
+          "conditions": "Références 30.06.1992; médicaments 15.09.1992; dérogations conditionnelles 1993/1994 et conventions intercantonales."
+        },
+        {
+          "subtheme": "tarifs hospitaliers",
+          "instrument_family": "prix_normes",
+          "direction": "maintenir",
+          "scope": "Maintien du plafond de hausse lié à l'évolution générale des prix et salaires.",
+          "article": "art. 2",
+          "printed_page": 21,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "prestations de base",
+          "instrument_family": "prestation_assurance",
+          "direction": "maintenir",
+          "scope": "Maintien de la délimitation des prestations obligatoires, extensions facultatives énumérées.",
+          "article": "art. 7",
+          "printed_page": 23,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "planification sanitaire",
+          "instrument_family": "institution_procedure",
+          "direction": "maintenir",
+          "scope": "Maintien de la planification cantonale et intercantonale coordonnée.",
+          "article": "art. 8",
+          "printed_page": 23,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "validité",
+          "instrument_family": "echeance_transition",
+          "direction": "maintenir",
+          "scope": "Arrêté en vigueur dès le 01.01.1993; échéance au plus tard le 31.12.1994.",
+          "article": "art. 9",
+          "printed_page": 23,
+          "numbers": [],
+          "conditions": null
+        }
+      ],
+      "remaining": "Page 22 non obtenue malgré deux indices renvoyant p.23; ne pas déclarer exhaustif; date FF et hash alternatif manquants.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "3980",
+      "vote_date": "1993-09-26",
+      "theme": "assurance chômage",
+      "text_sha256": null,
+      "source_url": "https://www.bk.admin.ch/dam/fr/sd-web/0F9fBNWFrlc5/erlaeuterungen_desbundesrates26091993.pdf",
+      "act_date": "1993-03-19",
+      "publication_date": null,
+      "scope_review": "texte soumis p.30–31; arrêté urgent déjà en vigueur",
+      "visual_review": "printed_pages_30_31_seen",
+      "availability_type": "brochure officielle préparée pour le scrutin; date exacte de diffusion non attestée",
+      "effects": [
+        {
+          "subtheme": "travail convenable",
+          "instrument_family": "prestation_assurance",
+          "direction": "maintenir",
+          "scope": "Maintien de la règle de travail convenable pendant le versement d'indemnités compensatoires.",
+          "article": "art. 16 al. 1bis",
+          "printed_page": 30,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "indemnité journalière",
+          "instrument_family": "prestation_assurance",
+          "direction": "maintenir",
+          "scope": "Maintien du taux conditionnel d'indemnité.",
+          "article": "art. 22 al. 1bis",
+          "printed_page": 30,
+          "numbers": [
+            {
+              "value": 70,
+              "unit": "%",
+              "meaning": "gain assuré"
+            },
+            {
+              "value": 130,
+              "unit": "CHF",
+              "meaning": "seuil strict de l'indemnité journalière"
+            }
+          ],
+          "conditions": "Conditions cumulatives a–d, dont absence de droit à certaines allocations, absence de garde/autorité parentale exclusive au sens de la clause et absence d'invalidité."
+        },
+        {
+          "subtheme": "gain assuré",
+          "instrument_family": "prestation_assurance",
+          "direction": "maintenir",
+          "scope": "Prise en compte des indemnités complémentaires pour le calcul du gain assuré basé sur un gain intermédiaire.",
+          "article": "art. 23 al. 4",
+          "printed_page": 30,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "durée indemnisation",
+          "instrument_family": "prestation_assurance",
+          "direction": "maintenir",
+          "scope": "Possibilité de prolongation en cas de chômage prononcé et persistant.",
+          "article": "art. 35 al. 2",
+          "printed_page": 31,
+          "numbers": [
+            {
+              "value": 12,
+              "unit": "périodes de décompte",
+              "meaning": "prolongation maximale"
+            }
+          ],
+          "conditions": null
+        },
+        {
+          "subtheme": "contrôle",
+          "instrument_family": "institution_procedure",
+          "direction": "maintenir",
+          "scope": "Absence ordinaire de pointage en réduction d'horaire; exception ordonnée par canton.",
+          "article": "art. 40",
+          "printed_page": 31,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "programmes d'occupation",
+          "instrument_family": "financement_soutien",
+          "direction": "maintenir",
+          "scope": "Possibilité de majorer les montants de financement des programmes pour chômeurs encore indemnisables.",
+          "article": "art. 75 al. 1bis",
+          "printed_page": 31,
+          "numbers": [
+            {
+              "value": 85,
+              "unit": "%",
+              "meaning": "maximum ordinaire de la majoration prévue"
+            },
+            {
+              "value": 100,
+              "unit": "%",
+              "meaning": "cas exceptionnels"
+            }
+          ],
+          "conditions": null
+        },
+        {
+          "subtheme": "validité",
+          "instrument_family": "echeance_transition",
+          "direction": "maintenir",
+          "scope": "Arrêté en vigueur dès le 01.04.1993 et valable jusqu'au 31.12.1995; abrogation anticipée possible.",
+          "article": "II",
+          "printed_page": 31,
+          "numbers": [],
+          "conditions": null
+        }
+      ],
+      "remaining": "Art.27 et 28: contexte du droit antérieur nécessaire; date FF et hash alternatif manquants.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "4651",
+      "vote_date": "2000-09-24",
+      "theme": "énergie",
+      "text_sha256": "f8765b68919d461b8a4b77839de8921acbce7e71e7ee76c67a1d3a3afc28782b",
+      "source_url": "https://www.bk.admin.ch/dam/de/sd-web/7MLO9oDm0UxD/erlaeuterungen_desbundesrates24092000.pdf",
+      "act_date": "1999-10-08",
+      "publication_date": null,
+      "scope_review": "question 1 p.4, art.1 p.12–13; contre-projet exclu",
+      "visual_review": "printed_pages_4_12_13_seen",
+      "availability_type": "brochure officielle préparée pour le scrutin; date exacte de diffusion non attestée",
+      "effects": [
+        {
+          "subtheme": "énergie non renouvelable",
+          "instrument_family": "fiscalite_redevance",
+          "direction": "introduire",
+          "scope": "Redevance indexée sur consommation finale non renouvelable.",
+          "article": "art. 89 al. 6 let. a",
+          "printed_page": 12,
+          "numbers": [
+            {
+              "value": 0.1,
+              "unit": "centime/kWh",
+              "meaning": "initial"
+            },
+            {
+              "value": 0.5,
+              "unit": "centime/kWh",
+              "meaning": "plein taux"
+            }
+          ],
+          "conditions": "Possibilité de substitution par taxes énergétiques non affectées; régimes spéciaux entreprises énergivores."
+        },
+        {
+          "subtheme": "solaire et efficacité",
+          "instrument_family": "financement_soutien",
+          "direction": "introduire",
+          "scope": "Affectation d'une part minimale au solaire et promotion de l'efficacité énergétique.",
+          "article": "art. 89 al. 6",
+          "printed_page": 12,
+          "numbers": [
+            {
+              "value": 50,
+              "unit": "%",
+              "meaning": "minimum du produit au solaire"
+            }
+          ],
+          "conditions": "Solaire sur surfaces bâties; intérêts régionaux et protection patrimoniale."
+        },
+        {
+          "subtheme": "transition et échéance",
+          "instrument_family": "echeance_transition",
+          "direction": "introduire",
+          "scope": "Ordonnance supplétive si loi non applicable dans le délai; montée en charge puis extinction.",
+          "article": "art. 197 ch.1 al.1",
+          "printed_page": 13,
+          "numbers": [
+            {
+              "value": 3,
+              "unit": "ans",
+              "meaning": "délai législation"
+            },
+            {
+              "value": 5,
+              "unit": "ans",
+              "meaning": "plein taux après entrée en vigueur des dispositions"
+            },
+            {
+              "value": 20,
+              "unit": "ans",
+              "meaning": "extinction après plein taux"
+            }
+          ],
+          "conditions": null
+        },
+        {
+          "subtheme": "installations existantes",
+          "instrument_family": "financement_soutien",
+          "direction": "étendre",
+          "scope": "Contributions aux installations solaires récemment mises en service.",
+          "article": "art. 197 ch.1 al.2",
+          "printed_page": 13,
+          "numbers": [
+            {
+              "value": 1,
+              "unit": "an",
+              "meaning": "âge maximal à acceptation"
+            }
+          ],
+          "conditions": null
+        }
+      ],
+      "remaining": "Chronologie brochure sans date exacte; vérifier date FF, revue tiers.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "4652",
+      "vote_date": "2000-09-24",
+      "theme": "énergie",
+      "text_sha256": "f8765b68919d461b8a4b77839de8921acbce7e71e7ee76c67a1d3a3afc28782b",
+      "source_url": "https://www.bk.admin.ch/dam/de/sd-web/7MLO9oDm0UxD/erlaeuterungen_desbundesrates24092000.pdf",
+      "act_date": "1999-10-08",
+      "publication_date": null,
+      "scope_review": "question 2 p.4, art.2 p.13–14; initiative exclue",
+      "visual_review": "printed_pages_4_13_14_seen",
+      "availability_type": "brochure officielle préparée pour le scrutin; date exacte de diffusion non attestée",
+      "effects": [
+        {
+          "subtheme": "énergie non renouvelable",
+          "instrument_family": "fiscalite_redevance",
+          "direction": "introduire",
+          "scope": "Redevance affectée selon contenu énergétique non renouvelable.",
+          "article": "art.197 ch.1 al.1",
+          "printed_page": 13,
+          "numbers": [
+            {
+              "value": 0.3,
+              "unit": "centime/kWh",
+              "meaning": "taux"
+            }
+          ],
+          "conditions": "Exceptions procédés fortement dépendants et allégements en cas de rigueur."
+        },
+        {
+          "subtheme": "renouvelables, efficacité, hydraulique",
+          "instrument_family": "financement_soutien",
+          "direction": "introduire",
+          "scope": "Trois emplois distincts avec minimum pour chacun.",
+          "article": "art.197 ch.1 al.2–3",
+          "printed_page": 13,
+          "numbers": [
+            {
+              "value": 25,
+              "unit": "%",
+              "meaning": "minimum du produit par chacun des trois usages"
+            }
+          ],
+          "conditions": "Priorités industrielles; possibilité de financement international sous conditions; respect environnement et paysage."
+        },
+        {
+          "subtheme": "durée",
+          "instrument_family": "echeance_transition",
+          "direction": "introduire",
+          "scope": "Fin de compétence après dix ans, prolongeable par loi; réduction ou suppression anticipée possible.",
+          "article": "art.197 ch.1 al.5,7",
+          "printed_page": 14,
+          "numbers": [
+            {
+              "value": 10,
+              "unit": "ans",
+              "meaning": "durée initiale"
+            },
+            {
+              "value": 5,
+              "unit": "ans",
+              "meaning": "prolongation maximale"
+            }
+          ],
+          "conditions": null
+        },
+        {
+          "subtheme": "articulation avec autre redevance",
+          "instrument_family": "fiscalite_redevance",
+          "direction": "réallouer",
+          "scope": "Suppression de la redevance de soutien si la redevance spéciale de l'art.89 al.7 est perçue; financement de substitution.",
+          "article": "art.197 ch.1 al.6",
+          "printed_page": 14,
+          "numbers": [
+            {
+              "value": 450000000,
+              "unit": "CHF/an",
+              "meaning": "moyenne affectée en cas de substitution"
+            }
+          ],
+          "conditions": null
+        }
+      ],
+      "remaining": "Chronologie brochure sans date exacte; vérifier date FF et revue tiers.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    }
+  ],
+  "decision_log_fr": [
+    "Ne pas additionner les corrections aux 257 clés. Les brochures contemporaines établissent la portée soumise au scrutin mais pas une date exacte de publication; le hash des nouvelles brochures n'a pas été recalculé.",
+    "Pour les arrêtés urgents de 1993, un oui maintient un dispositif déjà en vigueur. Les directions ci-dessus sont relatives à la situation au scrutin, pas au droit antérieur à l'arrêté; une comparaison distincte doit conserver les deux référentiels.",
+    "Les pages juridiques de 2000 distinguent clairement initiative, contre-projet et troisième redevance; ne pas importer les dispositions des autres objets. Les deux objets de 1986 restent en attente d'inspection visuelle.",
+    "Tentatives infructueuses: page FR BK 1982/2002 non accessible; screenshot 1986 timeout; p.22 de la brochure 1993 non obtenue via deux indices. Ne pas convertir ces lacunes en absence de source."
+  ],
+  "backlog": [
+    "Reprendre les quatre autres clés multi-objet (3111/3112, 4891/4892) via brochures officielles et actes; obtenir p.22 en 1993 par édition alternative et dater FF.",
+    "Résoudre les 67 lacunes de chronologie restantes, préserver les 104 anciennes annotations et effectuer revue indépendante; aucune admission automatique.",
+    "V36.3 bloqué; maintenir V24.1 et les cibles réservées intacts."
+  ],
+  "reference_v24_1": 6.950427808889042,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false
+}
