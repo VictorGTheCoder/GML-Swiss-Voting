@@ -1,0 +1,48 @@
+name: V36.1 historical legal corpus
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - .github/workflows/municipal-v361-legal-corpus.yml
+      - experiments/municipal_v30/acquire_v36_documents.py
+      - reports/experiments/v36_campaign/V36.1-plan.json
+permissions:
+  contents: read
+concurrency:
+  group: v361-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  acquisition:
+    if: github.event.pull_request.head.ref == 'experiment/municipal-v36-legal-corpus-20261130'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: One-shot gate
+        id: gate
+        run: |
+          if [ "$(git log -1 --format=%s)" = "V36: launch one-shot historical document acquisition" ]; then
+            echo 'run=true' >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.gate.outputs.run == 'true'
+        run: python3 experiments/municipal_v30/acquire_v36_documents.py --self-test
+      - if: steps.gate.outputs.run == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+      - if: steps.gate.outputs.run == 'true'
+        run: python3 experiments/municipal_v30/acquire_v36_documents.py --shard ${{ matrix.shard }}
+        timeout-minutes: 22
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.gate.outputs.run == 'true'
+        with:
+          name: v361-legal-candidates-${{ matrix.shard }}
+          path: artifacts/v36/${{ matrix.shard }}/
+          if-no-files-found: error
+          retention-days: 90
