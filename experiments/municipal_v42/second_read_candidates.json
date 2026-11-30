@@ -1,5 +1,135 @@
 [
   {
+    "vote_id": "3970",
+    "vote_date": "1993-09-26",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prix_normes",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Maintien du plafonnement des tarifs 1993 au niveau de référence.",
+        "subtheme": "tarifs ambulatoires"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Maintien du plafond de hausse lié à l'évolution générale des prix et salaires.",
+        "subtheme": "tarifs hospitaliers"
+      },
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Maintien de la délimitation des prestations obligatoires, extensions facultatives énumérées.",
+        "subtheme": "prestations de base"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Maintien de la planification cantonale et intercantonale coordonnée.",
+        "subtheme": "planification sanitaire"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Arrêté en vigueur dès le 01.01.1993; échéance au plus tard le 31.12.1994.",
+        "subtheme": "validité"
+      }
+    ]
+  },
+  {
+    "vote_id": "3980",
+    "vote_date": "1993-09-26",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Maintien de la règle de travail convenable pendant le versement d'indemnités compensatoires.",
+        "subtheme": "travail convenable"
+      },
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 70,
+            "unit": "%",
+            "meaning": "gain assuré"
+          },
+          {
+            "value": 130,
+            "unit": "CHF",
+            "meaning": "seuil strict de l'indemnité journalière"
+          }
+        ],
+        "scope": "Maintien du taux conditionnel d'indemnité.",
+        "subtheme": "indemnité journalière"
+      },
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Prise en compte des indemnités complémentaires pour le calcul du gain assuré basé sur un gain intermédiaire.",
+        "subtheme": "gain assuré"
+      },
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 12,
+            "unit": "périodes de décompte",
+            "meaning": "prolongation maximale"
+          }
+        ],
+        "scope": "Possibilité de prolongation en cas de chômage prononcé et persistant.",
+        "subtheme": "durée indemnisation"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Absence ordinaire de pointage en réduction d'horaire; exception ordonnée par canton.",
+        "subtheme": "contrôle"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 85,
+            "unit": "%",
+            "meaning": "maximum ordinaire de la majoration prévue"
+          },
+          {
+            "value": 100,
+            "unit": "%",
+            "meaning": "cas exceptionnels"
+          }
+        ],
+        "scope": "Possibilité de majorer les montants de financement des programmes pour chômeurs encore indemnisables.",
+        "subtheme": "programmes d'occupation"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Arrêté en vigueur dès le 01.04.1993 et valable jusqu'au 31.12.1995; abrogation anticipée possible.",
+        "subtheme": "validité"
+      }
+    ]
+  },
+  {
     "vote_id": "4370",
     "vote_date": "1997-09-28",
     "independent_review": "pending",
@@ -74,6 +204,187 @@
         ],
         "scope": "Abroger les subventions exceptionnelles à fonds perdu et prévoir des prêts fédéraux et cantonaux si réserves et cotisations insuffisantes.",
         "subtheme": "financement"
+      }
+    ]
+  },
+  {
+    "vote_id": "4440",
+    "vote_date": "1998-09-27",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "diminuer",
+        "numbers": [
+          {
+            "value": 64,
+            "unit": "ans",
+            "meaning": "seuil dans révision citée"
+          },
+          {
+            "value": 62,
+            "unit": "ans",
+            "meaning": "seuil de remplacement"
+          }
+        ],
+        "scope": "Dans les quatre dispositions citées de la dixième révision, remplacer 64 ans par 62 ans.",
+        "subtheme": "seuils AVS"
+      },
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "mixte",
+        "numbers": [
+          {
+            "value": 1,
+            "unit": "an",
+            "meaning": "anticipation"
+          },
+          {
+            "value": 2,
+            "unit": "ans",
+            "meaning": "anticipation alternative"
+          },
+          {
+            "value": 64,
+            "unit": "ans",
+            "meaning": "âge ouvrant droit anticipé"
+          },
+          {
+            "value": 63,
+            "unit": "ans",
+            "meaning": "âge ouvrant droit anticipé alternatif"
+          }
+        ],
+        "scope": "Fixer les modalités d'anticipation masculine, absence de rente pour enfant pendant anticipation et réduction actuarielle des rentes concernées.",
+        "subtheme": "rente anticipée"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "mixte",
+        "numbers": [
+          {
+            "value": 4,
+            "unit": "ans",
+            "meaning": "délai après entrée en vigueur"
+          },
+          {
+            "value": 63,
+            "unit": "ans",
+            "meaning": "âge masculin"
+          }
+        ],
+        "scope": "Modifier la disposition transitoire d, supprimer ses alinéas 1 et 3 et prévoir l'anticipation à 63 ans pour les hommes après quatre ans; limiter la validité à l'entrée en vigueur de la 11e révision.",
+        "subtheme": "transition AVS"
+      }
+    ]
+  },
+  {
+    "vote_id": "4550",
+    "vote_date": "1999-06-13",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Conserver un régime déjà en vigueur depuis le 1 juillet 1998, jusqu'à remplacement législatif ou au plus tard fin 2000.",
+        "subtheme": "maintien des mesures urgentes"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "restreindre",
+        "numbers": [
+          {
+            "value": 48,
+            "unit": "heures",
+            "qualifier": "délai documents"
+          }
+        ],
+        "scope": "Non-entrée en matière en cas d'absence de documents, tromperie d'identité ou dépôt abusif selon les cas.",
+        "subtheme": "recevabilité"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Obligation de collaboration aux documents de voyage et possibilité d'exécution immédiate dans les cas visés.",
+        "subtheme": "renvoi"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "étendre",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "mois",
+            "qualifier": "maximum"
+          }
+        ],
+        "scope": "Détention préparatoire en cas de violation d'une interdiction d'entrée sans renvoi immédiat possible.",
+        "subtheme": "détention administrative"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Préserver les dispositions correspondantes de la nouvelle loi d'asile qui seraient supprimées ou remplacées en cas de non.",
+        "subtheme": "articulation législative"
+      }
+    ]
+  },
+  {
+    "vote_id": "4560",
+    "vote_date": "1999-06-13",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "autorisation_ouverture",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Maintenir les autorisations exceptionnelles de traitement sous contrôle spécialisé; arrêté urgent déjà entré en vigueur.",
+        "subtheme": "traitement spécialisé"
+      },
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 18,
+            "unit": "ans",
+            "qualifier": "âge minimal"
+          },
+          {
+            "value": 2,
+            "unit": "ans",
+            "qualifier": "dépendance minimale"
+          },
+          {
+            "value": 2,
+            "unit": "tentatives",
+            "qualifier": "traitements interrompus, alternative état de santé"
+          }
+        ],
+        "scope": "Conditions cumulatives d'accès, incluant âge, ancienneté de dépendance, antécédents thérapeutiques ou état de santé et déficits associés.",
+        "subtheme": "éligibilité thérapeutique"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Réexamen périodique des thérapies et traitement des données nécessaires avec garanties de protection.",
+        "subtheme": "suivi et données"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Application jusqu'à la révision de la loi, au plus tard le 31 décembre 2004.",
+        "subtheme": "expiration"
       }
     ]
   },
@@ -257,6 +568,148 @@
     ]
   },
   {
+    "vote_id": "4651",
+    "vote_date": "2000-09-24",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 0.1,
+            "unit": "centime/kWh",
+            "meaning": "initial"
+          },
+          {
+            "value": 0.5,
+            "unit": "centime/kWh",
+            "meaning": "plein taux"
+          }
+        ],
+        "scope": "Redevance indexée sur consommation finale non renouvelable.",
+        "subtheme": "énergie non renouvelable"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 50,
+            "unit": "%",
+            "meaning": "minimum du produit au solaire"
+          }
+        ],
+        "scope": "Affectation d'une part minimale au solaire et promotion de l'efficacité énergétique.",
+        "subtheme": "solaire et efficacité"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "ans",
+            "meaning": "délai législation"
+          },
+          {
+            "value": 5,
+            "unit": "ans",
+            "meaning": "plein taux après entrée en vigueur des dispositions"
+          },
+          {
+            "value": 20,
+            "unit": "ans",
+            "meaning": "extinction après plein taux"
+          }
+        ],
+        "scope": "Ordonnance supplétive si loi non applicable dans le délai; montée en charge puis extinction.",
+        "subtheme": "transition et échéance"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "étendre",
+        "numbers": [
+          {
+            "value": 1,
+            "unit": "an",
+            "meaning": "âge maximal à acceptation"
+          }
+        ],
+        "scope": "Contributions aux installations solaires récemment mises en service.",
+        "subtheme": "installations existantes"
+      }
+    ]
+  },
+  {
+    "vote_id": "4652",
+    "vote_date": "2000-09-24",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 0.3,
+            "unit": "centime/kWh",
+            "meaning": "taux"
+          }
+        ],
+        "scope": "Redevance affectée selon contenu énergétique non renouvelable.",
+        "subtheme": "énergie non renouvelable"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 25,
+            "unit": "%",
+            "meaning": "minimum du produit par chacun des trois usages"
+          }
+        ],
+        "scope": "Trois emplois distincts avec minimum pour chacun.",
+        "subtheme": "renouvelables, efficacité, hydraulique"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 10,
+            "unit": "ans",
+            "meaning": "durée initiale"
+          },
+          {
+            "value": 5,
+            "unit": "ans",
+            "meaning": "prolongation maximale"
+          }
+        ],
+        "scope": "Fin de compétence après dix ans, prolongeable par loi; réduction ou suppression anticipée possible.",
+        "subtheme": "durée"
+      },
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "réallouer",
+        "numbers": [
+          {
+            "value": 450000000,
+            "unit": "CHF/an",
+            "meaning": "moyenne affectée en cas de substitution"
+          }
+        ],
+        "scope": "Suppression de la redevance de soutien si la redevance spéciale de l'art.89 al.7 est perçue; financement de substitution.",
+        "subtheme": "articulation avec autre redevance"
+      }
+    ]
+  },
+  {
     "vote_id": "4660",
     "vote_date": "2000-09-24",
     "independent_review": "pending",
@@ -419,6 +872,101 @@
     ]
   },
   {
+    "vote_id": "4740",
+    "vote_date": "2001-03-04",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Objectif constitutionnel d'adhésion et ouverture immédiate de négociations.",
+        "subtheme": "négociations"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Adhésion effective soumise à un vote ultérieur du peuple et des cantons.",
+        "subtheme": "ratification"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Protection des acquis démocratiques, fédéralistes, sociaux et écologiques; consultation des cantons.",
+        "subtheme": "garanties et cantons"
+      }
+    ]
+  },
+  {
+    "vote_id": "4750",
+    "vote_date": "2001-03-04",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "autorisation_ouverture",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Reconnaître les médicaments autorisés en France, Italie, Allemagne et Autriche sans autorisation suisse spéciale.",
+        "subtheme": "autorisation"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Délivrer les génériques dans les conditions prévues et les produits remboursés les moins chers selon liste annuelle.",
+        "subtheme": "génériques"
+      },
+      {
+        "instrument_family": "abrogation_suppression",
+        "direction": "supprimer",
+        "numbers": [],
+        "scope": "Abroger les dispositions légales et réglementaires contraires.",
+        "subtheme": "droit contraire"
+      }
+    ]
+  },
+  {
+    "vote_id": "4760",
+    "vote_date": "2001-03-04",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prix_normes",
+        "direction": "diminuer",
+        "numbers": [
+          {
+            "value": 30,
+            "unit": "km/h",
+            "qualifier": "limite générale"
+          }
+        ],
+        "scope": "Fixer la limite générale en localité à 30 km/h.",
+        "subtheme": "vitesse générale"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 1,
+            "unit": "an",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "Édicter les dispositions et ordonner les limites locales dans l'année suivant acceptation.",
+        "subtheme": "mise en œuvre"
+      }
+    ]
+  },
+  {
     "vote_id": "4790",
     "vote_date": "2001-06-10",
     "independent_review": "pending",
@@ -431,6 +979,227 @@
         "numbers": [],
         "scope": "Supprimer l'approbation fédérale de la création de diocèses.",
         "subtheme": "diocèses"
+      }
+    ]
+  },
+  {
+    "vote_id": "4800",
+    "vote_date": "2001-12-02",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prix_normes",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Plafond de dépenses lié aux recettes estimées et à la conjoncture; équilibre durable déjà inscrit, al.1 inchangé.",
+        "subtheme": "plafond budgétaire"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Hausse du plafond pour besoins extraordinaires par majorité des membres de chaque conseil.",
+        "subtheme": "exception"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Compenser les dépassements de dépenses durant les exercices suivants.",
+        "subtheme": "compensation"
+      }
+    ]
+  },
+  {
+    "vote_id": "4810",
+    "vote_date": "2001-12-02",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 1,
+            "unit": "MW",
+            "qualifier": "seuil strictement supérieur"
+          }
+        ],
+        "scope": "Taxe sur énergies non renouvelables et électricité hydraulique des centrales dépassant le seuil, pour financer les assurances sociales.",
+        "subtheme": "taxe énergétique"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "diminuer",
+        "numbers": [],
+        "scope": "Affecter les recettes aux surcoûts d'un éventuel abaissement de l'âge de retraite et à la réduction des cotisations sociales.",
+        "subtheme": "cotisations sociales"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Remboursement aux non-actifs sous seuil légal, introduction progressive et allègements temporaires possibles.",
+        "subtheme": "compensation"
+      }
+    ]
+  },
+  {
+    "vote_id": "4820",
+    "vote_date": "2001-12-02",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "abrogation_suppression",
+        "direction": "supprimer",
+        "numbers": [],
+        "scope": "Supprimer l'armée et interdire les forces militaires; règles pour participation armée internationale soumises au peuple.",
+        "subtheme": "forces militaires"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "réallouer",
+        "numbers": [],
+        "scope": "Transférer les tâches civiles aux autorités civiles fédérales, cantonales et communales.",
+        "subtheme": "tâches civiles"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 10,
+            "unit": "ans",
+            "qualifier": "délai dissolution"
+          }
+        ],
+        "scope": "Arrêter les formations militaires et dissoudre les effectifs dans le délai fixé; soutenir reconversion et régions.",
+        "subtheme": "transition"
+      }
+    ]
+  },
+  {
+    "vote_id": "4830",
+    "vote_date": "2001-12-02",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Créer un service civil volontaire de prévention et résolution non violente des conflits en Suisse et à l'étranger.",
+        "subtheme": "service de paix"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Formation initiale gratuite aux résidents, indemnités pour missions et formations spécifiques; financement public.",
+        "subtheme": "formation et indemnités"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Commission indépendante paritaire, protection de l'emploi et prise en compte des jours de service civil tant qu'il existe.",
+        "subtheme": "gouvernance"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 5,
+            "unit": "ans",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "Ordonnance de substitution si loi d'exécution non entrée en vigueur.",
+        "subtheme": "exécution"
+      }
+    ]
+  },
+  {
+    "vote_id": "4840",
+    "vote_date": "2001-12-02",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 20,
+            "unit": "%",
+            "qualifier": "taux proportionnel minimum"
+          }
+        ],
+        "scope": "Impôt fédéral spécial sur gains réalisés de fortune mobilière exonérés de l'impôt fédéral direct.",
+        "subtheme": "impôt sur gains réalisés"
+      },
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 2,
+            "unit": "ans",
+            "qualifier": "report maximum"
+          }
+        ],
+        "scope": "Imputer les pertes sur les gains de l'année et d'au plus deux années suivantes; exonérer petits gains.",
+        "subtheme": "imputation pertes"
+      },
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "ans",
+            "qualifier": "délai"
+          },
+          {
+            "value": 25,
+            "unit": "%",
+            "qualifier": "taux subsidiaire"
+          },
+          {
+            "value": 5000,
+            "unit": "CHF/an",
+            "qualifier": "franchise"
+          }
+        ],
+        "scope": "En cas d'absence de loi dans les trois ans, ordonnance avec taux de 25 % et franchise annuelle des premiers 5000 francs.",
+        "subtheme": "régime transitoire"
+      },
+      {
+        "instrument_family": "penal_responsabilite",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 5,
+            "unit": "multiple",
+            "qualifier": "amende maximale du montant soustrait"
+          },
+          {
+            "value": 3,
+            "unit": "ans",
+            "qualifier": "peine maximale"
+          }
+        ],
+        "scope": "Faculté de prévoir amendes et peine de prison dans l'ordonnance subsidiaire.",
+        "subtheme": "sanctions"
       }
     ]
   },
@@ -536,6 +1305,153 @@
         ],
         "scope": "Soutien fédéral limité si réduction d'au moins 10 % en un an et engagement contractuel pour emploi.",
         "subtheme": "soutien entreprises"
+      }
+    ]
+  },
+  {
+    "vote_id": "4880",
+    "vote_date": "2002-06-02",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Obligation fédérale de protection prénatale et directives d'aide aux femmes enceintes en détresse.",
+        "subtheme": "protection prénatale et aide"
+      },
+      {
+        "instrument_family": "penal_responsabilite",
+        "direction": "restreindre",
+        "numbers": [],
+        "scope": "Restreindre l'exception à la punissabilité à un danger vital physique aigu non évitable autrement.",
+        "subtheme": "interruption de grossesse"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Interdiction de la pression visant une interruption de grossesse.",
+        "subtheme": "pression sur la grossesse"
+      },
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Consentement maternel seul possible dès le constat de la grossesse pour une adoption en cas de grossesse issue de violences.",
+        "subtheme": "adoption"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Obligation cantonale de fournir l'aide nécessaire en cas de détresse due à la grossesse; délégation à des organismes privés possible.",
+        "subtheme": "aide à la maternité"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "réallouer",
+        "numbers": [],
+        "scope": "Substituer temporairement la règle constitutionnelle aux dispositions pénales autorisant un avortement non punissable.",
+        "subtheme": "application transitoire"
+      }
+    ]
+  },
+  {
+    "vote_id": "4891",
+    "vote_date": "2002-09-22",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "réallouer",
+        "numbers": [],
+        "scope": "Réserver à la caisse de compensation AVS les avoirs monétaires excédentaires ou les revenus correspondants.",
+        "subtheme": "affectation des réserves excédentaires"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Déléguer à la loi les modalités du transfert.",
+        "subtheme": "modalités législatives"
+      }
+    ]
+  },
+  {
+    "vote_id": "4892",
+    "vote_date": "2002-09-22",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 1300,
+            "unit": "tonnes",
+            "meaning": "masse d'or visée"
+          }
+        ],
+        "scope": "Constitution par ordonnance d'un fonds indépendant alimenté par le produit de la vente d'or.",
+        "subtheme": "fonds autonome"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Obligation de conserver le capital en termes réels.",
+        "subtheme": "préservation du capital"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "réallouer",
+        "numbers": [
+          {
+            "value": 30,
+            "unit": "ans",
+            "meaning": "durée du versement"
+          },
+          {
+            "value": 3,
+            "unit": "parts égales",
+            "meaning": "nombre de destinataires"
+          }
+        ],
+        "scope": "Revenus répartis également entre AVS, cantons et fondation créée légalement.",
+        "subtheme": "répartition des intérêts"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Mission humanitaire et préparation des générations futures.",
+        "subtheme": "mission de la fondation"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "réallouer",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "parts égales",
+            "meaning": "nombre de destinataires"
+          }
+        ],
+        "scope": "Capital revenant à l'AVS, aux cantons et à la Confédération par parts égales.",
+        "subtheme": "destination finale du capital"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Appliquer la clé de répartition cantonale prévue pour le bénéfice net de la BNS aux sommes et au capital concernés.",
+        "subtheme": "distribution intercantonale"
       }
     ]
   },
@@ -679,6 +1595,410 @@
     ]
   },
   {
+    "vote_id": "4970",
+    "vote_date": "2003-05-18",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prix_normes",
+        "direction": "restreindre",
+        "numbers": [],
+        "scope": "Critères de rendement et coûts excessifs avec comparaison des loyers statistiques.",
+        "subtheme": "loyer initial"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "restreindre",
+        "numbers": [
+          {
+            "value": 5,
+            "unit": "ans",
+            "qualifier": "moyenne"
+          },
+          {
+            "value": 10,
+            "unit": "%",
+            "qualifier": "seuil d'échelonnement"
+          }
+        ],
+        "scope": "Adaptations limitées aux coûts prouvés, prestations supplémentaires ou pouvoir d'achat du capital; moyenne hypothécaire sur cinq ans; hausses après vente échelonnées au-delà de 10 %.",
+        "subtheme": "adaptation des loyers"
+      },
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Formulaire officiel obligatoire et charge de preuve du motif justifié de résiliation au bailleur.",
+        "subtheme": "formes et résiliation"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 1,
+            "unit": "an",
+            "qualifier": "ordonnance"
+          },
+          {
+            "value": 2,
+            "unit": "ans",
+            "qualifier": "statistiques"
+          }
+        ],
+        "scope": "Ordonnance dans l'année et statistiques comparables dans deux ans.",
+        "subtheme": "transition"
+      }
+    ]
+  },
+  {
+    "vote_id": "4980",
+    "vote_date": "2003-05-18",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 4,
+            "unit": "heure",
+            "qualifier": "début"
+          },
+          {
+            "value": 24,
+            "unit": "heure",
+            "qualifier": "fin"
+          },
+          {
+            "value": 1,
+            "unit": "dimanche/saison",
+            "qualifier": "fréquence"
+          }
+        ],
+        "scope": "Réserver voies et places publiques, routes nationales comprises, à l'usage sans trafic motorisé privé un dimanche par saison, transports publics maintenus.",
+        "subtheme": "dimanches sans trafic privé"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 4,
+            "unit": "ans",
+            "qualifier": "durée"
+          },
+          {
+            "value": 9,
+            "unit": "mois",
+            "qualifier": "ordonnance"
+          }
+        ],
+        "scope": "Essai de quatre ans, ordonnance et exceptions d'intérêt public sous neuf mois, nouveau vote en quatrième année sur maintien permanent.",
+        "subtheme": "expérimentation et exceptions"
+      }
+    ]
+  },
+  {
+    "vote_id": "4990",
+    "vote_date": "2003-05-18",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Assurance obligatoire via assureurs d'utilité publique, couverture adaptée; compensation des risques et restitution excédents.",
+        "subtheme": "assurance non lucrative"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "réallouer",
+        "numbers": [],
+        "scope": "TVA affectée et contributions des assurés au moins équivalentes, liées au revenu, fortune et charges familiales.",
+        "subtheme": "financement"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Prix maximaux incluant médicaments, admission des prestataires, contrôle qualité et mesures différenciées en cas d'excès de volume.",
+        "subtheme": "maîtrise des coûts"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "ans",
+            "qualifier": "délai"
+          },
+          {
+            "value": 20000,
+            "unit": "CHF",
+            "qualifier": "franchise revenu"
+          },
+          {
+            "value": 1000000,
+            "unit": "CHF",
+            "qualifier": "franchise fortune"
+          },
+          {
+            "value": 25,
+            "unit": "%",
+            "qualifier": "part minimale des contributions liées à fortune"
+          }
+        ],
+        "scope": "Financement public au moins au niveau réel 1997; ordonnance subsidiaire après trois ans avec franchises revenu et fortune et part minimale de contributions sur fortune.",
+        "subtheme": "transition"
+      }
+    ]
+  },
+  {
+    "vote_id": "5000",
+    "vote_date": "2003-05-18",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Mesures d'élimination et compensation des désavantages et accès aux installations et prestations publiques dans la limite économiquement raisonnable.",
+        "subtheme": "égalité effective"
+      },
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Clause générale de non-discrimination déjà inscrite à l'art.8 al.2; ne pas compter comme ajout du texte adapté.",
+        "subtheme": "non-discrimination"
+      }
+    ]
+  },
+  {
+    "vote_id": "5010",
+    "vote_date": "2003-05-18",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "abrogation_suppression",
+        "direction": "supprimer",
+        "numbers": [
+          {
+            "value": 2,
+            "unit": "ans",
+            "qualifier": "délai après acceptation"
+          },
+          {
+            "value": 30,
+            "unit": "ans",
+            "qualifier": "durée exploitation deux centrales"
+          }
+        ],
+        "scope": "Arrêt progressif des centrales; Beznau 1/2 et Mühleberg sous deux ans, Gösgen et Leibstadt après trente ans d'exploitation.",
+        "subtheme": "fermeture"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "supprimer",
+        "numbers": [],
+        "scope": "Arrêt du retraitement et interdiction d'exporter à cette fin; reprise des combustibles non retraités si possible.",
+        "subtheme": "retraitement"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Substitution non nucléaire sans production fossile sans récupération de chaleur; stockage des déchets, participation des communes, coûts à charge exploitants et partenaires.",
+        "subtheme": "reconversion et coûts"
+      }
+    ]
+  },
+  {
+    "vote_id": "5020",
+    "vote_date": "2003-05-18",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "restreindre",
+        "numbers": [
+          {
+            "value": 40,
+            "unit": "ans",
+            "qualifier": "seuil"
+          },
+          {
+            "value": 10,
+            "unit": "ans",
+            "qualifier": "prolongation maximale"
+          }
+        ],
+        "scope": "Au-delà de 40 ans, arrêté sujet à référendum et prolongations de dix ans maximum avec dossier de sécurité.",
+        "subtheme": "prolongation exploitation"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 10,
+            "unit": "ans",
+            "qualifier": "moratoire"
+          }
+        ],
+        "scope": "Pas d'autorisation fédérale nouvelle pour installations, puissance thermique ou réacteurs de recherche non médicaux durant dix ans.",
+        "subtheme": "moratoire"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Réglementer la déclaration de provenance et mode de production de l'électricité.",
+        "subtheme": "information électricité"
+      }
+    ]
+  },
+  {
+    "vote_id": "5030",
+    "vote_date": "2003-05-18",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Droit à une formation professionnelle suffisante, offre et qualité garanties par Confédération et cantons.",
+        "subtheme": "droit et offre"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Fonds fédéral financé par prélèvement auprès de tous employeurs, tenant compte des places conformes aux exigences; distribution aux cantons.",
+        "subtheme": "fonds"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "ans",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "Ordonnance de substitution si loi non entrée en vigueur dans trois ans.",
+        "subtheme": "exécution"
+      }
+    ]
+  },
+  {
+    "vote_id": "5040",
+    "vote_date": "2004-02-08",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "étendre",
+        "numbers": [
+          {
+            "value": 1,
+            "unit": "an",
+            "qualifier": "proposition"
+          },
+          {
+            "value": 8,
+            "unit": "ans",
+            "qualifier": "mise à l'enquête projets prioritaires"
+          }
+        ],
+        "scope": "Programme limité d'achèvement et extension des routes nationales et contributions aux infrastructures routières et ferroviaires d'agglomération.",
+        "subtheme": "programme infrastructure"
+      },
+      {
+        "instrument_family": "autorisation_ouverture",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Autoriser des voies supplémentaires entre Amsteg et Airolo et contournements soulageant les localités; respect de l'objectif de transfert modal réglé par loi.",
+        "subtheme": "exception alpine"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 50,
+            "unit": "%",
+            "qualifier": "dotation initiale relative au solde"
+          }
+        ],
+        "scope": "Fonds sans personnalité propre ni endettement, initialement alimenté par moitié du solde du financement spécial routier et une part des recettes nettes.",
+        "subtheme": "fonds"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Interdiction nocturne et dominicale du trafic lourd de marchandises, détails et exceptions d'exécution.",
+        "subtheme": "circulation poids lourds"
+      }
+    ]
+  },
+  {
+    "vote_id": "5060",
+    "vote_date": "2004-02-08",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Internement à vie si expertises qualifient l'auteur d'infraction sexuelle ou violente d'extrêmement dangereux et non traitable; libération anticipée et congés exclus.",
+        "subtheme": "internement"
+      },
+      {
+        "instrument_family": "penal_responsabilite",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Nouvelles expertises uniquement en cas de connaissances scientifiques permettant guérison et disparition du danger; responsabilité de l'autorité en cas de récidive après levée.",
+        "subtheme": "réexamen et responsabilité"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 2,
+            "unit": "experts",
+            "qualifier": "minimum"
+          }
+        ],
+        "scope": "Au moins deux experts expérimentés indépendants.",
+        "subtheme": "expertises"
+      }
+    ]
+  },
+  {
     "vote_id": "5080",
     "vote_date": "2004-05-16",
     "independent_review": "pending",
@@ -723,6 +2043,81 @@
         ],
         "scope": "Recettes AVS avec part fédérale plafonnée à sa part de dépenses; part AI fédérale au plus 15 % de majoration; prélèvement casinos pour AVS.",
         "subtheme": "affectation"
+      }
+    ]
+  },
+  {
+    "vote_id": "5100",
+    "vote_date": "2004-09-26",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Confédération fixe les principes de naturalisation par les cantons.",
+        "subtheme": "principes fédéraux"
+      },
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Faciliter naturalisation cantonale des jeunes étrangers ayant grandi en Suisse.",
+        "subtheme": "deuxième génération"
+      }
+    ]
+  },
+  {
+    "vote_id": "5110",
+    "vote_date": "2004-09-26",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "étendre",
+        "numbers": [
+          {
+            "value": 1,
+            "unit": "parent",
+            "qualifier": "minimum"
+          }
+        ],
+        "scope": "Étendre la compétence fédérale de réglementation de l'acquisition de nationalité à la naissance en Suisse lorsque au moins un parent y a grandi.",
+        "subtheme": "troisième génération"
+      }
+    ]
+  },
+  {
+    "vote_id": "5120",
+    "vote_date": "2004-09-26",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Garantie constitutionnelle d'une offre de base adaptée et réseau de bureaux couvrant le territoire.",
+        "subtheme": "desserte postale"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Associer communes aux décisions sur réseau postal.",
+        "subtheme": "participation communale"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Confédération couvre coûts de l'offre de base non couverts par recettes des services réservés ni taxes de concession.",
+        "subtheme": "financement résiduel"
       }
     ]
   },
@@ -901,6 +2296,412 @@
         "numbers": [],
         "scope": "Primes, participation coûts, contributions publiques à l'entité remboursant; subsides selon ressources; coordination fédération/cantons.",
         "subtheme": "financement"
+      }
+    ]
+  },
+  {
+    "vote_id": "6000",
+    "vote_date": "2016-06-05",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prix_normes",
+        "direction": "restreindre",
+        "numbers": [],
+        "scope": "Limitation des objectifs lucratifs, du financement croisé vers d'autres secteurs administratifs et des objectifs fiscaux.",
+        "subtheme": "gestion des prestations de base"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Application analogue des principes aux entreprises chargées de tâches légales de desserte fédérale ou contrôlées majoritairement par la Confédération.",
+        "subtheme": "entreprises concernées"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "restreindre",
+        "numbers": [],
+        "scope": "Plafond relatif des salaires et honoraires par rapport à l'administration fédérale.",
+        "subtheme": "rémunérations"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Séparation légale des prestations de base et autres prestations; transparence des coûts et de l'utilisation des recettes.",
+        "subtheme": "transparence comptable"
+      }
+    ]
+  },
+  {
+    "vote_id": "6010",
+    "vote_date": "2016-06-05",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Mandat fédéral d'établir un revenu inconditionnel pour toute la population, visant une existence digne et la participation publique.",
+        "subtheme": "revenu de base"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Montant et financement à définir par loi; aucune somme ni source de financement imposée.",
+        "subtheme": "modalités de financement"
+      }
+    ]
+  },
+  {
+    "vote_id": "6020",
+    "vote_date": "2016-06-05",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "réallouer",
+        "numbers": [],
+        "scope": "Affectation exclusive des recettes nettes des carburants hors aviation et de la vignette aux tâches routières énumérées, dont transports combinés, infrastructures urbaines, contributions cantonales et protection de l'environnement liée à la route.",
+        "subtheme": "affectation routière"
+      },
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Réserver le produit net de la taxe sur les carburants d'aviation aux tâches liées au trafic aérien.",
+        "subtheme": "affectation aérienne"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Soumettre les créations ou hausses de prélèvements routiers au référendum facultatif.",
+        "subtheme": "référendum sur les prélèvements routiers"
+      },
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Prélever un supplément sur les carburants concernés si les fonds routiers ou aériens sont insuffisants.",
+        "subtheme": "supplément carburants"
+      },
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "restreindre",
+        "numbers": [],
+        "scope": "Interdire la réaffectation des recettes visées et du supplément.",
+        "subtheme": "interdiction de réaffectation"
+      }
+    ]
+  },
+  {
+    "vote_id": "6050",
+    "vote_date": "2016-09-25",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prix_normes",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Mandat aux trois niveaux de gouvernement de préserver le potentiel des ressources et favoriser les cycles fermés.",
+        "subtheme": "préservation des ressources"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Objectifs fédéraux à moyen et long terme, rapport au début de chaque législature; renforcer les mesures en cas de non-atteinte.",
+        "subtheme": "objectifs et suivi"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Habiliter la Confédération à soutenir innovation, recherche et commercialisation de biens et services.",
+        "subtheme": "recherche et innovation"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Habiliter la Confédération à réglementer produits, procédés, déchets et achats publics.",
+        "subtheme": "normes et marchés publics"
+      },
+      {
+        "instrument_family": "fiscalite_redevance",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Habiliter à instaurer des incitations fiscales ou taxes d'orientation affectées ou neutres pour le budget.",
+        "subtheme": "incitations et fiscalité"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "diminuer",
+        "numbers": [
+          {
+            "value": 2050,
+            "unit": "année",
+            "meaning": "échéance"
+          },
+          {
+            "value": 1,
+            "unit": "planète",
+            "meaning": "plafond extrapolé"
+          }
+        ],
+        "scope": "Réduire l'empreinte suisse extrapolée à la population mondiale à une planète au maximum d'ici 2050.",
+        "subtheme": "empreinte écologique"
+      }
+    ]
+  },
+  {
+    "vote_id": "6060",
+    "vote_date": "2016-09-25",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prestation_assurance",
+        "direction": "augmenter",
+        "numbers": [
+          {
+            "value": 10,
+            "unit": "pour cent",
+            "meaning": "supplément relatif à la rente"
+          }
+        ],
+        "scope": "Droit à un supplément proportionnel à la rente de vieillesse.",
+        "subtheme": "majoration des rentes de vieillesse"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 2,
+            "unit": "année civile ordinale",
+            "meaning": "échéance maximale après acceptation"
+          }
+        ],
+        "scope": "Versement au plus tard au début de la deuxième année civile suivant l'acceptation.",
+        "subtheme": "mise en œuvre"
+      }
+    ]
+  },
+  {
+    "vote_id": "6090",
+    "vote_date": "2017-02-12",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Étendre la compétence fédérale de naturalisation facilitée aux personnes de troisième génération étrangère.",
+        "subtheme": "naturalisation facilitée"
+      },
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Conserver la naturalisation facilitée des enfants apatrides déjà prévue par le droit antérieur.",
+        "subtheme": "naturalisation facilitée des enfants apatrides"
+      }
+    ]
+  },
+  {
+    "vote_id": "6230",
+    "vote_date": "2018-11-25",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Inscrire une obligation constitutionnelle spécifique de soutien financier aux détenteurs des catégories de bovins et caprins énumérées lorsque les animaux adultes portent des cornes.",
+        "subtheme": "bien-être animal"
+      }
+    ]
+  },
+  {
+    "vote_id": "6480",
+    "vote_date": "2021-11-28",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Mandat constitutionnel d'assurer des soins suffisants, accessibles à tous et de qualité.",
+        "subtheme": "offre de soins"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Assurer suffisamment de personnel infirmier diplômé et une utilisation correspondant aux qualifications.",
+        "subtheme": "personnel qualifié"
+      },
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Définir les prestations infirmières prises en charge par les assurances sociales, autonomes ou prescrites.",
+        "subtheme": "prestations assurées"
+      },
+      {
+        "instrument_family": "financement_soutien",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Édicter des dispositions sur la rémunération adéquate des prestations.",
+        "subtheme": "rémunération des prestations"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Édicter des dispositions sur des conditions de travail adaptées aux exigences.",
+        "subtheme": "conditions de travail"
+      },
+      {
+        "instrument_family": "prix_normes",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Régler les possibilités de développement professionnel.",
+        "subtheme": "développement professionnel"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 4,
+            "unit": "ans"
+          },
+          {
+            "value": 18,
+            "unit": "mois"
+          }
+        ],
+        "scope": "Législation d'exécution dans quatre ans et mesures efficaces contre la pénurie dans dix-huit mois en attendant.",
+        "subtheme": "délais d'exécution"
+      }
+    ]
+  },
+  {
+    "vote_id": "6490",
+    "vote_date": "2021-11-28",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "mixte",
+        "numbers": [],
+        "scope": "Remplacer l'élection des juges fédéraux par un tirage au sort; représentation appropriée des langues officielles.",
+        "subtheme": "désignation des juges"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Admission au tirage fondée uniquement sur des critères objectifs d'aptitude personnelle et professionnelle.",
+        "subtheme": "admissibilité"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 12,
+            "unit": "ans"
+          }
+        ],
+        "scope": "Commission spécialisée indépendante, nommée par le Conseil fédéral pour un mandat unique de douze ans.",
+        "subtheme": "commission indépendante"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "mixte",
+        "numbers": [
+          {
+            "value": 5,
+            "unit": "ans après âge ordinaire de retraite"
+          }
+        ],
+        "scope": "Fin de mandat des juges cinq ans après l'âge ordinaire de retraite.",
+        "subtheme": "durée de fonction"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Révocation possible par l'Assemblée fédérale réunie, sur proposition du Conseil fédéral et à la majorité des votants.",
+        "subtheme": "révocation"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 68,
+            "unit": "ans d'âge"
+          }
+        ],
+        "scope": "Possibilité pour les juges ordinaires déjà en poste de rester jusqu'à la fin de l'année de leurs 68 ans.",
+        "subtheme": "transition des juges en poste"
+      }
+    ]
+  },
+  {
+    "vote_id": "6520",
+    "vote_date": "2022-02-13",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "droit_eligibilite",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Ajouter la promotion de la santé aux objectifs sociaux de la Confédération et des cantons concernant les jeunes.",
+        "subtheme": "promotion de la santé des jeunes"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "restreindre",
+        "numbers": [],
+        "scope": "Obligation fédérale d'interdire toute publicité pour les produits du tabac qui atteint des enfants ou adolescents.",
+        "subtheme": "publicité pour les produits du tabac"
+      },
+      {
+        "instrument_family": "echeance_transition",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "ans"
+          }
+        ],
+        "scope": "Adoption des dispositions législatives d'exécution dans les trois ans suivant l'acceptation.",
+        "subtheme": "délai d'exécution"
       }
     ]
   }
