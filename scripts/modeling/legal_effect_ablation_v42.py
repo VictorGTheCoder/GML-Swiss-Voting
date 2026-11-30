@@ -4,10 +4,10 @@ from __future__ import annotations
 import argparse
 import base64
 import hashlib
-import re
-import zlib
 import json
+import re
 import time
+import zlib
 from pathlib import Path
 
 import numpy as np
@@ -26,9 +26,9 @@ from scripts.modeling.object_profile_v2 import ObjectProfileRegressor
 from scripts.modeling.procedure_v113 import INSTITUTION, RAW, encode_extra, match_procedure
 from scripts.modeling.remaining_priorities_v9 import text_features
 from scripts.modeling.robust_v241 import scaled_heads
+from scripts.modeling.semantic_labels_v5 import HIST_FAMILIES, TARGET_MAP, V4_FAMILIES
 from scripts.modeling.semantic_poll_comparison_v4 import paired_date_bootstrap, sha
 from scripts.modeling.semantic_training_v5 import PLAN
-from scripts.modeling.semantic_labels_v5 import HIST_FAMILIES, V4_FAMILIES, TARGET_MAP
 from scripts.modeling.temporal_drift_v6 import recency_weights
 
 # All configurations fixed before any V42 score. No final-test read.
@@ -108,13 +108,21 @@ def load_legal(auxiliary):
             key=r["vote_id"]
             assert r["vote_date"]<"2023-01-01"
             effects=[e for e in r["effects"] if not old or e["evidence_confidence"]=="high"]
-            if not effects: continue
-            if key in records: raise ValueError(f"Overlapping admitted candidate key {key}")
-            actions=set();families=set();groups=set();pairs=set();prose=[]
+            if not effects:
+                continue
+            if key in records:
+                raise ValueError(f"Overlapping admitted candidate key {key}")
+            actions=set()
+            families=set()
+            groups=set()
+            pairs=set()
+            prose=[]
             for e in effects:
                 d=DIR[e["direction"]]
                 f=FAM[(HIST_FAMILIES[e["family"]] if old else V4_FAMILIES[e["instrument"]])]
-                actions.add(d);families.add(f);pairs.add(d+f)
+                actions.add(d)
+                families.add(f)
+                pairs.add(d+f)
                 targets=[e["target"]] if old else e["targets"]
                 groups.update(GROUP[t] for t in (TARGET_MAP.get(v,"other") for v in targets) if t in GROUP)
                 prose.append(e["evidence_note"] if old else e["note"])
@@ -142,9 +150,12 @@ def load_legal(auxiliary):
                     continue
                 unit=str(n.get("unit","")).lower()
                 # Calendar years and calendar dates are NOT magnitudes.
-                if unit in ("année","année civile ordinale") or not unit: continue
-                if unit=="pour cent": unit="%"
-                if unit=="an": unit="ans"
+                if unit in ("année","année civile ordinale") or not unit:
+                    continue
+                if unit=="pour cent":
+                    unit="%"
+                if unit=="an":
+                    unit="ans"
                 value=float(n["value"])
                 if np.isfinite(value) and value>=0:
                     typed.setdefault(unit,[]).append(value)
@@ -157,7 +168,8 @@ def reversible(r):
 
 
 def tags(r, arm, reverse=False):
-    d=r["action"]; pairs=r["pairs"]
+    d=r["action"]
+    pairs=r["pairs"]
     if reverse and reversible(r):
         d={FLIP[x] for x in d}
         pairs={FLIP.get(x[0],x[0])+x[1:] for x in pairs}
@@ -191,7 +203,8 @@ def numeric_block(r, arm, typed_units):
 
 
 def encoded(train, query, records, arm, reverse=False):
-    tr=[records[k] for k in train];va=[records[k] for k in query]
+    tr=[records[k] for k in train]
+    va=[records[k] for k in query]
     voc=sorted(set().union(*(tags(r,arm) for r in tr)))
     typed_units=sorted(set().union(*(set(r.get("typed",{})) for r in tr)))
     def block(rows, flip):
@@ -237,7 +250,8 @@ def prepare_design(tr, ev, numeric, categorical, params, doc, extra, cutoff):
 def predict_variants(design, records):
     proto,fold,basis,heads,x,v=design
     tr,va=fold["train_ids"],fold["val_ids"]
-    results={};dimensions={}
+    results={}
+    dimensions={}
     for name in ARMS:
         arm="B_instrument" if name=="B_reversed_action" else name
         if name=="onehot":
