@@ -418,10 +418,24 @@
         "conclusion": "success"
       },
       "reserved_targets_opened": false
+    },
+    {
+      "version": "V30.5k",
+      "status": "validation_documents_visual_evidence_acquisition_pending",
+      "inspected_commit": "57e759922639c9b1265ffed7c58168c965bad8ee",
+      "artifact": "reports/experiments/v30_campaign/V30.5k-validation-candidates.json",
+      "historical_validation_objects": 7,
+      "historical_validation_dates": 5,
+      "physical_pages": 62,
+      "publication_date_candidates": 6,
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "reserved_targets_opened": false
     }
   ],
   "backlog": [
-    "P1 V30.5b: verified 8/8 pilot objects in the 240-object initial train, all without matched brochure page. 82 train gaps on 32 dates; 7 validation gaps on 5 dates. Next: bounded binary/OCR acquisition on a runner with network, then comparable German legal text/title control with training-only fit; prioritize broad date coverage and 7 validation gaps, no admission from roster check. Art. 5 LDA official text exception documented; no assumption about attachment terms. No repeat local DNS downloads.",
+    "P1 V30.5k: 55 textes train acquis et 7 références validation inspectées ; readback du lot validation, admission explicite des seuls textes conformes (6170 date inconnue), puis ablation TF-IDF16 préspécifiée. 27 objets sans notice suspendus jusqu'à preuve nouvelle; ne pas réacquérir les 55 textes.",
     "P1 V30.4a: vérifier l'artefact existant du workflow push dès accès disponible, ne pas relancer. V30.4b: 12/12 références à candidat unique après date de l'acte final, identité PDF et portée toujours non certifiées. Suspendre toute nouvelle requête Fedlex indistincte; pas de couverture train sur ce pilote.",
     "P0: preserve V2 capture and reconstruct frozen baseline/weights without reserved target access; separate authorized prospective scoring; no promotion.",
     "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
