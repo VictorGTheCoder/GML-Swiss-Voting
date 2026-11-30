@@ -116,7 +116,7 @@
 4730 labor.safety? inst.admin?
 4740 intl.europe+
 4750 mk.health_market- mk.health_price+
-4760 tr.road- health.prevention+
+4760 tr.road-
 4770 intl.peace+ def.missions+
 4780 intl.cooperation+ def.missions+
 4790 rights.religion+ inst.federal-
@@ -183,7 +183,7 @@
 6240 intl.cooperation- inst.constitution?
 6250 sec.surveillance+ rights.privacy-
 6260 env.land+ mk.property+
-6360 mk.corporate+ rights.equality+ env.resources+
+6360 mk.corporate+ rights.human_protection+ env.resources+
 6370 mk.finance+ def.exports?
 6380 rights.religion- rights.equality? sec.penalty?
 6390 inst.admin? rights.privacy?
@@ -198,7 +198,7 @@
 6530 tax.stamp-
 6540 pub.media+
 6550 mk.media+ pub.culture+
-6560 health.coverage+ rights.privacy?
+6560 health.donation+
 6570 intl.europe+ intl.cooperation+
 5960 rights.marriage? tax.income? rights.equality?
 5970 mig.residency- sec.penalty+
@@ -241,7 +241,7 @@
 5300 def.missions- env.noise+
 5310 tax.company- tax.capital-
 5320 rights.justice- inst.federal- mig.citizenship?
-5330 pub.parliament? inst.admin-
+5330 pub.information-
 5350 sec.penalty+
 5360 soc.retirement+
 5370 env.land- rights.justice-
@@ -287,7 +287,7 @@
 5760 tax.income- soc.family+
 5770 tax.road+
 5780 tr.rail+ pub.transport+
-5790 health.coverage- rights.reproduction-
+5790 health.coverage-
 5800 mig.entry-
 5810 health.coverage+
 5820 sec.penalty+
