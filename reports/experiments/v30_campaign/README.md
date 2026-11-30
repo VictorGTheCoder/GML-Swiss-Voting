@@ -283,3 +283,24 @@ Droits : [conditions Swissvotes](https://swissvotes.ch/page/disclaimer) permette
 | V2 prospectif | Capture non modifiée, aucune cible réservée ouverte, statut de publication définitive non vérifié. |
 
 Prochaine priorité : matérialiser l'overlay des textes admis sans re-téléchargement de PDF (artefacts épinglés), terminer la revue des candidats du train, puis exécuter l'ablation appariée déjà préspécifiée V30.5i. Le taux 62/66 décrit une admission documentaire, pas une couverture déjà mesurée dans le pipeline. Aucun fit, score, test final, promotion ou fusion. Meilleur score comparable V24.1 inchangé 6,950427808889042 pp, replay V29.6 6,950427808889041.
+
+
+## V30.5m — Premier overlay historique matérialisé (30.11.2026)
+
+Head initial 8d98173d4d81789b6f5b7cfd0d9aa03ff20e745f, #96 ouverte draft, #95/#94 ouvertes. Six workflows du head (46350653983, 46350653977, 46350653988, 46350653975, 46350653990, 46350653992) terminés avec succès ; aucun nouveau rerun demandé. Deux ZIP existants téléchargés sans nouvelle acquisition de PDF : [train shard 0](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46332394050/artifacts/15338522806) et [validation](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46344308457/artifacts/15343263047). SHA256 des deux ZIP, manifestes, corpus et cinq textes vérifiés localement.
+
+**Deux admissions nouvelles du train initial, sur deux dates :**
+- 4050 (1994-02-20), [acte et notice AFS](https://swissvotes.ch/vote/405.00/abstimmungstext-de.pdf), publié le 06.07.1993, AFS 10052666, BBl II 892–893. Les deux pages légales et notice comparées visuellement aux métadonnées et à la transcription acquise ; maintien de la vignette à 40 CHF et disposition transitoire présents. Bruit OCR dans numéro d'article et en-tête ; aucune disposition manquante détectée.
+- 4270 (1996-03-10), [acte et notice AFS](https://swissvotes.ch/vote/427.00/abstimmungstext-de.pdf), publié le 04.04.1995, AFS 10053390, BBl II 369. Page légale et notice comparées visuellement ; abrogation de la compétence cantonale et date d'effet présentes. Bruit mineur en marge/notes ; aucune disposition manquante détectée.
+- 4010 et 4690 : lecteur web inaccessible, aucune admission ni nouvel essai identique. Les deux admissions correspondent exactement aux clés/date du roster V30.5f, non choisi d'après scores. Attribution et restrictions V30.5l inchangées. Identité des routes d'attachement avec les routes enregistrées du runner, pas de certification binaire des rendus ni de signature électronique. Admission uniquement pour ablation lexicale exploratoire historique.
+
+[Matérialiseur hors ligne](../../../experiments/municipal_v30/materialize_v305m.py) : allowlist de cinq clés et empreintes (deux nouvelles + trois admissions V30.5l), validation stricte de dates, langue, doublons, hashes ZIP/membres/texte, statut mécanique et correspondance manifeste/corpus. N'exporte que les textes autorisés, sans notice ni résultats. Exécution réelle locale sur les deux ZIP : cinq lignes, SHA256 de l'overlay JSONL **9ff579f157bc6b30074d0d5b6ee7a0607f3634b6713ba35cf401b32a0e914348** ; quatre contrôles supplémentaires réussis (déterminisme/readback, partition 2+3, altération de chacun des deux ZIP rejetée). Aucun remplacement du corpus gelé, aucun accès à un fichier cible. Code versionné 9c758e68d0cde81d4578b0165622781ce5be972b et readback distant identique au contenu envoyé. Le JSONL n'est pas encore versionné, dépendance aux artefacts GitHub à traiter avant expiration. Reproduction : python experiments/municipal_v30/materialize_v305m.py --train-zip github-actions-artifact-15338522806.zip --validation-zip github-actions-artifact-15343263047.zip --output overlay.jsonl.
+
+| Source / priorité | Couverture, coût, décision |
+|---|---|
+| Train juridique | 2/55 candidats admis (2 dates), 160/240 avec overlay contre 158/240 gelés ; 53 candidats restants en revue/quarantaine. Pas de nouveau téléchargement. |
+| Validation juridique | 3/7 admis et désormais matérialisés, 62/66 avec overlay contre 59/66 gelés. 4 non admis. |
+| V30.2/3a et actes sans notice | Suspendus en absence de preuve nouvelle. |
+| V2 | Capture intacte, aucune cible réservée consultée, disponibilité définitive non vérifiée. |
+
+Prochaine priorité : raccorder l'overlay à une copie isolée du corpus V29.6 en contrôlant les clés et les collisions, préserver le JSONL admis durablement, puis exécuter l'ablation préspécifiée V30.5i avec couverture explicitement limitée ; poursuivre la revue par lots seulement sur nouvelles preuves, sans attendre une couverture parfaite. Aucun fit ni score, aucune promotion, fusion ou test final. V24.1 meilleur comparable exploratoire inchangé 6,950427808889042 pp (replay 6,950427808889041).
