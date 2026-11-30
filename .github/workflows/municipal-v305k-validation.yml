@@ -1,0 +1,42 @@
+name: V30.5k historical validation legal acquisition
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - .github/workflows/municipal-v305k-validation.yml
+      - experiments/municipal_v30/acquire_validation_v305k.py
+      - reports/experiments/v30_campaign/V30.5k-validation-candidates.json
+permissions:
+  contents: read
+concurrency:
+  group: v305k-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  acquisition:
+    if: github.event.pull_request.number == 96
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: One-shot gate
+        id: gate
+        run: |
+          if [ "$(git log -1 --format=%s)" = "V30.5k: run bounded validation acquisition" ]; then
+            echo 'run=true' >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.gate.outputs.run == 'true'
+        run: python3 experiments/municipal_v30/acquire_validation_v305k.py --self-test
+      - if: steps.gate.outputs.run == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+      - if: steps.gate.outputs.run == 'true'
+        timeout-minutes: 10
+        run: python3 experiments/municipal_v30/acquire_validation_v305k.py
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.gate.outputs.run == 'true'
+        with:
+          name: v305k-validation-candidates
+          path: artifacts/v305k/
+          if-no-files-found: error
