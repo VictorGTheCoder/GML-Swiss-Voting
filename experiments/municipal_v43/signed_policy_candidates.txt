@@ -1,0 +1,306 @@
+3590 tr.road-
+3600 tr.road-
+3610 tr.road-
+3620 tr.road-
+3630 mk.agriculture+ agr.support?
+3640 inst.justice?
+3650 en.nuclear-
+3660 en.nuclear-
+3670 en.renewable+ env.efficiency+ inst.federal+
+3680 tr.road? inst.appeal?
+3690 dem.franchise+
+3700 tr.public+
+3710 tax.consumption? tax.general?
+3720 def.conscrip? rights.conscience+
+3730 health.coverage? soc.health_aid+ mk.health_price?
+3740 animal.experiment+
+3750 intl.multilateral+
+3760 intl.multilateral+
+3770 env.water?
+3780 env.water+
+3790 rights.reproduction? rights.privacy+ mk.biotech+
+3800 rights.conscience+ def.conscrip-
+3810 sec.penalty?
+3820 tr.rail+ env.alpine+
+3830 inst.parliament?
+3840 pub.parliament?
+3850 pub.parliament+
+3860 tax.stamp?
+3870 mk.agriculture+ agr.support?
+3880 intl.europe+ intl.trade+
+3890 tax.fuel+
+3900 mk.gambling- tax.other+ soc.pension_funding+
+3910 animal.experiment+
+3920 def.infrastructure- env.land+
+3930 def.procurement-
+3940 sec.weapons+
+3950 inst.territory?
+3960 labor.time+
+3970 mk.health_price+ health.coverage?
+3980 soc.unemployment?
+3990 tax.consumption? soc.health_aid?
+4000 tax.consumption+
+4010 tax.consumption+ soc.pension_funding+
+4020 tax.consumption? tax.fuel?
+4030 mk.alcohol+ health.prevention+
+4040 mk.tobacco+ health.prevention+
+4050 tax.road=
+4060 tax.road=
+4070 tax.road+
+4080 tr.road- tr.rail+ env.alpine+
+4090 tr.air? intl.cooperation?
+4100 pub.culture+
+4110 mig.citizenship+
+4120 intl.peace+ def.missions+
+4130 mk.agriculture? agr.support?
+4140 rights.equality+ sec.penalty+
+4150 health.coverage+ mk.health_mandate+
+4160 health.coverage+ mk.health_mandate+ tax.payroll?
+4170 mig.residency- sec.detention+
+4180 agr.support+ env.farming+
+4190 mk.agriculture-
+4200 mk.agriculture+
+4210 budget.restraint+
+4220 soc.retirement? tax.payroll?
+4230 soc.pension+ soc.retirement+ rights.equality+
+4240 mk.property?
+4250 pub.language+ rights.language+
+4260 inst.territory?
+4270 inst.federal+ def.infrastructure?
+4280 agr.support- mk.alcohol-
+4290 tr.public- pub.transport-
+4300 agr.support+ env.farming+
+4310 inst.admin?
+4320 mig.asylum- mig.residency-
+4330 labor.time? labor.safety?
+4340 intl.europe-
+4350 def.exports- mk.trade+
+4360 mk.state_monopoly-
+4370 soc.unemployment- pub.social_funding-
+4380 mk.drugs+ health.prevention?
+4390 budget.restraint+
+4400 mk.biotech+
+4410 rights.privacy+ sec.surveillance-
+4420 tax.road+ tr.rail+
+4430 env.farming+ agr.support?
+4440 soc.retirement+
+4450 tr.rail+ tax.consumption+ pub.transport+
+4460 mk.agriculture? agr.support?
+4470 mk.drugs- health.prevention+
+4480 labor.safety+
+4490 dem.eligibility+
+4500 inst.federal+ health.coverage? mk.health_market+
+4510 tax.property- housing.ownership+
+4520 env.land? mk.property?
+4530 inst.constitution?
+4540 mig.asylum?
+4550 mig.asylum- mig.residency-
+4560 health.addiction+ mk.drugs-
+4570 soc.disability?
+4580 soc.family+ labor.leave+
+4590 rights.justice+ inst.federal+
+4600 dem.initiative+
+4610 rights.equality+
+4620 rights.reproduction-
+4630 tr.road-
+4640 intl.europe+ intl.trade+ mig.entry+
+4651 tax.energy+ en.renewable+
+4652 tax.energy+ en.renewable+ env.efficiency+
+4660 tax.energy+ tax.payroll- env.efficiency?
+4670 mig.entry-
+4680 dem.referendum+
+4690 soc.retirement+
+4700 soc.retirement+
+4710 def.budget- intl.peace+
+4720 health.coverage- mk.health_mandate-
+4730 labor.safety? inst.admin?
+4740 intl.europe+
+4750 mk.health_market- mk.health_price+
+4760 tr.road- health.prevention+
+4770 intl.peace+ def.missions+
+4780 intl.cooperation+ def.missions+
+4790 rights.religion+ inst.federal-
+4800 budget.restraint+
+4810 tax.energy+ soc.pension_funding+
+4820 def.capacity- def.conscrip-
+4830 intl.peace+
+4840 tax.capital+
+4850 intl.multilateral+
+4860 labor.time+
+4870 rights.reproduction+
+4880 rights.reproduction- sec.penalty+
+4891 soc.pension_funding+
+4892 soc.pension_funding+ pub.social_funding+
+4900 mk.energy_market-
+4910 mig.asylum-
+4920 soc.unemployment? tax.payroll?
+4930 dem.initiative+
+4940 pub.health_funding+ health.coverage?
+4950 def.capacity?
+4960 sec.civil_protection?
+4970 housing.tenant+ mk.property+
+4980 tr.road-
+4990 tax.consumption+ health.coverage? mk.health_market? tax.payroll?
+5000 rights.equality+ health.coverage+
+5010 en.nuclear-
+5020 en.nuclear-
+5030 pub.education+
+5040 tr.road+ pub.transport+
+5050 housing.tenant? mk.property?
+5060 sec.penalty+
+5070 soc.retirement? soc.pension? tax.payroll?
+5080 tax.consumption+ soc.pension_funding+ soc.disability_funding+
+5090 tax.income? tax.property? tax.stamp?
+5100 mig.citizenship+
+5110 mig.citizenship+
+5120 pub.postal+
+5130 soc.family+ labor.leave+
+5140 inst.federal? pub.equalization?
+5150 tax.consumption? tax.company? tax.general?
+5160 mk.biotech? rights.research?
+5340 health.coverage? mk.health_market? pub.health_funding?
+6000 mk.state_monopoly? pub.public_service?
+6010 soc.income+
+6020 pub.transport+ tax.road?
+6030 rights.reproduction+
+6040 mig.asylum? rights.justice+
+6050 env.resources+
+6060 soc.pension+
+6070 sec.surveillance? rights.privacy?
+6080 en.nuclear-
+6090 mig.citizenship+
+6100 tr.road+ pub.transport+
+6110 tax.company?
+6120 en.renewable+ en.nuclear- env.efficiency+
+6160 tax.general= tax.consumption= tax.income=
+6170 tax.other- pub.media-
+6180 mk.finance+ mk.state_monopoly+
+6190 mk.gambling? sec.consumer_protection+
+6200 tr.active+
+6210 env.farming+ animal.welfare+ labor.safety+ mk.trade+
+6220 agr.support+ mk.trade+ mk.biotech+
+6230 animal.welfare+ agr.support+
+6240 intl.cooperation- inst.constitution?
+6250 sec.surveillance+ rights.privacy-
+6260 env.land+ mk.property+
+6360 mk.corporate+ rights.equality+ env.resources+
+6370 mk.finance+ def.exports?
+6380 rights.religion- rights.equality? sec.penalty?
+6390 inst.admin? rights.privacy?
+6400 intl.trade+
+6460 tax.capital+ tax.income? soc.income?
+6470 rights.marriage+
+6480 health.coverage+ labor.safety+ pub.health_funding?
+6490 inst.justice? dem.eligibility?
+6500 health.prevention? soc.income?
+6510 animal.experiment+ mk.biotech+
+6520 mk.tobacco+ health.prevention+
+6530 tax.stamp-
+6540 pub.media+
+6550 mk.media+ pub.culture+
+6560 health.coverage+ rights.privacy?
+6570 intl.europe+ intl.cooperation+
+5960 rights.marriage? tax.income? rights.equality?
+5970 mig.residency- sec.penalty+
+5980 mk.finance+
+5990 tr.road=
+6130 agr.support? env.farming?
+6140 tax.consumption+ soc.pension_funding+
+6150 soc.retirement-
+6270 tax.company? soc.pension_funding+
+6280 sec.weapons+
+6290 housing.affordable+
+6300 rights.equality+ sec.penalty+
+6310 mig.entry- intl.europe-
+6320 animal.wildlife- env.biodiversity-
+6330 tax.income- soc.family+
+6340 soc.family+ labor.leave+
+6350 def.procurement+
+6410 env.farming+ animal.welfare+ agr.support?
+6420 env.farming+ env.resources+ mk.trade+
+6430 health.prevention= soc.income=
+6440 env.climate+ tax.energy+
+6450 sec.surveillance+
+6580 animal.welfare+
+6590 tax.consumption+ soc.pension_funding+
+6600 soc.retirement-
+6610 tax.capital- tax.stamp-
+5170 intl.europe+ intl.cooperation+ mig.asylum?
+5180 rights.marriage+
+5190 mig.entry+ labor.safety+ intl.europe+
+5200 mk.biotech+
+5210 labor.time-
+5220 pub.education? inst.federal+
+5230 soc.pension_funding+
+5240 mig.entry?
+5250 mig.asylum? mig.residency?
+5260 intl.cooperation=
+5270 soc.family+
+5280 mk.state_monopoly+ health.coverage? mk.health_market+
+5290 soc.disability-
+5300 def.missions- env.noise+
+5310 tax.company- tax.capital-
+5320 rights.justice- inst.federal- mig.citizenship?
+5330 pub.parliament? inst.admin-
+5350 sec.penalty+
+5360 soc.retirement+
+5370 env.land- rights.justice-
+5380 mk.drugs-
+5390 mk.drugs= health.addiction=
+5400 mig.entry+ intl.europe+
+5410 health.coverage+
+5420 sec.surveillance+ rights.privacy-
+5430 tax.consumption+ soc.disability_funding+
+5440 dem.initiative-
+5450 pub.transport+ tax.fuel=
+5460 def.exports- mk.trade+
+5470 rights.religion-
+5480 inst.federal+ mk.biotech?
+5490 animal.welfare+
+5500 soc.pension-
+5510 tax.payroll+ soc.unemployment-
+5521 mig.residency-
+5522 mig.residency? rights.justice?
+5530 tax.income+ tax.capital+
+5540 sec.weapons+
+5550 env.land+ mk.property+
+5560 tax.property- env.efficiency+ housing.ownership+
+5570 labor.time+
+5580 mk.gambling? pub.social_funding?
+5590 mk.price+
+5600 tax.property- housing.ownership+
+5610 dem.referendum+
+5620 health.coverage? mk.health_market?
+5630 pub.education+ pub.culture+
+5640 tax.property?
+5650 mk.tobacco+ health.prevention+
+5660 animal.health+ health.prevention+
+5670 soc.family+ labor.leave?
+5680 mk.corporate+
+5690 env.land+ mk.property+
+5700 dem.franchise+
+5710 mig.asylum?
+5720 def.conscrip-
+5730 health.prevention?
+5740 labor.time-
+5750 labor.wages+
+5760 tax.income- soc.family+
+5770 tax.road+
+5780 tr.rail+ pub.transport+
+5790 health.coverage- rights.reproduction-
+5800 mig.entry-
+5810 health.coverage+
+5820 sec.penalty+
+5830 labor.wages+
+5840 def.procurement+
+5850 tax.consumption-
+5860 mk.state_monopoly+ mk.health_market+
+5870 tax.income+ tax.capital?
+5880 mig.entry-
+5890 mk.finance+
+5900 tax.income- soc.family+
+5910 tax.energy+ tax.consumption-
+5920 rights.reproduction+
+5930 pub.education+ inst.federal+
+5940 tax.capital+ soc.pension_funding+
+5950 tax.other? pub.media?
