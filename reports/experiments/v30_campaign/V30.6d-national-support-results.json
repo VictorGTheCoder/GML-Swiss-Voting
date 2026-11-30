@@ -1,0 +1,96 @@
+{
+  "version": "V30.6d",
+  "status": "measured_historical_support_and_redundancy_no_new_fit",
+  "inspected_commit": "5e3ad7443d39f4f50b999c77c95abd38906cd670",
+  "artifacts": [
+    {
+      "id": 15298455821,
+      "sha256": "92af3a8fa72aacd6458917e1d7c2378fbc795b835dec033d1e73239b8f2aed69"
+    },
+    {
+      "id": 14873834489,
+      "sha256": "957bc315c3c674c2e5d0d70b120b24388538f6e36dd30211e01faf9a15c3eae6"
+    }
+  ],
+  "roster_sha256": "bca1429bc69cedf3fc4d759ce33d8a97be200bf26745e2c0df3a8c5f2fb93cb4",
+  "national_latest_sha256": "c4d6be6a2ad75666b56ea7702f49c464a31c66636a76531ead177b3ee26e83ce",
+  "national_pairs_sha256": "fa828ed58f483ff8feb25444f110bb94cff5eea189de29b49e8d7e4b35120cb5",
+  "candidate_git_blobs": [
+    "fb78fd7b4b40b6c5d3871031f3b5ee2504170775",
+    "721c9d256a4fbf81412f273ae21733517aa42a99"
+  ],
+  "candidate_count": 22,
+  "exact_roster_matches": 22,
+  "explicit_triplets": 17,
+  "explicit_initial_train": 13,
+  "explicit_validation": 4,
+  "explicit_validation_dates": 1,
+  "fit_window_candidate_counts": [
+    13,
+    17,
+    17
+  ],
+  "folds": [
+    {
+      "name": "2016-2018",
+      "objects": 30,
+      "national_covered": 13,
+      "conditional_covered": 17
+    },
+    {
+      "name": "2019-2020",
+      "objects": 12,
+      "national_covered": 11,
+      "conditional_covered": 11
+    },
+    {
+      "name": "2021-2022",
+      "objects": 24,
+      "national_covered": 24,
+      "conditional_covered": 24
+    }
+  ],
+  "benchmark_national_covered": 48,
+  "conditional_covered": 52,
+  "uncovered_by_date": {
+    "2016-02-28": 4,
+    "2016-06-05": 5,
+    "2016-09-25": 3,
+    "2017-02-12": 3,
+    "2018-06-10": 2,
+    "2019-02-10": 1
+  },
+  "v8_acquisition": {
+    "national_latest": 66,
+    "national_pairs": 17,
+    "exact_duplicate_yes_and_publication": [
+      "5960",
+      "5970",
+      "5980",
+      "5990"
+    ],
+    "source_same": true,
+    "new_yes_values_on_validation": 0,
+    "new_no_undecided_values_relative_to_yes_only_tables": 8
+  },
+  "producer_evidence": {
+    "url": "https://www.igk-cic.ch/file/Aktuell/SRG_Trend_28%2002%202016.pdf",
+    "pages": [
+      2,
+      12
+    ],
+    "sample_all": 1411,
+    "sample_table": 1167,
+    "universe": "intended definite participants",
+    "published": "2016-02-17 17:00 CET",
+    "permission": "report and results freely usable with source attribution after embargo",
+    "binary_download": "failed; historical edition not certified"
+  },
+  "decision": "Do not rerun the same national-yes ablation as a new source. V24.1 excludes poll/survey features from structural fit and uses frozen national anchor only on evaluation cases. Pre-2016 candidates cannot improve this unchanged replay. Investigate a distinct train-only calibration hypothesis only if homogeneous, admitted data add independent dates; compare against frozen and previously evaluated V8 extended sources. Prioritize provenance of existing national coverage, not counting duplicates.",
+  "execution": "Python audit on both real pinned ZIPs and manually transferred exact seven-field projection of the two connector-read manifests; only identity and availability columns of historical metrics used, no error or target values inspected for this decision.",
+  "new_admissions": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false,
+  "best_comparable_mae_pp": 6.950427808889042
+}
