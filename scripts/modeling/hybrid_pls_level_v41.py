@@ -75,8 +75,6 @@ def prepare_design(tr, ev, numeric, categorical, params, doc, extra, cutoff):
     vv = pre.transform(query_objects)
     np.testing.assert_allclose(xx, fold["train_x"])
     np.testing.assert_allclose(vv, fold["val_x"])
-    sizes = [len(c) for c in pre.named_transformers_["categorical"].categories_]
-    cat_start = xx.shape[1] - sum(sizes)
     aa, bb = text_features(doc, ids, queries, "tfidf_document", 16)
     ex, ez = encode_extra(extra.loc[ids], extra.loc[queries], INSTITUTION)
     x, v = np.column_stack([xx, aa, ex]), np.column_stack([vv, bb, ez])
