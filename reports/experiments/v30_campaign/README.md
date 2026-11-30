@@ -194,3 +194,19 @@ Head initial c99eb4e47c261abdfc77b8acc98cbedc8717df13, PR #96 ouverte et draft, 
 | V2 prospectif | Pas de nouvelle vérification de publication définitive; références et poids historiques toujours manquants | Capture non touchée, aucune cible ouverte; autorisation distincte indispensable. |
 
 Meilleur comparable V24.1 6,950427808889042 pp; replay V29.6 6,950427808889041. Aucun fit, score, admission, promotion, fusion, modification du test final ni accès aux cibles réservées.
+
+
+## V30.5i — Acquisition systématique des lacunes du train (30.11.2026)
+
+Head #96 a269fc7c8e22ae9af9c41fc29d38d50f7e46bcc2 vérifié, draft ouverte; #95/#94 ouvertes. Les quatre workflows du head (46326814099, 46326814089, 46326814171, 46326814177) sont terminés avec succès; cela ne signifie pas que de nouveaux textes ont été produits. Aucun rerun demandé. Le plan exhaustif [V30.5i](V30.5i-batch-plan.json) couvre 67 objets du train initial sur 28 dates, en quatre lots de 16–17, sans accès aux scores, excluant les 15 candidats déjà acquis. Les 7 lacunes de validation restent hors de ce lot. L'acquisition bornée réutilise l'extracteur, vérifie notice AFS, chronologie et pagination, conserve échecs et hashes, sans admission automatique. Les documents sans notice AFS ne sont pas exportés dans le corpus et restent en quarantaine pour preuve de publication indépendante. Les dates d'acte ne remplacent pas les dates de publication.
+
+Deux nouvelles notices AFS inspectées visuellement et épinglées indépendamment : [405.00](https://swissvotes.ch/vote/405.00/abstimmungstext-de.pdf#page=3), AFS 10052666, publié 06.07.1993, p. 892–893; [427.00](https://swissvotes.ch/vote/427.00/abstimmungstext-de.pdf#page=2), AFS 10053390, publié 04.04.1995, p. 369. Deux dates supplémentaires du roster. [489.10](https://swissvotes.ch/vote/489.10/abstimmungstext-de.pdf#page=1) contient à la fois initiative et contre-projet, sans notice AFS; interdit d'affecter le texte complet à chaque objet comme s'il décrivait uniquement son oui. Vérifier publication et segments Art. 1/2 séparément, et dédupliquer les PDF par hash entre lots avant admission. 416.00/459.00 inaccessibles au lecteur web, pas preuve d'absence. Les preuves visuelles ne certifient pas l'identité des octets runner.
+
+| Source / priorité | Couverture, coût, redondance | Décision |
+|---|---|---|
+| AFS / Swissvotes V30.5i | 67 objets / 28 dates du train à demander une fois, quatre shards bornés; deux notices supplémentaires confirmées, 3 pages. | Aucun résultat binaire encore mesuré à la rédaction. Readback par shard, déduplication inter-lots (hash PDF/AFS), contrôle identité et droits, puis admission. Les 15 textes précédents non retéléchargés. |
+| Fedlex / actes sans notice AFS | Un exemple multi-objet confirmé; 7 lacunes validation non demandées | Séparer les articles par objet et corroborer publication avant usage. Pas de score. |
+| V30.2/3a | Pas de nouvelle preuve | Suspendues. |
+| V2 prospectif | Pas de nouvelle preuve disponibilité définitive; références historiques/poids manquants | Aucun accès réservé ni modification. |
+
+Préspécification de l'ablation (avant tout score) : figer le manifeste des seuls textes admis, conserver les 66 objets/23 dates et les trois fenêtres V29.6; même vocabulaire ajusté sur le train strictement passé, budget TF-IDF16, mêmes hyperparamètres, mêmes lignes et fallback titre sur les objets non couverts; comparer titre allemand à texte légal allemand sur support identique, puis ajout au corpus historique gelé contre fallback à population complète. Rapport MAE macro, centrée, cantonale, nationale et delta apparié par date; pas de sélection des objets d'après erreurs. Aucun fit avant admission et contrôle d'identité. Meilleur comparable V24.1 6,950427808889042 pp inchangé. Aucun score, cible réservée, test final, promotion ni fusion.
