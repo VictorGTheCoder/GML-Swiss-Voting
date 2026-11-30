@@ -1,0 +1,396 @@
+{
+  "version": "V30.6e",
+  "status": "partial_numeric_and_methodological_corroboration_not_temporal_certification",
+  "inspected_head": "74d53daf6682b6243b125ba999d9c45ed891eb66",
+  "source_blob": "189eec60cf9fff2f46c2afc4550c44fdf93c26c0",
+  "source_path": "data/external/polls/srg_gfs_polls.csv",
+  "source_projection": "Exact three historical dates, no future rows emitted or used for comparison",
+  "sources": {
+    "march": {
+      "url": "https://cockpit.gfsbern.ch/wp-content/uploads/2021/02/grafiksammlung.pdf",
+      "note": "PDF previously located V30.1b, not rechecked in this passage; contemporary SRF articles below are the evidence for yes/no only.",
+      "articles": [
+        "https://www.srf.ch/news/initiative-verhuellungsverbot/umfrage-zu-den-abstimmungen-es-wird-eng-beim-verhuellungsverbot",
+        "https://www.srf.ch/news/elektronische-identitaet/umfrage-zu-den-abstimmungen-gesetz-vor-absturz-das-grosse-unbehagen-an-der-e-id",
+        "https://www.srf.ch/news/freihandel-indonesien/umfrage-zu-den-abstimmungen-trotz-ja-trend-stimmvolk-hadert-mit-freihandel-mit-indonesien"
+      ],
+      "publication": "2021-02-24"
+    },
+    "june": {
+      "url": "https://cockpit.gfsbern.ch/wp-content/uploads/2021/05/213004_srg_trend_13.06.2021_w2_vollerversion.pdf",
+      "pages_zero_based": [
+        3,
+        4
+      ],
+      "publication": "2021-06-02T06:00:00+02:00",
+      "fieldwork": [
+        "2021-05-18",
+        "2021-05-27",
+        "2021-05-22"
+      ],
+      "sample_all": 17959,
+      "sample_chart": 17202,
+      "universe": "definite intended participants",
+      "note": "PDF extracted numerical labels and visual inspected; some labels obscured by annotation bubbles. All triplets independently confirmed by contemporary SDA article.",
+      "article": "https://www.watson.ch/schweiz/umwelt/119080161-abstimmung-mehrheiten-bei-agrarinitiativen-gekippt-co2-gesetz-umkaempft"
+    },
+    "september": {
+      "url": "https://cockpit.gfsbern.ch/wp-content/uploads/2021/09/213005_srg_trend_26.09.2021_vollversion-1.pdf",
+      "pages_zero_based": [
+        3,
+        4
+      ],
+      "publication": "2021-09-15T06:00:00+02:00",
+      "fieldwork": [
+        "2021-09-01",
+        "2021-09-09",
+        "2021-09-05"
+      ],
+      "sample_all": 13261,
+      "sample_chart": 12375,
+      "universe": "definite intended participants",
+      "note": "Wave 1 corroborated in wave 2 report only; no proof of availability at wave 1 from this PDF."
+    }
+  },
+  "comparisons": [
+    {
+      "vote_key": "6380",
+      "wave": 2,
+      "vote_date": "2021-03-07",
+      "source": "march",
+      "fields": [
+        "yes_total",
+        "no_total"
+      ],
+      "source_values": [
+        49,
+        47
+      ],
+      "stored_values": [
+        49,
+        47
+      ],
+      "post_vote_chart_update": true,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6390",
+      "wave": 2,
+      "vote_date": "2021-03-07",
+      "source": "march",
+      "fields": [
+        "yes_total",
+        "no_total"
+      ],
+      "source_values": [
+        42,
+        54
+      ],
+      "stored_values": [
+        42,
+        54
+      ],
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6400",
+      "wave": 2,
+      "vote_date": "2021-03-07",
+      "source": "march",
+      "fields": [
+        "yes_total",
+        "no_total"
+      ],
+      "source_values": [
+        52,
+        41
+      ],
+      "stored_values": [
+        52,
+        41
+      ],
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6410",
+      "wave": 2,
+      "vote_date": "2021-06-13",
+      "source": "june",
+      "fields": [
+        "yes_certain",
+        "yes_lean",
+        "undecided",
+        "no_lean",
+        "no_certain"
+      ],
+      "source_values": [
+        30,
+        14,
+        3,
+        13,
+        40
+      ],
+      "stored_values": [
+        30,
+        14,
+        3,
+        13,
+        40
+      ],
+      "post_vote_chart_update": true,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6420",
+      "wave": 2,
+      "vote_date": "2021-06-13",
+      "source": "june",
+      "fields": [
+        "yes_certain",
+        "yes_lean",
+        "undecided",
+        "no_lean",
+        "no_certain"
+      ],
+      "source_values": [
+        33,
+        14,
+        2,
+        13,
+        38
+      ],
+      "stored_values": [
+        33,
+        14,
+        2,
+        13,
+        38
+      ],
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6430",
+      "wave": 2,
+      "vote_date": "2021-06-13",
+      "source": "june",
+      "fields": [
+        "yes_certain",
+        "yes_lean",
+        "undecided",
+        "no_lean",
+        "no_certain"
+      ],
+      "source_values": [
+        44,
+        20,
+        4,
+        9,
+        23
+      ],
+      "stored_values": [
+        44,
+        20,
+        4,
+        9,
+        23
+      ],
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6440",
+      "wave": 2,
+      "vote_date": "2021-06-13",
+      "source": "june",
+      "fields": [
+        "yes_certain",
+        "yes_lean",
+        "undecided",
+        "no_lean",
+        "no_certain"
+      ],
+      "source_values": [
+        38,
+        16,
+        3,
+        13,
+        30
+      ],
+      "stored_values": [
+        38,
+        16,
+        3,
+        13,
+        30
+      ],
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6450",
+      "wave": 2,
+      "vote_date": "2021-06-13",
+      "source": "june",
+      "fields": [
+        "yes_certain",
+        "yes_lean",
+        "undecided",
+        "no_lean",
+        "no_certain"
+      ],
+      "source_values": [
+        40,
+        22,
+        6,
+        12,
+        20
+      ],
+      "stored_values": [
+        40,
+        22,
+        6,
+        12,
+        20
+      ],
+      "post_vote_chart_update": true,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6460",
+      "wave": 1,
+      "vote_date": "2021-09-26",
+      "source": "september",
+      "fields": [
+        "yes_certain",
+        "yes_lean",
+        "undecided",
+        "no_lean",
+        "no_certain"
+      ],
+      "source_values": [
+        24,
+        22,
+        9,
+        14,
+        31
+      ],
+      "stored_values": [
+        24,
+        22,
+        9,
+        14,
+        31
+      ],
+      "post_vote_chart_update": true,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6460",
+      "wave": 2,
+      "vote_date": "2021-09-26",
+      "source": "september",
+      "fields": [
+        "yes_certain",
+        "yes_lean",
+        "undecided",
+        "no_lean",
+        "no_certain"
+      ],
+      "source_values": [
+        23,
+        14,
+        6,
+        11,
+        46
+      ],
+      "stored_values": [
+        23,
+        14,
+        6,
+        11,
+        46
+      ],
+      "post_vote_chart_update": true,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6470",
+      "wave": 1,
+      "vote_date": "2021-09-26",
+      "source": "september",
+      "fields": [
+        "yes_certain",
+        "yes_lean",
+        "undecided",
+        "no_lean",
+        "no_certain"
+      ],
+      "source_values": [
+        55,
+        14,
+        2,
+        9,
+        20
+      ],
+      "stored_values": [
+        55,
+        14,
+        2,
+        9,
+        20
+      ],
+      "post_vote_chart_update": true,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6470",
+      "wave": 2,
+      "vote_date": "2021-09-26",
+      "source": "september",
+      "fields": [
+        "yes_certain",
+        "yes_lean",
+        "undecided",
+        "no_lean",
+        "no_certain"
+      ],
+      "source_values": [
+        53,
+        10,
+        2,
+        8,
+        27
+      ],
+      "stored_values": [
+        53,
+        10,
+        2,
+        8,
+        27
+      ],
+      "post_vote_chart_update": true,
+      "historical_version_verified": false
+    }
+  ],
+  "objects": 10,
+  "dates": 3,
+  "wave2_objects": 10,
+  "matched_cells": 51,
+  "matched_post_vote_updated": 7,
+  "limitations": [
+    "Current copies of producer PDFs and contemporary news, no archival binary or redistribution licence verified.",
+    "June overview labels partly obscured, extracted text and press triplets corroborate.",
+    "Source survey universe is not actual voting population; sample totals differ from chart counts.",
+    "SDA gives 17050 and 18–26 May; producer PDF reports 17959 and 18–27 May, retain discrepancy, not infer cause.",
+    "This corroborates SRG inputs only, not all inputs to frozen national fusion or full V24.1.",
+    "No changes to frozen data or model."
+  ],
+  "new_admissions": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false,
+  "best_comparable_mae_pp": 6.950427808889042
+}
