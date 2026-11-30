@@ -448,3 +448,26 @@ Les deux PDF confirment la date et l'heure de publication, les trois dates de te
 | V30.2/3a et textes juridiques | Quarantaine/suspension inchangée. |
 
 Prochaine priorité : élargir la preuve aux autres dates et aux entrées de fusion réellement utilisées, notamment avant 2021, ou retrouver l'archive V2 par un chemin distinct. Ne pas répéter les comparaisons déjà réalisées ni relancer un benchmark sans information nouvelle. Meilleur comparable conservé 6,950427808889042 pp ; minimum numérique exploratoire 6,931133515773178 non promu. Aucun fit, nouveau score, admission, promotion, fusion, accès aux cibles réservées ni modification des candidats gelés.
+
+
+## V30.6f — Corroboration indépendante des deux vagues, deux dates 2022 (30.11.2026)
+
+Head initial 5a2fb221c2f2254685493999f33418f04c8dce20 ; #96 draft ouverte, #95/#94 ouvertes, sept workflows au head : six réussis (CI générale 46405902705), ablation V30.5n 46405902696 ignorée. [Manifeste V30.6f](V30.6f-national-provenance.json), commit 46335119ec926ba3b8b51fd7aedc2d110ba09c51, readback exact. Quatre rapports producteurs retrouvés via les liens officiels des pages d'enquête historiques, quatre graphiques inspectés visuellement, comparaison exécutée en JS sur projection de deux dates exactes du blob SRG 189eec60cf9fff2f46c2afc4550c44fdf93c26c0. 7 objets, 2 dates, 14 lignes objet-vague, 70/70 cellules et 14/14 lignes de métadonnées (publication et trois dates terrain) concordantes ; une ligne mise à jour après le scrutin. Contrairement à une simple corroboration rétrospective dans le rapport de vague 2, les deux premières vagues disposent ici de leur propre rapport daté.
+
+| Scrutin | Vague | Publication | Enquête / graphique n | Rapport |
+|---|---:|---|---|---|
+| 13.02.2022 | 1 | 07.01.2022 | 10083 / 8819 | [PDF](https://cockpit.gfsbern.ch/wp-content/uploads/2022/01/223116_srg_trend_13.02.2022_vollversion.pdf) |
+| 13.02.2022 | 2 | 02.02.2022 | 7660 / 6976 | [PDF](https://cockpit.gfsbern.ch/wp-content/uploads/2022/01/223116_srg_trend_praesentation_vollversion.pdf) |
+| 15.05.2022 | 1 | 01.04.2022 | 6728 / 5786 | [PDF](https://cockpit.gfsbern.ch/wp-content/uploads/2022/03/223117_srg_trend_15.05.2022_vollversion-1.pdf) |
+| 15.05.2022 | 2 | 04.05.2022 | 6315 / 5657 | [PDF](https://cockpit.gfsbern.ch/wp-content/uploads/2022/05/223117_srg_trend_15.05.2022_vollversion_w2___k.pdf) |
+
+Anomalies documentaires conservées : le total n de la première vague de février diffère de la somme CATI+online de 35 ; un pied de page du rapport de première vague de mai indique le 27 mars alors que le tableau technique et le graphique indiquent le 28. Pas de correction des sources ni de supposition sur l'origine. Les pages techniques V2 ont été lues en texte extrait, la requête de rendu visuel a dépassé le délai. Les quatre graphiques portent sur les intentions nationales des personnes certaines de participer ; aucune participation observée, attente ou probabilité confondue avec intention. Les éditions binaires historiques et droits de redistribution restent non certifiés.
+
+| Source / priorité | Couverture, coût, décision |
+|---|---|
+| National SRG V30.6e/f | 17 objets distincts / 5 dates / 121 cellules corroborées sur les deux passages ; 7 objets supplémentaires ici, 14 lignes de métadonnées. Coût faible, preuves producteurs directes pour les deux vagues sur ces deux dates. Couverture de corroboration, pas d'augmentation du support ni certification de la fusion. 0 admis. |
+| National V30.6b/c | 22 candidats, redondance partielle démontrée ; collecte répétée de mêmes oui suspendue. |
+| V2 prospectif | Archive originale manquante, aucune ouverture des cibles ; priorité P0 inchangée. |
+| V30.2/3a, corpus juridique | Quarantaine/suspension inchangées ; pas de nouvelle preuve. |
+
+Prochaine priorité : privilégier les sources de fusion réellement utilisées avant 2021 et une preuve binaire ou de droits distincte, plutôt que poursuivre indéfiniment des comparaisons de cellules concordantes. Pour augmenter le nombre d'objets indépendants, établir une hypothèse et une source distinctes de l'ancrage national V8 avant nouveau fit. Pas de gain prédictif mesuré, V24.1 6,950427808889042 pp conservée ; minimum numérique non promu 6,931133515773178. Aucun nouveau score, fit, admission, accès aux cibles réservées, modification des candidats gelés, fusion ou promotion.
