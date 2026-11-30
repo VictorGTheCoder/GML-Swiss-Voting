@@ -1,0 +1,180 @@
+{
+  "version": "V30.5j",
+  "source_run": 46332394050,
+  "source_head": "c3805a26baa1f718c403cdbc6aa07ba1964e80a9",
+  "plan_blob": "6fbe22d91bb50bc537fc5473b01808f031800152",
+  "shards": [
+    {
+      "shard": 0,
+      "artifact": 15338522806,
+      "zip_sha256": "62f898bc26f76add33cf11d4dec3d74fe39e5a0e3696009d705101c5dc6645e9",
+      "manifest_sha256": "d1a3be18107210ae1426eadddf7182a7ef2c8a0a27201f40cfbe63e0ddd4be84",
+      "corpus_sha256": "de6e332394ea15b816835a0690bcdcf7b8067e450a9b90371e5dc39984047517",
+      "candidates": 11,
+      "mechanical_pass": 9,
+      "words": 3123,
+      "pages": 20
+    },
+    {
+      "shard": 1,
+      "artifact": 15337724676,
+      "zip_sha256": "583e9339e0ecb9c6687ee0cf1af7286e507bcd30651081047fbde245bac92046",
+      "manifest_sha256": "53f18260aea153b5deb4155f625c0034f5c79bfc103e82188e1ee37806e39f22",
+      "corpus_sha256": "68d422561ad6bf837c996ddec727e7462d151346099ce29b3656b5fd0ae3056d",
+      "candidates": 11,
+      "mechanical_pass": 8,
+      "words": 13022,
+      "pages": 57
+    },
+    {
+      "shard": 2,
+      "artifact": 15338691062,
+      "zip_sha256": "5515a740cd2b56d7cddcace3ab449cc7cb6e92c6f65bfa337a4e4b5503e47f39",
+      "manifest_sha256": "76c017849a0c6bd6dffd8b0af889612b274d03e618685dc3df85c18e7481160a",
+      "corpus_sha256": "df976397eccbfee81c2daeffbe0eb28f8bdcc23d1be14375fed05bde300a8bca",
+      "candidates": 8,
+      "mechanical_pass": 8,
+      "words": 10849,
+      "pages": 46
+    },
+    {
+      "shard": 3,
+      "artifact": 15338676133,
+      "zip_sha256": "d3dece57798d29e1ed48d05049305aa34c3f873b62e6a24617018c062ceb64b9",
+      "manifest_sha256": "38543ae23deeb0bd115cbc48a87214b2c8c28c87872d304139a1191ba5a7991e",
+      "corpus_sha256": "cb17bdfe0ccece63d606e462eb9a968f20f0c695df36bb6debb4fa54ba1b1b50",
+      "candidates": 10,
+      "mechanical_pass": 8,
+      "words": 23724,
+      "pages": 105
+    }
+  ],
+  "requested": 67,
+  "attempted": 67,
+  "unique_pdf_hashes": 65,
+  "candidate_count": 40,
+  "candidate_dates": 15,
+  "mechanical_pass": 33,
+  "candidate_words": 50718,
+  "candidate_pages": 228,
+  "quarantine_no_AFS_notice": 27,
+  "quarantine_dates": 16,
+  "shared_pdf_groups": [
+    [
+      "4651",
+      "4652"
+    ],
+    [
+      "4891",
+      "4892"
+    ]
+  ],
+  "mechanical_failures": {
+    "3590": [
+      1670
+    ],
+    "3810": [
+      1498
+    ],
+    "3910": [
+      2
+    ],
+    "4160": [
+      3,
+      4
+    ],
+    "4380": [
+      567
+    ],
+    "4540": [
+      3559
+    ],
+    "4700": [
+      217
+    ]
+  },
+  "candidate_ids": [
+    "3590",
+    "3610",
+    "3620",
+    "3630",
+    "3740",
+    "3750",
+    "3760",
+    "3770",
+    "3780",
+    "3790",
+    "3800",
+    "3810",
+    "3840",
+    "3850",
+    "3860",
+    "3870",
+    "3900",
+    "3910",
+    "4000",
+    "4010",
+    "4020",
+    "4030",
+    "4040",
+    "4050",
+    "4060",
+    "4070",
+    "4160",
+    "4180",
+    "4200",
+    "4220",
+    "4230",
+    "4270",
+    "4280",
+    "4290",
+    "4380",
+    "4540",
+    "4580",
+    "4620",
+    "4690",
+    "4700"
+  ],
+  "quarantined_ids": [
+    "3980",
+    "4370",
+    "4550",
+    "4590",
+    "4600",
+    "4610",
+    "4630",
+    "4651",
+    "4652",
+    "4660",
+    "4740",
+    "4770",
+    "4870",
+    "4880",
+    "4891",
+    "4892",
+    "4950",
+    "5010",
+    "5020",
+    "5040",
+    "5110",
+    "5240",
+    "5380",
+    "5390",
+    "5420",
+    "5521",
+    "5522"
+  ],
+  "cumulative_candidate_count": 55,
+  "cumulative_words": 67717,
+  "cumulative_pages": 320,
+  "train_coverage_existing": 158,
+  "train_coverage_potential": 213,
+  "train_total": 240,
+  "validation_gaps_not_requested": 7,
+  "new_admissions": 0,
+  "new_scores": 0,
+  "new_fits": 0,
+  "reserved_targets_opened": false,
+  "best_exploratory_mae_pp": 6.950427808889042,
+  "verification": "Four ZIP SHA256 compared with API; manifests and corpora read, text hashes recalculated; exact plan identity/date/shard comparison; page/metadata consistency. Counts of words per page are runner metadata, not independently tokenized. PDF bytes not present in ZIP; hashes are runner reports. Equivalent local check executed; versioned verifier not yet separately executed."
+}
