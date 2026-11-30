@@ -1,0 +1,1003 @@
+{
+  "status": "complete_exploratory_not_promoted",
+  "decision": "Keep V24.1 as the reference",
+  "benchmark": {
+    "run_id": 46536102989,
+    "head": "cde1a225500d5f5c46492414267442d403b5c983",
+    "artifact_id": 15435186517,
+    "artifact_sha256": "366bb435a23da156af425e2f0315fc65ea4f1fba877485984072311ec0660eb1",
+    "prediction_sha256": "c9934d7a48a3ba65ed5c5717f609c242aecd02704debb4f0f059aaa8eea4b392",
+    "prediction_rows": 138868,
+    "objects": 66,
+    "dates": 23,
+    "reference_max_delta": 0,
+    "final_test_used": false
+  },
+  "coverage": {
+    "objects": 306,
+    "subthemes": 126,
+    "domains": 20,
+    "leaf_state_counts": {
+      "-": 95,
+      "+": 276,
+      "?": 124,
+      "=": 12
+    },
+    "domain_state_counts": {
+      "-": 84,
+      "+": 254,
+      "?": 114,
+      "=": 10,
+      "x": 5
+    },
+    "objects_with_known_direction": 247,
+    "objects_with_multiple_subthemes": 165,
+    "objects_with_mixed_parent": 5,
+    "independently_approved": 0,
+    "source_v36_archive_sha256": "61cc93e51856f055b8adeed6cc253c449f440a4c028d1bf9e7ddffd9a2a4ae18"
+  },
+  "support": {
+    "subthemes_with_both_signs": 34,
+    "subthemes_with_at_least_two_each": 13
+  },
+  "summary": [
+    {
+      "variant": "frozen_v241",
+      "mae_pp": 6.9504278089,
+      "centered_mae_pp": 5.2892535438,
+      "national_mae_pp": 3.7723883363,
+      "canton_mae_pp": 5.4937561524,
+      "canton_corr": 0.7158036395,
+      "gain_pp": 0,
+      "ci_lo": 0,
+      "ci_hi": 0
+    },
+    {
+      "variant": "onehot",
+      "mae_pp": 6.9504278089,
+      "centered_mae_pp": 5.2892535438,
+      "national_mae_pp": 3.7723883363,
+      "canton_mae_pp": 5.4937561524,
+      "canton_corr": 0.7158036395,
+      "gain_pp": 0,
+      "ci_lo": 0,
+      "ci_hi": 0
+    },
+    {
+      "variant": "unsigned_subthemes",
+      "mae_pp": 6.9901037304,
+      "centered_mae_pp": 5.3029469361,
+      "national_mae_pp": 3.7711658952,
+      "canton_mae_pp": 5.5428736585,
+      "canton_corr": 0.7111663765,
+      "gain_pp": -0.0396759216,
+      "ci_lo": -0.1198856519,
+      "ci_hi": 0.0369296798
+    },
+    {
+      "variant": "signed_subthemes",
+      "mae_pp": 7.0266542465,
+      "centered_mae_pp": 5.2831613875,
+      "national_mae_pp": 3.8013543927,
+      "canton_mae_pp": 5.5541153448,
+      "canton_corr": 0.7162407277,
+      "gain_pp": -0.0762264376,
+      "ci_lo": -0.1797292025,
+      "ci_hi": 0.0117076899
+    },
+    {
+      "variant": "unsigned_both",
+      "mae_pp": 7.03051635,
+      "centered_mae_pp": 5.3172958405,
+      "national_mae_pp": 3.821358257,
+      "canton_mae_pp": 5.5755302598,
+      "canton_corr": 0.711206421,
+      "gain_pp": -0.0800885411,
+      "ci_lo": -0.1794353266,
+      "ci_hi": 0.0130122339
+    },
+    {
+      "variant": "status_both",
+      "mae_pp": 7.0377258481,
+      "centered_mae_pp": 5.2960160657,
+      "national_mae_pp": 3.8761797138,
+      "canton_mae_pp": 5.5833713249,
+      "canton_corr": 0.7140117551,
+      "gain_pp": -0.0872980393,
+      "ci_lo": -0.2419408672,
+      "ci_hi": 0.0384942291
+    },
+    {
+      "variant": "unsigned_domains",
+      "mae_pp": 7.0492279818,
+      "centered_mae_pp": 5.3161562248,
+      "national_mae_pp": 3.8296063081,
+      "canton_mae_pp": 5.5962269183,
+      "canton_corr": 0.7121381743,
+      "gain_pp": -0.098800173,
+      "ci_lo": -0.2086591224,
+      "ci_hi": -0.0167272336
+    },
+    {
+      "variant": "signed_both",
+      "mae_pp": 7.0543992153,
+      "centered_mae_pp": 5.2944536825,
+      "national_mae_pp": 3.8946133067,
+      "canton_mae_pp": 5.5953963451,
+      "canton_corr": 0.7146709528,
+      "gain_pp": -0.1039714064,
+      "ci_lo": -0.2649694087,
+      "ci_hi": 0.0101636365
+    },
+    {
+      "variant": "signed_domains",
+      "mae_pp": 7.0576752119,
+      "centered_mae_pp": 5.3174421692,
+      "national_mae_pp": 3.8292156619,
+      "canton_mae_pp": 5.6123033252,
+      "canton_corr": 0.7114024417,
+      "gain_pp": -0.107247403,
+      "ci_lo": -0.238215694,
+      "ci_hi": 0.0043823382
+    },
+    {
+      "variant": "signed_both_reversed",
+      "mae_pp": 7.095047504,
+      "centered_mae_pp": 5.3142554219,
+      "national_mae_pp": 3.8965699929,
+      "canton_mae_pp": 5.6337787523,
+      "canton_corr": 0.7127116941,
+      "gain_pp": -0.1446196951,
+      "ci_lo": -0.3030828444,
+      "ci_hi": -0.0293483819
+    }
+  ],
+  "signed_comparisons": [
+    {
+      "control": "unsigned_domains",
+      "signed": "signed_domains",
+      "metric": "mae_pp",
+      "gain_pp": -0.008447230026934704,
+      "ci_lo": -0.11140368073005444,
+      "ci_hi": 0.07348927791236745
+    },
+    {
+      "control": "unsigned_domains",
+      "signed": "signed_domains",
+      "metric": "centered_mae_pp",
+      "gain_pp": -0.001285944453798038,
+      "ci_lo": -0.03789281901416949,
+      "ci_hi": 0.03607644827655108
+    },
+    {
+      "control": "unsigned_domains",
+      "signed": "signed_domains",
+      "metric": "national_mae_pp",
+      "gain_pp": 0.00039064619398665457,
+      "ci_lo": -0.1411717306114678,
+      "ci_hi": 0.11594093327394583
+    },
+    {
+      "control": "unsigned_domains",
+      "signed": "signed_domains",
+      "metric": "canton_mae_pp",
+      "gain_pp": -0.016076406856141645,
+      "ci_lo": -0.13741063225801473,
+      "ci_hi": 0.07639928348574607
+    },
+    {
+      "control": "unsigned_subthemes",
+      "signed": "signed_subthemes",
+      "metric": "mae_pp",
+      "gain_pp": -0.03655051600773085,
+      "ci_lo": -0.1343612165674078,
+      "ci_hi": 0.05413609929581917
+    },
+    {
+      "control": "unsigned_subthemes",
+      "signed": "signed_subthemes",
+      "metric": "centered_mae_pp",
+      "gain_pp": 0.019785548622381022,
+      "ci_lo": -0.015562960756104801,
+      "ci_hi": 0.0518598763954003
+    },
+    {
+      "control": "unsigned_subthemes",
+      "signed": "signed_subthemes",
+      "metric": "national_mae_pp",
+      "gain_pp": -0.030188497425878147,
+      "ci_lo": -0.13629090524132423,
+      "ci_hi": 0.07359827784493596
+    },
+    {
+      "control": "unsigned_subthemes",
+      "signed": "signed_subthemes",
+      "metric": "canton_mae_pp",
+      "gain_pp": -0.011241686282048136,
+      "ci_lo": -0.11667200123879014,
+      "ci_hi": 0.08941260929170312
+    },
+    {
+      "control": "unsigned_both",
+      "signed": "signed_both",
+      "metric": "mae_pp",
+      "gain_pp": -0.023882865341908754,
+      "ci_lo": -0.11116633687399485,
+      "ci_hi": 0.05627871025491667
+    },
+    {
+      "control": "unsigned_both",
+      "signed": "signed_both",
+      "metric": "centered_mae_pp",
+      "gain_pp": 0.02284215806690959,
+      "ci_lo": -0.007344964434968634,
+      "ci_hi": 0.04903661721070052
+    },
+    {
+      "control": "unsigned_both",
+      "signed": "signed_both",
+      "metric": "national_mae_pp",
+      "gain_pp": -0.07325504971269048,
+      "ci_lo": -0.2114604895187346,
+      "ci_hi": 0.05063799168141284
+    },
+    {
+      "control": "unsigned_both",
+      "signed": "signed_both",
+      "metric": "canton_mae_pp",
+      "gain_pp": -0.0198660852665693,
+      "ci_lo": -0.13096961241398083,
+      "ci_hi": 0.08240030358105938
+    },
+    {
+      "control": "status_both",
+      "signed": "signed_both",
+      "metric": "mae_pp",
+      "gain_pp": -0.016673367194024458,
+      "ci_lo": -0.06191482943871863,
+      "ci_hi": 0.03371282705656091
+    },
+    {
+      "control": "status_both",
+      "signed": "signed_both",
+      "metric": "centered_mae_pp",
+      "gain_pp": 0.0015623832508637747,
+      "ci_lo": -0.01376394661897966,
+      "ci_hi": 0.017446176690003163
+    },
+    {
+      "control": "status_both",
+      "signed": "signed_both",
+      "metric": "national_mae_pp",
+      "gain_pp": -0.018433592909433916,
+      "ci_lo": -0.07781225090291657,
+      "ci_hi": 0.05681268874060715
+    },
+    {
+      "control": "status_both",
+      "signed": "signed_both",
+      "metric": "canton_mae_pp",
+      "gain_pp": -0.012025020102772288,
+      "ci_lo": -0.05961969947438282,
+      "ci_hi": 0.04413092660379606
+    },
+    {
+      "control": "signed_both_reversed",
+      "signed": "signed_both",
+      "metric": "mae_pp",
+      "gain_pp": 0.04064828862448966,
+      "ci_lo": 0.0032350394756072787,
+      "ci_hi": 0.08691966214190892
+    },
+    {
+      "control": "signed_both_reversed",
+      "signed": "signed_both",
+      "metric": "centered_mae_pp",
+      "gain_pp": 0.019801739394257112,
+      "ci_lo": -0.00839614924616289,
+      "ci_hi": 0.053237214111969945
+    },
+    {
+      "control": "signed_both_reversed",
+      "signed": "signed_both",
+      "metric": "national_mae_pp",
+      "gain_pp": 0.0019566862177495814,
+      "ci_lo": -0.06733261791272907,
+      "ci_hi": 0.07792866658493948
+    },
+    {
+      "control": "signed_both_reversed",
+      "signed": "signed_both",
+      "metric": "canton_mae_pp",
+      "gain_pp": 0.0383824072477541,
+      "ci_lo": -0.013781767059725544,
+      "ci_hi": 0.09848241144521531
+    }
+  ],
+  "cases": [
+    {
+      "variant": "frozen_v241",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 10.8305811939,
+      "centered_mae_pp": 8.0391019688,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.5655354925,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.1537331725
+    },
+    {
+      "variant": "onehot",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 10.8305811939,
+      "centered_mae_pp": 8.0391019688,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.5655354925,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.1537331725
+    },
+    {
+      "variant": "unsigned_domains",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 10.9703512529,
+      "centered_mae_pp": 8.2761864269,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.6268231482,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.1188501854
+    },
+    {
+      "variant": "signed_domains",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 10.9424673955,
+      "centered_mae_pp": 8.0949326451,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.6399865687,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.1710506446
+    },
+    {
+      "variant": "unsigned_subthemes",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 10.8910320682,
+      "centered_mae_pp": 8.2002106363,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.5908500432,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.1142442903
+    },
+    {
+      "variant": "signed_subthemes",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 10.8578665413,
+      "centered_mae_pp": 7.8766369411,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.6481617902,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.2178426395
+    },
+    {
+      "variant": "unsigned_both",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 10.8399831791,
+      "centered_mae_pp": 7.9656389169,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.6612979017,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.2125344933
+    },
+    {
+      "variant": "status_both",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 11.0099712848,
+      "centered_mae_pp": 7.9222966036,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.7155727952,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.226331319
+    },
+    {
+      "variant": "signed_both",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 10.9702543065,
+      "centered_mae_pp": 7.8039058332,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.7410529711,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.25884649
+    },
+    {
+      "variant": "signed_both_reversed",
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "fold": "2016-2018",
+      "domain": "5",
+      "poll": true,
+      "reversible": false,
+      "mae_pp": 10.9702543065,
+      "centered_mae_pp": 7.8039058332,
+      "national_mae_pp": 6.7873521654,
+      "canton_mae_pp": 7.7410529711,
+      "national_prediction": 0.718,
+      "national_observed": 0.7858735217,
+      "cantons": 26,
+      "canton_corr": 0.25884649
+    },
+    {
+      "variant": "frozen_v241",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.4208461994,
+      "centered_mae_pp": 5.7243246743,
+      "national_mae_pp": 0.4072957237,
+      "canton_mae_pp": 4.9038816526,
+      "national_prediction": 0.2462197373,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.1689311295
+    },
+    {
+      "variant": "onehot",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.4208461994,
+      "centered_mae_pp": 5.7243246743,
+      "national_mae_pp": 0.4072957237,
+      "canton_mae_pp": 4.9038816526,
+      "national_prediction": 0.2462197373,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.1689311295
+    },
+    {
+      "variant": "unsigned_domains",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.8031628094,
+      "centered_mae_pp": 5.8738601777,
+      "national_mae_pp": 0.8402214987,
+      "canton_mae_pp": 5.2611418658,
+      "national_prediction": 0.250548995,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.2301570556
+    },
+    {
+      "variant": "signed_domains",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.501050535,
+      "centered_mae_pp": 5.8191151021,
+      "national_mae_pp": 0.1612749554,
+      "canton_mae_pp": 4.9839491456,
+      "national_prediction": 0.2437595296,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.2251618927
+    },
+    {
+      "variant": "unsigned_subthemes",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.4181476269,
+      "centered_mae_pp": 5.6096927383,
+      "national_mae_pp": 0.7997110882,
+      "canton_mae_pp": 4.8208748975,
+      "national_prediction": 0.2501438909,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.0872872287
+    },
+    {
+      "variant": "signed_subthemes",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.1152246966,
+      "centered_mae_pp": 5.6815438559,
+      "national_mae_pp": 0.2915770573,
+      "canton_mae_pp": 4.6016655217,
+      "national_prediction": 0.2392310095,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.1305498716
+    },
+    {
+      "variant": "unsigned_both",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.2865100367,
+      "centered_mae_pp": 5.5304567066,
+      "national_mae_pp": 0.6888997715,
+      "canton_mae_pp": 4.7111837431,
+      "national_prediction": 0.2490357778,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.0884598384
+    },
+    {
+      "variant": "status_both",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.0195021453,
+      "centered_mae_pp": 5.632709522,
+      "national_mae_pp": 0.5357632501,
+      "canton_mae_pp": 4.4811564345,
+      "national_prediction": 0.2367891476,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.1372459052
+    },
+    {
+      "variant": "signed_both",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.0462332658,
+      "centered_mae_pp": 5.6711173048,
+      "national_mae_pp": 0.5924427985,
+      "canton_mae_pp": 4.5400018558,
+      "national_prediction": 0.2362223521,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.1585020993
+    },
+    {
+      "variant": "signed_both_reversed",
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "fold": "2016-2018",
+      "domain": "1",
+      "poll": false,
+      "reversible": true,
+      "mae_pp": 6.1307793407,
+      "centered_mae_pp": 5.7521606774,
+      "national_mae_pp": 0.4181753231,
+      "canton_mae_pp": 4.7074962019,
+      "national_prediction": 0.2379650268,
+      "national_observed": 0.2421467801,
+      "cantons": 26,
+      "canton_corr": -0.1589076114
+    },
+    {
+      "variant": "frozen_v241",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 9.4176163322,
+      "centered_mae_pp": 9.1104569289,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 7.7668468811,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.1878593839
+    },
+    {
+      "variant": "onehot",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 9.4176163322,
+      "centered_mae_pp": 9.1104569289,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 7.7668468811,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.1878593839
+    },
+    {
+      "variant": "unsigned_domains",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 9.7907298689,
+      "centered_mae_pp": 9.5074856003,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 8.1264364522,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.2724044245
+    },
+    {
+      "variant": "signed_domains",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 9.6839368345,
+      "centered_mae_pp": 9.3203842493,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 7.9886471305,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.212331305
+    },
+    {
+      "variant": "unsigned_subthemes",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 10.170976845,
+      "centered_mae_pp": 9.8257597696,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 8.4011971642,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.3032834772
+    },
+    {
+      "variant": "signed_subthemes",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 9.5526240982,
+      "centered_mae_pp": 9.2052456775,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 7.8068816423,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.1668571765
+    },
+    {
+      "variant": "unsigned_both",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 10.0390211248,
+      "centered_mae_pp": 9.7237687021,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 8.2898803621,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.2980469681
+    },
+    {
+      "variant": "status_both",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 9.4531516619,
+      "centered_mae_pp": 9.1232236696,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 7.5994246948,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.165518203
+    },
+    {
+      "variant": "signed_both",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 9.5193487964,
+      "centered_mae_pp": 9.1618993936,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 7.6864497002,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.1643746354
+    },
+    {
+      "variant": "signed_both_reversed",
+      "vote_id": "6330",
+      "vote_date": "2020-09-27",
+      "fold": "2019-2020",
+      "domain": "6",
+      "poll": true,
+      "reversible": true,
+      "mae_pp": 9.8864213266,
+      "centered_mae_pp": 9.5360010535,
+      "national_mae_pp": 0.2563157647,
+      "canton_mae_pp": 8.1132276506,
+      "national_prediction": 0.3677777778,
+      "national_observed": 0.3652146201,
+      "cantons": 26,
+      "canton_corr": -0.2665278429
+    }
+  ],
+  "reverse": {
+    "objects": 55,
+    "summary": [
+      {
+        "variant": "signed_both",
+        "mae_pp": 6.8088808896,
+        "centered_mae_pp": 5.2654062692,
+        "national_mae_pp": 3.559883601,
+        "canton_mae_pp": 5.3964495405,
+        "canton_corr": 0.7636791809
+      },
+      {
+        "variant": "signed_both_reversed",
+        "mae_pp": 6.8576588359,
+        "centered_mae_pp": 5.2891683565,
+        "national_mae_pp": 3.5622316245,
+        "canton_mae_pp": 5.4425084292,
+        "canton_corr": 0.7613280705
+      }
+    ]
+  },
+  "folds": [
+    {
+      "variant": "frozen_v241",
+      "fold": "2016-2018",
+      "mae_pp": 7.5718010491
+    },
+    {
+      "variant": "frozen_v241",
+      "fold": "2019-2020",
+      "mae_pp": 6.9489150604
+    },
+    {
+      "variant": "frozen_v241",
+      "fold": "2021-2022",
+      "mae_pp": 6.1744676328
+    },
+    {
+      "variant": "onehot",
+      "fold": "2016-2018",
+      "mae_pp": 7.5718010491
+    },
+    {
+      "variant": "onehot",
+      "fold": "2019-2020",
+      "mae_pp": 6.9489150604
+    },
+    {
+      "variant": "onehot",
+      "fold": "2021-2022",
+      "mae_pp": 6.1744676328
+    },
+    {
+      "variant": "signed_both",
+      "fold": "2016-2018",
+      "mae_pp": 7.8175735476
+    },
+    {
+      "variant": "signed_both",
+      "fold": "2019-2020",
+      "mae_pp": 6.9262399386
+    },
+    {
+      "variant": "signed_both",
+      "fold": "2021-2022",
+      "mae_pp": 6.1645109383
+    },
+    {
+      "variant": "signed_both_reversed",
+      "fold": "2016-2018",
+      "mae_pp": 7.8517595897
+    },
+    {
+      "variant": "signed_both_reversed",
+      "fold": "2019-2020",
+      "mae_pp": 7.0757171926
+    },
+    {
+      "variant": "signed_both_reversed",
+      "fold": "2021-2022",
+      "mae_pp": 6.1588225524
+    },
+    {
+      "variant": "signed_domains",
+      "fold": "2016-2018",
+      "mae_pp": 7.7917270105
+    },
+    {
+      "variant": "signed_domains",
+      "fold": "2019-2020",
+      "mae_pp": 6.9849592741
+    },
+    {
+      "variant": "signed_domains",
+      "fold": "2021-2022",
+      "mae_pp": 6.1764684324
+    },
+    {
+      "variant": "signed_subthemes",
+      "fold": "2016-2018",
+      "mae_pp": 7.7793295193
+    },
+    {
+      "variant": "signed_subthemes",
+      "fold": "2019-2020",
+      "mae_pp": 6.8733730195
+    },
+    {
+      "variant": "signed_subthemes",
+      "fold": "2021-2022",
+      "mae_pp": 6.1624507689
+    },
+    {
+      "variant": "status_both",
+      "fold": "2016-2018",
+      "mae_pp": 7.7838578174
+    },
+    {
+      "variant": "status_both",
+      "fold": "2019-2020",
+      "mae_pp": 6.9001423725
+    },
+    {
+      "variant": "status_both",
+      "fold": "2021-2022",
+      "mae_pp": 6.1738526244
+    },
+    {
+      "variant": "unsigned_both",
+      "fold": "2016-2018",
+      "mae_pp": 7.7136391838
+    },
+    {
+      "variant": "unsigned_both",
+      "fold": "2019-2020",
+      "mae_pp": 7.0162169416
+    },
+    {
+      "variant": "unsigned_both",
+      "fold": "2021-2022",
+      "mae_pp": 6.1837625119
+    },
+    {
+      "variant": "unsigned_domains",
+      "fold": "2016-2018",
+      "mae_pp": 7.7247678652
+    },
+    {
+      "variant": "unsigned_domains",
+      "fold": "2019-2020",
+      "mae_pp": 7.0745551168
+    },
+    {
+      "variant": "unsigned_domains",
+      "fold": "2021-2022",
+      "mae_pp": 6.1921395601
+    },
+    {
+      "variant": "unsigned_subthemes",
+      "fold": "2016-2018",
+      "mae_pp": 7.6479834437
+    },
+    {
+      "variant": "unsigned_subthemes",
+      "fold": "2019-2020",
+      "mae_pp": 6.9573350323
+    },
+    {
+      "variant": "unsigned_subthemes",
+      "fold": "2021-2022",
+      "mae_pp": 6.184138438
+    }
+  ],
+  "limitations": "First-pass analyst coding of 202 V36.2 and 104 legacy descriptions, 0 independent reviews. Custom policy ontology, not a sign on an undirected Swissvotes topic; old Swissvotes features and party cues unchanged. Sparse coverage; unmentioned is not evidence of absence. The parent direction is an aggregation convention, not a quantitative net legal effect. Reused validation, no new 2023+ test. No independent reproduction of row-level parquet outside the benchmark; local archive CRC, hashes, object-level score aggregation verified."
+}
