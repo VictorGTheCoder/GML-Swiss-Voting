@@ -304,3 +304,31 @@ Head initial 8d98173d4d81789b6f5b7cfd0d9aa03ff20e745f, #96 ouverte draft, #95/#9
 | V2 | Capture intacte, aucune cible réservée consultée, disponibilité définitive non vérifiée. |
 
 Prochaine priorité : raccorder l'overlay à une copie isolée du corpus V29.6 en contrôlant les clés et les collisions, préserver le JSONL admis durablement, puis exécuter l'ablation préspécifiée V30.5i avec couverture explicitement limitée ; poursuivre la revue par lots seulement sur nouvelles preuves, sans attendre une couverture parfaite. Aucun fit ni score, aucune promotion, fusion ou test final. V24.1 meilleur comparable exploratoire inchangé 6,950427808889042 pp (replay 6,950427808889041).
+
+
+## V30.5n — Ablation documentaire appariée effectivement exécutée (30.11.2026)
+
+Head initial fcfc28f320ed00999c44fb0cb7d84b91c5526f44, #96 draft ouverte. Les six workflows précédents terminés avec succès. [Run 46363788794](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46363788794), [artefact 15350699922](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46363788794/artifacts/15350699922), [résultats vérifiés](V30.5n-results.json). Code séparé de V29.6, quatre bras fixes et référence gelée : replay, matched_title (titre gelé pour les cinq nouvelles clés, même indicateur de disponibilité que enriched), enriched (actes allemands), title_only (titres gelés pour tout le corpus avec indicateur de disponibilité identique à enriched). Aucun changement d'hyperparamètre, dimension TF-IDF16, fit sur passé uniquement, même ancrage. La langue de chaque titre gelé n'a pas été recertifiée dans ce passage.
+
+Readback local : quatre ZIP d'entrée et ZIP résultat vérifiés, corpus gelé et page_matches hachés, correspondance exacte des cinq nouvelles clés au roster non couvert et dates, overlay SHA256 inchangé. Runner : 16 fichiers auxiliaires vérifiés, dataset binaire identique V29.2, 138868 lignes/66 objets/23 dates, 3 fenêtres 240/30, 270/12, 282/24. Gate de prédictions gelées passé. 330 lignes de métriques uniques relues localement, moyennes et bootstrap apparié par date recalculés, empreinte du parquet des prédictions concordante (pas de lecture des lignes parquet locale faute de moteur). Couverture documentaire du train initial 158→160/240, validation 59→62/66, par pli 25→27/30, 11→11/12, 23→24/24. L'indicateur de couverture de ce rapport est documentaire, pas la couverture sondages V29.6.
+
+| Bras | MAE macro | Centrée | Cantonale | Nationale |
+|---|---:|---:|---:|---:|
+| V8.1 référence | 7,2295 | 5,3701 | 5,7037 | 3,7757 |
+| V24.1 replay | 6,9504 | 5,2893 | 5,4938 | 3,7724 |
+| matched_title | 6,9311 | 5,2859 | 5,4754 | 3,7470 |
+| enriched | 6,9833 | 5,4009 | 5,5245 | 3,7264 |
+| title_only | 7,3929 | 5,3743 | 5,8927 | 4,0445 |
+
+Gain positif replay moins enriched : -0,0328 pp, intervalle bootstrap descriptif 95 % [-0,1147 ; +0,0506]. Enriched moins performant que matched_title à support égal : gain -0,0521 [-0,1339 ; +0,0213]. Sur les trois nouvelles clés validation (deux dates), MAE replay 6,8751, matched_title 6,8572, enriched 7,0228. Le petit avantage national d'enriched ne compense pas l'erreur locale. matched_title obtient le minimum numérique 6,9311, soit +0,0193 pp de gain vs replay, intervalle [-0,0022 ; +0,0445] ; pas de promotion ni de nouvelle référence, ni d'optimisation de cet indicateur. Le test est exploratoire sur dates réutilisées, non prospectif. Le titre seul global dégrade le score ; ne pas conclure que les documents historiques existants sont inutiles.
+
+CI générale initiale : lint F841 (variable de l'ancienne ablation inutilisée) sur Linux/Windows, job municipal réussi ; correction exclusivement lint 454cddb99b9ee285a330858910ee8ce8a00bc24e. Gate one-shot ajouté pour éviter de recalculer sur les commits de registre. L'exécution scientifique initiale a réussi indépendamment du lint.
+
+| Source / priorité | Couverture et décision |
+|---|---|
+| Overlay juridique V30.5m | 5 textes/4 dates, 2 train et 3 validation; évalué, pas de gain pertinent. Suspendre répétition de cette configuration sans enrichissement substantiel, pas de sélection d'après les erreurs. Les 53 candidats train et 4 validation non admis restent candidats. |
+| Corpus gelé | Replay exact; titre seul global plus faible, conserver le corpus et les comparateurs. |
+| V30.2/3a et autres actes | Quarantaine inchangée; reprendre sur preuve nouvelle ou gain de couverture réellement distinct. |
+| V2 prospectif | Priorité P0 : retrouver référence et poids historiques vérifiables, vérifier uniquement statut de publication sans ouvrir les cibles; autorisation distincte obligatoire. |
+
+Prochaine priorité : revenir à P0 (référence et poids V2, protocole reproductible) et à des sources agrégées nouvelles ou admissions historiques substantielles avec hypothèse distincte, plutôt que micro-gains TF-IDF. L'overlay est conservé dans l'artefact de 90 jours et reproductible par les ZIP épinglés; pérennisation indépendante des artefacts à compléter. Meilleur comparateur conservé V24.1 6,950427808889042 pp ; minimum exploratoire numérique 6,931133515773178 non promu. Aucune cible réservée, aucun test final, fusion ni promotion.
