@@ -1,0 +1,125 @@
+{
+  "version": "V30.5l",
+  "parent": "e7865142402f245478dffff00a062ac24a68dc09",
+  "scope": "historical exploratory only, no prospective certification",
+  "artifact_id": 15343263047,
+  "run_id": 46344308457,
+  "artifact_sha256": "e53b37ece6fa9b7971c4c6e0e7fdc814103513a8ee635471c86b37f9229cbf30",
+  "corpus_sha256": "791ab045e5c8249527e0443656dbef63a6108e3dac9cc0fff88df29284a5b6a3",
+  "rights": {
+    "source": "https://swissvotes.ch/page/disclaimer",
+    "basis": "Réutilisation avec attribution; actes officiels art. 5 LDA. Ne pas redistribuer logos, images, scans, notices ou résumés tiers. Swissvotes (2026), Année Politique Suisse, Université de Berne, consulté le 30.11.2026.",
+    "limitation": "Copies non authentiques au sens de l'art. 49 OPubl; pas de vérification de signature électronique ni d'identité binaire entre le rendu web et le PDF runner."
+  },
+  "proof_6170": [
+    "https://www.admin.ch/fr/nsb?id=68443",
+    "https://www.parlament.ch/de/services/volksabstimmungen/fruehere-volksabstimmungen/volksabstimmungen-2018/volksabstimmung-2018-03-04"
+  ],
+  "tests_runner": 8,
+  "ci_jobs_success": 3,
+  "readback": {
+    "zip_sha256": true,
+    "corpus_sha256": true,
+    "individual_text_sha256": 7,
+    "roster_exact": true
+  },
+  "candidate_count": 7,
+  "admission_count": 3,
+  "admission_dates": 2,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false,
+  "rows": [
+    {
+      "vote_id": "5970",
+      "vote_date": "2016-02-28",
+      "publication_date": "2015-03-31",
+      "pdf_sha256": "110cb57d83e02899e3f5b31e307c9985d698099b9e46ded0c1809c4e0e5f7b9e",
+      "text_sha256": "7c6492be6bf7ca0d8141159e9a9af85928ba634aa37fd56a854f056776fa3a14",
+      "words": 1052,
+      "pages": 6,
+      "mechanical_checks_pass": true,
+      "admitted_for_exploratory_lexical_ablation": false,
+      "review": "Acte inclut une citation explicitement invalidée; définir portée exacte avant admission.",
+      "source_url": "https://swissvotes.ch/vote/597.00/abstimmungstext-de.pdf"
+    },
+    {
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "publication_date": "2017-03-28",
+      "pdf_sha256": "0994f2fce6aa40c66b8dae4804906affac5319bacd0aeaae5095aabede8c05a6",
+      "text_sha256": "b8cb82682a5aed8697d53726f59af3fdd3e57feedde285c0ba741d1ff61ea445",
+      "words": 202,
+      "pages": 2,
+      "mechanical_checks_pass": true,
+      "admitted_for_exploratory_lexical_ablation": true,
+      "review": "Contre-projet seul, art. 104a et clause de vote, les deux pages comparées visuellement; publication rapprochée de FF 2207/Fedlex 2017/464.",
+      "source_url": "https://swissvotes.ch/vote/613.00/abstimmungstext-de.pdf"
+    },
+    {
+      "vote_id": "6140",
+      "vote_date": "2017-09-24",
+      "publication_date": "2017-03-28",
+      "pdf_sha256": "a6aded1748e618e19b403a085576abf346a38b95953d182ade612ebd66a36799",
+      "text_sha256": "8c63c73b34351bbceba7cf7bf36c1124cb6a086a9d1f01af208acecd123bdace",
+      "words": 250,
+      "pages": 2,
+      "mechanical_checks_pass": true,
+      "admitted_for_exploratory_lexical_ablation": true,
+      "review": "Financement AVS par TVA, art. 130/196 et clause de vote, les deux pages comparées visuellement; FF 2205/Fedlex 2017/463; distinct de 6150.",
+      "source_url": "https://swissvotes.ch/vote/614.00/abstimmungstext-de.pdf"
+    },
+    {
+      "vote_id": "6150",
+      "vote_date": "2017-09-24",
+      "publication_date": "2017-03-28",
+      "pdf_sha256": "5520aaf1922b2772e18016a4de3b6adad390d135e3b71614aef38dd7b1143204",
+      "text_sha256": "bc782ecd638621f41376ab41f2cd8c80baf8c2ae915364f7f379dd025677326d",
+      "words": 8876,
+      "pages": 36,
+      "mechanical_checks_pass": true,
+      "admitted_for_exploratory_lexical_ablation": false,
+      "review": "Revue intégrale des 36 pages et de l'annexe non réalisée.",
+      "source_url": "https://swissvotes.ch/vote/615.00/abstimmungstext-de.pdf"
+    },
+    {
+      "vote_id": "6170",
+      "vote_date": "2018-03-04",
+      "publication_date": null,
+      "pdf_sha256": "7458682e834db41892d1b918970becb7df499b5b10046eef12fa4a8d5339140d",
+      "text_sha256": "e9dc3484487b6a5a3b4b94c2cd2de0906a09455845f8ce880f951fc5ee909d3d",
+      "words": 272,
+      "pages": 2,
+      "mechanical_checks_pass": true,
+      "admitted_for_exploratory_lexical_ablation": false,
+      "review": "Communiqué du 18.10.2017 et Parlement corroborent l'identité FF 5883/BBl 6237; date exacte de publication de l'acte non établie.",
+      "source_url": "https://swissvotes.ch/vote/617.00/abstimmungstext-de.pdf"
+    },
+    {
+      "vote_id": "6280",
+      "vote_date": "2019-05-19",
+      "publication_date": "2018-10-09",
+      "pdf_sha256": "d1a7a49f1a7bfc75be4fffe9b6df0ee122157e341913bbc3430e0e5aecf32e8f",
+      "text_sha256": "b92f06903182ad16bcedd39eaf11dcc2d32b415446612ac43c9d4273bfb7b637",
+      "words": 1914,
+      "pages": 10,
+      "mechanical_checks_pass": true,
+      "admitted_for_exploratory_lexical_ablation": false,
+      "review": "Revue visuelle intégrale non réalisée; clarifier portée du renvoi à l'échange de notes.",
+      "source_url": "https://swissvotes.ch/vote/628.00/abstimmungstext-de.pdf"
+    },
+    {
+      "vote_id": "6530",
+      "vote_date": "2022-02-13",
+      "publication_date": "2021-06-29",
+      "pdf_sha256": "8bd0fc66f1912ee96b79ed7f55e2f84a89567de253f2b97f7ab8d873efb1115d",
+      "text_sha256": "f3b83106a14fe94af94289cd1cad1e04b0c80aa5ca2410ccd763bce513c7c7a8",
+      "words": 298,
+      "pages": 4,
+      "mechanical_checks_pass": true,
+      "admitted_for_exploratory_lexical_ablation": true,
+      "review": "Modification du droit de timbre, art. abrogés, coordination et référendum; quatre pages comparées visuellement; date imprimée p.3, p.4 uniquement en-tête. Ne pas interpréter comme texte consolidé.",
+      "source_url": "https://swissvotes.ch/vote/653.00/abstimmungstext-de.pdf"
+    }
+  ]
+}
