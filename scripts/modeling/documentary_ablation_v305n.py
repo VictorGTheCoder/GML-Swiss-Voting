@@ -172,7 +172,6 @@ def run(base, acquisition, old_acquisition, fusion, frozen, output, auxiliary, s
                 block["reference_weight"] = w
                 for name, p in forecasts.items():
                     national = bool(v.poll_available.iloc[0])
-                    margins = lm is not None or um is not None
                     covered = bool(arms["replay" if name == "reference" else name].at[vote, "usable_summary"])
                     met, cs = multiscale(y, p, w, yes, no, actual.canton.astype(str).to_numpy())
                     records.append({"variant": name, "vote_id": vote, "vote_date": str(day.date()),
