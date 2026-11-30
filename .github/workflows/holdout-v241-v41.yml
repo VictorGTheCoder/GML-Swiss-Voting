@@ -1,0 +1,93 @@
+name: Frozen V24.1 vs V41 holdout 2023-2024
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/modeling/holdout_v241_v41.py'
+      - '.github/workflows/holdout-v241-v41.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: holdout-v241-v41-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.head_ref == 'evaluation/v241-v41-holdout-2023-2024' || github.ref == 'refs/heads/evaluation/v241-v41-holdout-2023-2024'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-experiments.txt
+      - run: pip install -r requirements-experiments.txt
+      - run: python -m scripts.modeling.auxiliary_store_v295c --self-test
+      - name: Execute historical tracked projections with disk readback
+        run: |
+          node experiments/municipal_v29/auxiliary_poll_boundary_v295a.mjs . reports/generated/v295c_polls
+          node experiments/municipal_v29/auxiliary_semantic_boundary_v295b.mjs . reports/generated/v295c_semantics
+      - name: Verify pinned artifact identity and API digest
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          from scripts.modeling.auxiliary_store_v295c import PINS
+          for key, (run, artifact, name, digest) in PINS.items():
+              meta = json.loads(subprocess.check_output([
+                  "gh", "api", f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{artifact}"
+              ]))
+              if (meta["id"] != artifact or meta["name"] != name or meta["expired"]
+                  or meta["workflow_run"]["id"] != run or meta["digest"] != "sha256:" + digest):
+                  raise ValueError(f"Pinned artifact metadata mismatch: {key}")
+              print("PIN_VERIFIED", key, run, artifact, digest)
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: v1089-acquisition-text
+          run-id: 45367633898
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: reports/generated/v295c_input/text
+      - uses: actions/download-artifact@v4
+        with:
+          name: poll-acquisition-v81
+          run-id: 45292731014
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: reports/generated/v295c_input/settlement
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-fusion-v81
+          run-id: 45293115635
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: reports/generated/v295c_input/fusion
+      - uses: actions/download-artifact@v4
+        with:
+          name: v241-robust-heads
+          run-id: 46060624437
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: reports/generated/v295c_input/frozen
+      - name: Admit and verify historical replay files
+        run: python -m scripts.modeling.auxiliary_store_v295c --root reports/generated/v295c_input --polls reports/generated/v295c_polls --semantics reports/generated/v295c_semantics --output reports/generated/v295c_store
+      - name: Reconstruct historical source store
+        run: python -m scripts.modeling.replay_supplement_v294 --snapshot reports/generated/v296_sources --pinned reports/experiments/v29_campaign/V29.2-results.json
+      - name: Fit frozen pair and evaluate reserved 2023-2024
+        run: |
+          python -m scripts.modeling.holdout_v241_v41 --base reports/generated/v296_base --sources reports/generated/v296_sources --auxiliary reports/generated/v295c_store --output reports/generated/holdout_v241_v41 --audit-dir reports/experiments/v29_campaign
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: holdout-v241-v41
+          path: |
+            reports/generated/v295c_polls/manifest.json
+            reports/generated/v295c_semantics/manifest.json
+            reports/generated/v295c_store/audit.json
+            reports/generated/v296_sources/supplement_audit.json
+            reports/generated/holdout_v241_v41/
+          retention-days: 30
+          if-no-files-found: warn
