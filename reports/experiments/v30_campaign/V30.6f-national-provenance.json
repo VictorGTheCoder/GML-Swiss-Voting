@@ -1,0 +1,423 @@
+{
+  "version": "V30.6f",
+  "status": "numeric_and_methodological_corroboration_not_temporal_certification",
+  "inspected_head": "5a2fb221c2f2254685493999f33418f04c8dce20",
+  "source_path": "data/external/polls/srg_gfs_polls.csv",
+  "source_blob": "189eec60cf9fff2f46c2afc4550c44fdf93c26c0",
+  "projection": "Two exact historical dates only",
+  "fields": [
+    "yes_certain",
+    "yes_lean",
+    "undecided",
+    "no_lean",
+    "no_certain"
+  ],
+  "sources": {
+    "feb1": {
+      "url": "https://cockpit.gfsbern.ch/wp-content/uploads/2022/01/223116_srg_trend_13.02.2022_vollversion.pdf",
+      "date": "2022-02-13",
+      "wave": 1,
+      "chart_page": 3,
+      "method_page": 4,
+      "method_review": "visual",
+      "published": "2022-01-07T06:00:00+01:00",
+      "fieldwork": [
+        "2021-12-17",
+        "2022-01-03",
+        "2021-12-25"
+      ],
+      "n_all": 10083,
+      "n_chart": 8819
+    },
+    "feb2": {
+      "url": "https://cockpit.gfsbern.ch/wp-content/uploads/2022/01/223116_srg_trend_praesentation_vollversion.pdf",
+      "date": "2022-02-13",
+      "wave": 2,
+      "chart_page": 3,
+      "method_page": 4,
+      "method_review": "extracted text; screenshot timed out",
+      "published": "2022-02-02T06:00:00+01:00",
+      "fieldwork": [
+        "2022-01-19",
+        "2022-01-26",
+        "2022-01-23"
+      ],
+      "n_all": 7660,
+      "n_chart": 6976
+    },
+    "may1": {
+      "url": "https://cockpit.gfsbern.ch/wp-content/uploads/2022/03/223117_srg_trend_15.05.2022_vollversion-1.pdf",
+      "date": "2022-05-15",
+      "wave": 1,
+      "chart_page": 5,
+      "method_page": 3,
+      "method_review": "visual",
+      "published": "2022-04-01T06:00:00+02:00",
+      "fieldwork": [
+        "2022-03-14",
+        "2022-03-28",
+        "2022-03-18"
+      ],
+      "n_all": 6728,
+      "n_chart": 5786
+    },
+    "may2": {
+      "url": "https://cockpit.gfsbern.ch/wp-content/uploads/2022/05/223117_srg_trend_15.05.2022_vollversion_w2___k.pdf",
+      "date": "2022-05-15",
+      "wave": 2,
+      "chart_page": 3,
+      "method_page": 4,
+      "method_review": "extracted text; screenshot timed out",
+      "published": "2022-05-04T06:00:00+02:00",
+      "fieldwork": [
+        "2022-04-20",
+        "2022-04-27",
+        "2022-04-24"
+      ],
+      "n_all": 6315,
+      "n_chart": 5657
+    }
+  },
+  "comparisons": [
+    {
+      "vote_key": "6510",
+      "vote_date": "2022-02-13",
+      "wave": 1,
+      "source": "feb1",
+      "source_values": [
+        19,
+        26,
+        7,
+        22,
+        26
+      ],
+      "stored_values": [
+        19,
+        26,
+        7,
+        22,
+        26
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6510",
+      "vote_date": "2022-02-13",
+      "wave": 2,
+      "source": "feb2",
+      "source_values": [
+        14,
+        12,
+        6,
+        19,
+        49
+      ],
+      "stored_values": [
+        14,
+        12,
+        6,
+        19,
+        49
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6520",
+      "vote_date": "2022-02-13",
+      "wave": 1,
+      "source": "feb1",
+      "source_values": [
+        51,
+        22,
+        2,
+        12,
+        13
+      ],
+      "stored_values": [
+        51,
+        22,
+        2,
+        12,
+        13
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6520",
+      "vote_date": "2022-02-13",
+      "wave": 2,
+      "source": "feb2",
+      "source_values": [
+        46,
+        17,
+        2,
+        12,
+        23
+      ],
+      "stored_values": [
+        46,
+        17,
+        2,
+        12,
+        23
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6530",
+      "vote_date": "2022-02-13",
+      "wave": 1,
+      "source": "feb1",
+      "source_values": [
+        22,
+        20,
+        9,
+        22,
+        27
+      ],
+      "stored_values": [
+        22,
+        20,
+        9,
+        22,
+        27
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": true,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6530",
+      "vote_date": "2022-02-13",
+      "wave": 2,
+      "source": "feb2",
+      "source_values": [
+        24,
+        15,
+        8,
+        18,
+        35
+      ],
+      "stored_values": [
+        24,
+        15,
+        8,
+        18,
+        35
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6540",
+      "vote_date": "2022-02-13",
+      "wave": 1,
+      "source": "feb1",
+      "source_values": [
+        22,
+        26,
+        4,
+        22,
+        26
+      ],
+      "stored_values": [
+        22,
+        26,
+        4,
+        22,
+        26
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6540",
+      "vote_date": "2022-02-13",
+      "wave": 2,
+      "source": "feb2",
+      "source_values": [
+        28,
+        18,
+        5,
+        14,
+        35
+      ],
+      "stored_values": [
+        28,
+        18,
+        5,
+        14,
+        35
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6550",
+      "vote_date": "2022-05-15",
+      "wave": 1,
+      "source": "may1",
+      "source_values": [
+        28,
+        31,
+        9,
+        16,
+        16
+      ],
+      "stored_values": [
+        28,
+        31,
+        9,
+        16,
+        16
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6550",
+      "vote_date": "2022-05-15",
+      "wave": 2,
+      "source": "may2",
+      "source_values": [
+        37,
+        19,
+        3,
+        11,
+        30
+      ],
+      "stored_values": [
+        37,
+        19,
+        3,
+        11,
+        30
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6560",
+      "vote_date": "2022-05-15",
+      "wave": 1,
+      "source": "may1",
+      "source_values": [
+        44,
+        19,
+        3,
+        10,
+        24
+      ],
+      "stored_values": [
+        44,
+        19,
+        3,
+        10,
+        24
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6560",
+      "vote_date": "2022-05-15",
+      "wave": 2,
+      "source": "may2",
+      "source_values": [
+        49,
+        12,
+        2,
+        7,
+        30
+      ],
+      "stored_values": [
+        49,
+        12,
+        2,
+        7,
+        30
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6570",
+      "vote_date": "2022-05-15",
+      "wave": 1,
+      "source": "may1",
+      "source_values": [
+        31,
+        32,
+        8,
+        16,
+        13
+      ],
+      "stored_values": [
+        31,
+        32,
+        8,
+        16,
+        13
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    },
+    {
+      "vote_key": "6570",
+      "vote_date": "2022-05-15",
+      "wave": 2,
+      "source": "may2",
+      "source_values": [
+        45,
+        24,
+        6,
+        10,
+        15
+      ],
+      "stored_values": [
+        45,
+        24,
+        6,
+        10,
+        15
+      ],
+      "publication_and_fieldwork_match": true,
+      "post_vote_chart_update": false,
+      "historical_version_verified": false
+    }
+  ],
+  "objects": 7,
+  "dates": 2,
+  "wave1_objects": 7,
+  "wave2_objects": 7,
+  "matched_cells": 70,
+  "matched_metadata_rows": 14,
+  "matched_post_vote_updated": 1,
+  "notes": [
+    "Four producer PDFs, all four chart pages visually inspected; first wave independently corroborated in its own report and in wave 2 overview. Wave 2 method pages extracted as text, screenshot timeout.",
+    "May wave 1 technical table states 14–28 March, consistent with the chart and stored dates; one footer on the technical page instead states 14–27 March. February wave 1 sample total 10083 vs CATI+online 10048, preserve discrepancy, do not repair or infer cause.",
+    "Only national aggregate intentions of definite participants, not forecasts or actual turnout. Current editions, original binary hashes and redistribution rights unverified.",
+    "No new model inputs, no change of admission flags. Cumulative V30.6e/f distinct objects 17, dates 5, compared cells 121; not full frozen fusion certification."
+  ],
+  "new_admissions": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false,
+  "best_comparable_mae_pp": 6.950427808889042
+}
