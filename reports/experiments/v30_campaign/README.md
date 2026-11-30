@@ -235,3 +235,31 @@ Les 67 requêtes ont produit une empreinte PDF, soit 65 empreintes distinctes. L
 | V2 prospectif | Pas d'ouverture des cibles, pas de vérification nouvelle de publication définitive | Références et poids ex ante restent à compléter ; autorisation distincte avant ouverture. |
 
 Aucun nouveau document admis, fit, score, promotion ou fusion. V24.1 inchangée 6,950427808889042 pp (replay V29.6 6,950427808889041), résultat exploratoire et non prospectif. Prochaine priorité : convertir le volume candidat existant en corpus réellement admissible, avec règle de contrôle préalable et traitement explicite des sept lacunes de validation, plutôt que poursuivre des collectes indéfinies. Aucun accès aux cibles réservées, aucun test final.
+
+
+## V30.5k — Couverture des sept lacunes de validation, voie BBl (30.11.2026)
+
+Head initial 57e759922639c9b1265ffed7c58168c965bad8ee, #96 draft ouverte, #95/#94 ouvertes. Les cinq workflows du head (46338989030, 46338988933, 46338989442, 46338988937, 46338989007) terminés avec succès. Les anciens runs d'acquisition n'ont pas été relancés. Le roster V30.5f et la table Fedlex V18.2b-r1 ont été relus sur blobs épinglés et comparés au nouveau manifeste. Les 7/7 PDF allemands des lacunes de validation sur 5 dates ont répondu au lecteur web ; première page inspectée visuellement pour chacun. Quatre dates de publication rapprochées du manifeste français existant, dont celle de 6150 également imprimée dans le PDF ; deux autres dates imprimées vérifiées (6280 et 6530). 6170 : date précise non établie, en quarantaine. Ces rapprochements ne prouvent pas encore l'identité binaire ou la conformité intégrale des transcriptions.
+
+| Objet | BBl | Acte | Publication candidate | Pages |
+|---|---|---|---|---:|
+| 5970 | 2015 2701 | 20.03.2015 | 31.03.2015 (Fedlex 2015/542, FF 2487) | 6 |
+| 6130 | 2017 2383 | 14.03.2017 | 28.03.2017 (2017/464, FF 2207) | 2 |
+| 6140 | 2017 2381 | 17.03.2017 | 28.03.2017 (2017/463, FF 2205) | 2 |
+| 6150 | 2017 2393 | 17.03.2017 | 28.03.2017 (2017/469, FF 2217 et p. physique 35) | 36 |
+| 6170 | 2017 6237 | 29.09.2017 | inconnue | 2 |
+| 6280 | 2018 6085 | 28.09.2018 | 09.10.2018 (p. physique 2) | 10 |
+| 6530 | 2021 1494 | 18.06.2021 | 29.06.2021 (p. physique 3) | 4 |
+
+Trois pages finales sans dispositions (5970 p. 6, 6280 p. 10, 6530 p. 4) inspectées visuellement : simples en-têtes/pagination. En revanche, 6150 p. 36 contient un appendice normatif ; le conserver. Les deux objets AVS 6140/6150 sont distincts et juridiquement liés : ne pas les fusionner. Les 62 pages restent intégralement conservées dans la sortie candidate (y compris pages blanches, signalées uniquement). La preuve de publication de trois actes repose sur un rapprochement interlangue, pas sur une signature certifiée. Les résultats historiques apparus fortuitement dans les snippets de recherche ne sont pas utilisés, ni enregistrés comme variables. Aucun résultat 2023+ consulté. DNS local de nouveau bloqué (curl 6), donc acquisition réseau bornée via runner, sans nouveau téléchargement des 55 textes de train.
+
+[Manifeste](V30.5k-validation-candidates.json) avec URL et routes observées, chronologie, provenance et preuves ; [extracteur](../../../experiments/municipal_v30/acquire_validation_v305k.py) limité au roster 2016–22, vérifie identité, pagination, dates et SHA256, conserve tous les textes candidats et les échecs. Les routes d'attachement ne sont pas supposées être le SHA256 des octets. Résultat d'exécution et tests à vérifier sur artefact ; aucun texte nouveau admis ou score à la rédaction.
+
+| Source / priorité | Couverture, coût, décision |
+|---|---|
+| Validation documentaire | 7/7 références légales visuellement confirmées, 5 dates, 62 pages, 6 dates de publication candidates, 3 pages terminales sans dispositions. Potentiel 66/66, couverture existante 59/66. Acquisition unique puis readback/admission, 6170 en quarantaine jusqu'à preuve. |
+| Train Swissvotes / AFS | 55 textes candidats préservés (213/240 potentiel, 158/240 existants). Priorité suivante : admission effective sur artefacts existants, revue portée/qualité et droit, pas de collecte supplémentaire avant ablation. |
+| Actes sans notice / V30.2 / V30.3a | Suspendus sans preuve nouvelle. |
+| V2 prospectif | Aucune cible réservée ouverte, capture non modifiée ; disponibilité définitive non vérifiée et poids/références encore manquants. |
+
+Aucun fit, score, admission, fusion ou promotion. Meilleur comparable V24.1 6,950427808889042 pp. Prochaine priorité : readback de ce lot, admission du corpus candidat, puis ablation appariée figée V30.5i.
