@@ -1,0 +1,907 @@
+[
+  {
+    "vote_id": "4370",
+    "vote_date": "1997-09-28",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Maintenir l'arrêté applicable depuis janvier 1997 jusqu'au 31 décembre 2002.",
+        "subtheme": "maintien arrêté urgent"
+      },
+      {
+        "instrument_family": "prestation_droit",
+        "direction": "diminuer",
+        "numbers": [
+          {
+            "value": 130,
+            "unit": "CHF/jour",
+            "qualifier": "seuil"
+          },
+          {
+            "value": 3,
+            "unit": "%",
+            "qualifier": "réduction relative"
+          },
+          {
+            "value": 1,
+            "unit": "%",
+            "qualifier": "réduction relative"
+          }
+        ],
+        "scope": "Réduction relative de 3 % au-dessus de 130 CHF, sinon de 1 %; 1 % également pour personnes avec enfants à charge.",
+        "subtheme": "indemnités journalières"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "étendre",
+        "numbers": [
+          {
+            "value": 68,
+            "unit": "%",
+            "qualifier": "gain assuré"
+          }
+        ],
+        "scope": "Seuil de rémunération de 68 % du gain assuré, exceptions de compensation ou accord tripartite.",
+        "subtheme": "emploi convenable"
+      },
+      {
+        "instrument_family": "prestation_droit",
+        "direction": "diminuer",
+        "numbers": [
+          {
+            "value": 78.4,
+            "unit": "%",
+            "qualifier": "perte imputable"
+          }
+        ],
+        "scope": "Indemnité de réduction horaire égale à 78,4 % de perte imputable.",
+        "subtheme": "réduction horaire"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "mixte",
+        "numbers": [
+          {
+            "value": 2,
+            "unit": "%",
+            "qualifier": "cotisation conditionnelle"
+          }
+        ],
+        "scope": "Abroger les subventions exceptionnelles à fonds perdu et prévoir des prêts fédéraux et cantonaux si réserves et cotisations insuffisantes.",
+        "subtheme": "financement"
+      }
+    ]
+  },
+  {
+    "vote_id": "4590",
+    "vote_date": "2000-03-12",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prestation_droit",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Droit à un tribunal, exclusion légale exceptionnelle.",
+        "subtheme": "accès au juge"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "réallouer",
+        "numbers": [],
+        "scope": "Compétence fédérale de procédure; organisation judiciaire cantonale sauf disposition contraire.",
+        "subtheme": "procédures civiles et pénales"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Autoadministration et compétences de litiges fédéraux/cantonaux; lois fédérales et droit international contraignants.",
+        "subtheme": "tribunal fédéral"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Tribunaux fédéraux pénal et public, tribunaux cantonaux et indépendance judiciaire.",
+        "subtheme": "organisation judiciaire"
+      }
+    ]
+  },
+  {
+    "vote_id": "4600",
+    "vote_date": "2000-03-12",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "restreindre",
+        "numbers": [
+          {
+            "value": 12,
+            "unit": "mois",
+            "qualifier": "délai"
+          },
+          {
+            "value": 1,
+            "unit": "an",
+            "qualifier": "prolongation maximale"
+          }
+        ],
+        "scope": "Soumettre l'initiative rédigée dans les douze mois après dépôt; prolongation maximale d'un an pour contre-projet avec consentement majoritaire du comité.",
+        "subtheme": "délais initiative"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "supprimer",
+        "numbers": [],
+        "scope": "Abroger les dispositions incompatibles désignées.",
+        "subtheme": "adaptation législative"
+      }
+    ]
+  },
+  {
+    "vote_id": "4610",
+    "vote_date": "2000-03-12",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "quota_seuil",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 1,
+            "unit": "siège",
+            "qualifier": "écart maximal"
+          }
+        ],
+        "scope": "Représentation équilibrée; écart maximum d'un siège au Conseil national par canton et un siège de chaque sexe au Conseil des États sauf six demi-cantons.",
+        "subtheme": "représentation autorités"
+      },
+      {
+        "instrument_family": "quota_seuil",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "sièges",
+            "qualifier": "minimum"
+          }
+        ],
+        "scope": "Au moins trois membres de chaque sexe sur sept.",
+        "subtheme": "conseil fédéral"
+      },
+      {
+        "instrument_family": "quota_seuil",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 40,
+            "unit": "%",
+            "qualifier": "minimum"
+          }
+        ],
+        "scope": "Au moins 40 % de chaque sexe parmi membres et suppléants.",
+        "subtheme": "tribunal fédéral"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 5,
+            "unit": "ans",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "Exécution en cinq ans; rééligibilité des titulaires, remplacement par femmes si quota non atteint selon disposition transitoire.",
+        "subtheme": "transition"
+      }
+    ]
+  },
+  {
+    "vote_id": "4630",
+    "vote_date": "2000-03-12",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "quota_seuil",
+        "direction": "diminuer",
+        "numbers": [
+          {
+            "value": 50,
+            "unit": "%",
+            "qualifier": "réduction relative"
+          },
+          {
+            "value": 10,
+            "unit": "ans",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "Réduire de moitié le volume total du trafic motorisé routier en dix ans puis plafonner; transports publics exclus.",
+        "subtheme": "volume trafic"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "étendre",
+        "numbers": [],
+        "scope": "Restrictions communales hors routes nationales; accord fédéral pour fermeture des axes de transit; services publics réservés.",
+        "subtheme": "restrictions locales"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "ans",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "Ordonnance si absence de loi après trois ans.",
+        "subtheme": "exécution"
+      }
+    ]
+  },
+  {
+    "vote_id": "4660",
+    "vote_date": "2000-09-24",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 2,
+            "unit": "ct/kWh",
+            "qualifier": "maximum"
+          }
+        ],
+        "scope": "Taxe graduelle au maximum 2 centimes/kWh; compétitivité, autres taxes et exceptions pour production intensive.",
+        "subtheme": "taxe énergie non renouvelable"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "diminuer",
+        "numbers": [],
+        "scope": "Affecter les recettes à la réduction des charges salariales obligatoires.",
+        "subtheme": "charges salariales"
+      }
+    ]
+  },
+  {
+    "vote_id": "4680",
+    "vote_date": "2000-09-24",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 50000,
+            "unit": "électeurs",
+            "qualifier": "seuil"
+          },
+          {
+            "value": 8,
+            "unit": "cantons",
+            "qualifier": "seuil"
+          },
+          {
+            "value": 5,
+            "unit": "%",
+            "qualifier": "appui"
+          }
+        ],
+        "scope": "50 000 électeurs ou huit cantons peuvent demander une proposition alternative; appui de 5 % d'une chambre.",
+        "subtheme": "référendum constructif"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Vote sur alternative et texte, règles de départage si plusieurs propositions incompatibles.",
+        "subtheme": "choix alternatives"
+      }
+    ]
+  },
+  {
+    "vote_id": "4710",
+    "vote_date": "2000-11-26",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "diminuer",
+        "numbers": [
+          {
+            "value": 50,
+            "unit": "%",
+            "qualifier": "niveau cible"
+          },
+          {
+            "value": 10,
+            "unit": "ans",
+            "qualifier": "maximum"
+          }
+        ],
+        "scope": "Réduire progressivement les crédits à la moitié des comptes 1987, corrigés de l'inflation, en dix ans maximum.",
+        "subtheme": "dépenses militaires"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "réallouer",
+        "numbers": [
+          {
+            "value": 4,
+            "unit": "ans",
+            "qualifier": "périodicité"
+          },
+          {
+            "value": 0.3333333333333333,
+            "unit": "fraction",
+            "qualifier": "paix"
+          }
+        ],
+        "scope": "Parlement répartit les économies tous les quatre ans, dont un tiers à la paix internationale.",
+        "subtheme": "affectation économies"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 1000000000,
+            "unit": "CHF",
+            "qualifier": "fonds"
+          }
+        ],
+        "scope": "Fonds d'un milliard CHF pour emplois de remplacement et restructuration.",
+        "subtheme": "conversion"
+      }
+    ]
+  },
+  {
+    "vote_id": "4720",
+    "vote_date": "2000-11-26",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prestation_droit",
+        "direction": "restreindre",
+        "numbers": [],
+        "scope": "Limiter assurance obligatoire aux soins hospitaliers, alternative privée libérant de l'obligation envers assureur existant.",
+        "subtheme": "obligation hospitalière"
+      },
+      {
+        "instrument_family": "prestation_droit",
+        "direction": "étendre",
+        "numbers": [
+          {
+            "value": 250,
+            "unit": "CHF/jour/personne",
+            "qualifier": "forfait"
+          }
+        ],
+        "scope": "Cantons garantissent lits dans trois divisions; aucune franchise; forfait indexé au renchérissement de 250 CHF par personne/jour pour toutes prestations.",
+        "subtheme": "couverture hospitalière"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "réallouer",
+        "numbers": [],
+        "scope": "Forfait au canton de résidence si hospitalisation médicalement nécessaire hors canton; contribution des cliniques privées selon plafond cantonal.",
+        "subtheme": "financement hors canton"
+      }
+    ]
+  },
+  {
+    "vote_id": "4790",
+    "vote_date": "2001-06-10",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "supprimer",
+        "numbers": [],
+        "scope": "Supprimer l'approbation fédérale de la création de diocèses.",
+        "subtheme": "diocèses"
+      }
+    ]
+  },
+  {
+    "vote_id": "4850",
+    "vote_date": "2002-03-03",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Autoriser la demande d'adhésion à l'ONU et l'acceptation des obligations de la Charte.",
+        "subtheme": "adhésion ONU"
+      }
+    ]
+  },
+  {
+    "vote_id": "4860",
+    "vote_date": "2002-03-03",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "quota_seuil",
+        "direction": "diminuer",
+        "numbers": [
+          {
+            "value": 1872,
+            "unit": "h/an",
+            "qualifier": "plafond"
+          },
+          {
+            "value": 48,
+            "unit": "h/semaine",
+            "qualifier": "plafond"
+          }
+        ],
+        "scope": "1872 heures annuelles, vacances et jours fériés légaux déduits; 48 heures maximum hebdomadaires, heures supplémentaires incluses.",
+        "subtheme": "durée annuelle"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "restreindre",
+        "numbers": [
+          {
+            "value": 100,
+            "unit": "h/an",
+            "qualifier": "maximum"
+          }
+        ],
+        "scope": "100 heures supplémentaires maximales, compensation normalement en temps.",
+        "subtheme": "heures supplémentaires"
+      },
+      {
+        "instrument_family": "quota_seuil",
+        "direction": "diminuer",
+        "numbers": [
+          {
+            "value": 2184,
+            "unit": "h/an",
+            "qualifier": "transition"
+          },
+          {
+            "value": 52,
+            "unit": "h/an",
+            "qualifier": "baisse annuelle"
+          }
+        ],
+        "scope": "2184 heures l'année suivante, puis baisse annuelle de 52 heures jusqu'à 1872.",
+        "subtheme": "transition"
+      },
+      {
+        "instrument_family": "prestation_droit",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 150,
+            "unit": "%",
+            "qualifier": "seuil salaire"
+          }
+        ],
+        "scope": "Pas de réduction salariale si salaire brut au plus 150 % moyenne suisse; temps partiel ajusté proportionnellement ou salaire horaire augmenté.",
+        "subtheme": "salaires et temps partiel"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 10,
+            "unit": "%",
+            "qualifier": "minimum"
+          },
+          {
+            "value": 1,
+            "unit": "an",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "Soutien fédéral limité si réduction d'au moins 10 % en un an et engagement contractuel pour emploi.",
+        "subtheme": "soutien entreprises"
+      }
+    ]
+  },
+  {
+    "vote_id": "4910",
+    "vote_date": "2002-11-24",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "restreindre",
+        "numbers": [],
+        "scope": "Non-entrée en matière sous réserve engagements internationaux; liste gouvernementale.",
+        "subtheme": "pays tiers sûrs"
+      },
+      {
+        "instrument_family": "restriction_interdiction",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Sanctions aux compagnies aériennes régulières pour contrôles d'entrée défaillants.",
+        "subtheme": "transporteurs"
+      },
+      {
+        "instrument_family": "prestation_droit",
+        "direction": "restreindre",
+        "numbers": [],
+        "scope": "Aide en principe en nature; prestataires médicaux désignés; personnes déboutées ou non coopérantes selon conditions limitées au logement nourriture soins urgents et programmes publics.",
+        "subtheme": "aide et soins"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 3,
+            "unit": "mois",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "Ordonnance après trois mois puis loi.",
+        "subtheme": "mise en œuvre"
+      }
+    ]
+  },
+  {
+    "vote_id": "4930",
+    "vote_date": "2003-02-09",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [
+          {
+            "value": 100000,
+            "unit": "signatures",
+            "qualifier": "seuil"
+          },
+          {
+            "value": 18,
+            "unit": "mois",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "100 000 signatures en 18 mois pour révision constitutionnelle ou législative; contre-projet et double oui départagés par somme des pourcentages peuple/cantons si divergents.",
+        "subtheme": "initiative générale"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "étendre",
+        "numbers": [
+          {
+            "value": 50000,
+            "unit": "électeurs",
+            "qualifier": "seuil"
+          },
+          {
+            "value": 8,
+            "unit": "cantons",
+            "qualifier": "seuil"
+          },
+          {
+            "value": 100,
+            "unit": "jours",
+            "qualifier": "délai"
+          }
+        ],
+        "scope": "Référendum facultatif pour dispositions normatives importantes ou nécessitant loi d'exécution; 50 000 électeurs ou huit cantons en cent jours.",
+        "subtheme": "traités internationaux"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Recours au Tribunal fédéral relatif à l'initiative générale; procédure interchambres et entrée en vigueur fixée par Parlement.",
+        "subtheme": "recours"
+      }
+    ]
+  },
+  {
+    "vote_id": "4940",
+    "vote_date": "2003-02-09",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "maintenir",
+        "numbers": [],
+        "scope": "Maintenir régime urgent rétroactif au 1.1.2002 jusqu'au 31.12.2004.",
+        "subtheme": "loi urgente"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 60,
+            "unit": "%",
+            "qualifier": "2002"
+          },
+          {
+            "value": 80,
+            "unit": "%",
+            "qualifier": "2003"
+          },
+          {
+            "value": 100,
+            "unit": "%",
+            "qualifier": "2004"
+          }
+        ],
+        "scope": "Assureur paie 60/80/100 % du tarif division commune en 2002/03/04 pour résidents en privé ou semi-privé public/subventionné intracantonal; facture réduite, date admission déterminante.",
+        "subtheme": "tarif hospitalier"
+      }
+    ]
+  },
+  {
+    "vote_id": "5080",
+    "vote_date": "2004-05-16",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "augmenter",
+        "numbers": [
+          {
+            "value": 1,
+            "unit": "pp",
+            "qualifier": "maximum"
+          }
+        ],
+        "scope": "Majoration TVA conditionnelle jusqu'à 1 point via loi.",
+        "subtheme": "financement AVS"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "augmenter",
+        "numbers": [
+          {
+            "value": 0.8,
+            "unit": "pp",
+            "qualifier": "majoration"
+          }
+        ],
+        "scope": "Majoration de tous taux de 0,8 point; entrée fixée par Conseil fédéral.",
+        "subtheme": "financement AI"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "réallouer",
+        "numbers": [
+          {
+            "value": 15,
+            "unit": "%",
+            "qualifier": "maximum part fédérale AI"
+          }
+        ],
+        "scope": "Recettes AVS avec part fédérale plafonnée à sa part de dépenses; part AI fédérale au plus 15 % de majoration; prélèvement casinos pour AVS.",
+        "subtheme": "affectation"
+      }
+    ]
+  },
+  {
+    "vote_id": "5140",
+    "vote_date": "2004-11-28",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Subsidiarité, conventions-programmes, autonomie et ressources cantonales; coopération intercantonale obligatoire sur demande dans neuf domaines.",
+        "subtheme": "subsidiarité et coopération"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "réallouer",
+        "numbers": [
+          {
+            "value": 20,
+            "unit": "ans",
+            "qualifier": "âge enseignement spécial"
+          },
+          {
+            "value": 3,
+            "unit": "ans",
+            "qualifier": "transition minimum"
+          }
+        ],
+        "scope": "Armée et routes nationales fédérales, enseignement spécial cantonal jusqu'à vingt ans; institutions handicap et aide à domicile cantonales, transition minimum trois ans.",
+        "subtheme": "répartition des tâches"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "réallouer",
+        "numbers": [
+          {
+            "value": 0.6666666666666666,
+            "unit": "fraction",
+            "qualifier": "minimum"
+          },
+          {
+            "value": 80,
+            "unit": "%",
+            "qualifier": "maximum"
+          }
+        ],
+        "scope": "Contribution cantons à fort potentiel de deux tiers à 80 % de contribution fédérale; ressources minimales.",
+        "subtheme": "péréquation"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "réallouer",
+        "numbers": [
+          {
+            "value": 17,
+            "unit": "%",
+            "qualifier": "minimum"
+          },
+          {
+            "value": 15,
+            "unit": "%",
+            "qualifier": "minimum conditionnel"
+          },
+          {
+            "value": 10,
+            "unit": "%",
+            "qualifier": "part impôt anticipé"
+          }
+        ],
+        "scope": "Part cantonale impôt direct au moins 17 %, réductible à 15 % sous condition; impôt anticipé 10 %.",
+        "subtheme": "recettes fiscales"
+      }
+    ]
+  },
+  {
+    "vote_id": "5150",
+    "vote_date": "2004-11-28",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 8.5,
+            "unit": "%",
+            "qualifier": "maximum bénéfice"
+          },
+          {
+            "value": 2020,
+            "unit": "année",
+            "qualifier": "fin compétence"
+          }
+        ],
+        "scope": "Impôt bénéfice maximum 8,5 %, supprimer impôt fédéral capital et réserves; compétence impôt direct et TVA jusqu'en 2020.",
+        "subtheme": "fiscalité directe"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 6.5,
+            "unit": "%",
+            "qualifier": "maximum normal"
+          },
+          {
+            "value": 2,
+            "unit": "%",
+            "qualifier": "minimum réduit"
+          },
+          {
+            "value": 1,
+            "unit": "pp",
+            "qualifier": "majoration normal"
+          },
+          {
+            "value": 0.3,
+            "unit": "pp",
+            "qualifier": "majoration réduit"
+          }
+        ],
+        "scope": "Taux normal maximum 6,5 %, réduit minimum 2 %, hébergement intermédiaire; majoration AVS/AI conditionnelle +1 et +0,3 point.",
+        "subtheme": "TVA"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "maintenir",
+        "numbers": [
+          {
+            "value": 5,
+            "unit": "%",
+            "qualifier": "part recettes"
+          },
+          {
+            "value": 0.1,
+            "unit": "pp",
+            "qualifier": "rail"
+          }
+        ],
+        "scope": "5 % des recettes non affectées pour allègement des primes bas revenus ou alternative légale; majoration ferroviaire 0,1 point.",
+        "subtheme": "affectations"
+      }
+    ]
+  },
+  {
+    "vote_id": "5340",
+    "vote_date": "2008-06-01",
+    "independent_review": "pending",
+    "admitted": false,
+    "exhaustive": false,
+    "effects": [
+      {
+        "instrument_family": "prestation_droit",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Prestations maladie et maternité de base, indemnités journalières facultatives, soins et accidents possibles; efficacité adéquation économie.",
+        "subtheme": "prestations"
+      },
+      {
+        "instrument_family": "institution_procedure",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Concurrence, transparence, responsabilité personnelle; admission assureurs et conditions prestataires; obligation fédérale possible, libre choix des admis si obligation.",
+        "subtheme": "organisation et choix"
+      },
+      {
+        "instrument_family": "taxe_financement",
+        "direction": "introduire",
+        "numbers": [],
+        "scope": "Primes, participation coûts, contributions publiques à l'entité remboursant; subsides selon ressources; coordination fédération/cantons.",
+        "subtheme": "financement"
+      }
+    ]
+  }
+]
