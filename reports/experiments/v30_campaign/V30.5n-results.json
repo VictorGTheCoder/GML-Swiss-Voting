@@ -1,0 +1,148 @@
+{
+  "version": "V30.5n",
+  "status": "completed_historical_exploratory_ablation_no_meaningful_gain",
+  "run": 46363788794,
+  "job": 141664668071,
+  "run_commit": "4512f5be822c0cceea4f0232e1f321eeb57e8ac9",
+  "artifact": 15350699922,
+  "zip_sha256": "9160b2af459bb7661e8a9eac603e51ef17f97d4f99d05c11814d3f339555005b",
+  "prediction_sha256": "472abdb2b24085770f72521ff0675dbe812ea69d59b870e84bc8a7e334f9c789",
+  "overlay_sha256": "9ff579f157bc6b30074d0d5b6ee7a0607f3634b6713ba35cf401b32a0e914348",
+  "dataset_sha256": "67ff2d331efb91a177c99b2b3afda76f698bf5471d8887ae0ac9d9b0691d0d4f",
+  "rows": 138868,
+  "objects": 66,
+  "dates": 23,
+  "windows": [
+    {
+      "train": 240,
+      "test": 30,
+      "document_train": [
+        158,
+        160
+      ],
+      "document_eval": [
+        25,
+        27
+      ]
+    },
+    {
+      "train": 270,
+      "test": 12,
+      "document_train": [
+        183,
+        187
+      ],
+      "document_eval": [
+        11,
+        11
+      ]
+    },
+    {
+      "train": 282,
+      "test": 24,
+      "document_train": [
+        194,
+        198
+      ],
+      "document_eval": [
+        23,
+        24
+      ]
+    }
+  ],
+  "metrics": [
+    "mae_pp",
+    "centered_mae_pp",
+    "national_mae_pp",
+    "canton_mae_pp"
+  ],
+  "scores": {
+    "reference": [
+      7.229527497606816,
+      5.370058554693702,
+      3.775669209992063,
+      5.703708259264074
+    ],
+    "replay": [
+      6.950427808889041,
+      5.289253543823442,
+      3.772388336313257,
+      5.493756152418615
+    ],
+    "matched_title": [
+      6.931133515773178,
+      5.285895830113662,
+      3.747034121003106,
+      5.475404535768651
+    ],
+    "enriched": [
+      6.983261619566486,
+      5.400910470836815,
+      3.726397609052389,
+      5.52451750151838
+    ],
+    "title_only": [
+      7.39293008651592,
+      5.374311788417097,
+      4.044519741411067,
+      5.8926750300418576
+    ]
+  },
+  "gain_positive_reference_minus_variant": {
+    "replay_vs_enriched": {
+      "mean": -0.032833810677445695,
+      "interval": [
+        -0.1146824838133546,
+        0.05057599808099864
+      ]
+    },
+    "replay_vs_matched_title": {
+      "mean": 0.019294293115863,
+      "interval": [
+        -0.002183053059912778,
+        0.044480534664700984
+      ]
+    },
+    "matched_title_vs_enriched": {
+      "mean": -0.0521281037933086,
+      "interval": [
+        -0.13392705070244762,
+        0.02130069128467982
+      ]
+    }
+  },
+  "overlay_support": {
+    "objects": 3,
+    "dates": 2,
+    "mae_pp": {
+      "reference": 6.394431082056516,
+      "replay": 6.875147595911801,
+      "matched_title": 6.857243960720228,
+      "enriched": 7.022814943538232,
+      "title_only": 6.64722971516219
+    }
+  },
+  "verification": {
+    "historical_binary_match": true,
+    "auxiliary_files_verified": 16,
+    "runner_prediction_gate_passed": true,
+    "local_artifact_zip_sha_verified": true,
+    "local_prediction_file_hash_verified": true,
+    "local_overlay_hash_verified": true,
+    "local_object_metric_rows": 330,
+    "local_object_metric_means_and_bootstrap_recomputed": true,
+    "local_parquet_readback": false,
+    "reason": "No local parquet engine; runner checked exact row count, keys and frozen replay."
+  },
+  "ci": {
+    "initial_run": 46363788674,
+    "initial_lint_failure": "F841 unused margins variable",
+    "lint_fix_commit": "454cddb99b9ee285a330858910ee8ce8a00bc24e",
+    "one_shot_gate_commit": "fb2427c35446372112db4ba965d06615213805c7"
+  },
+  "frozen_comparator_unchanged": true,
+  "strict_forecast_ready": false,
+  "reserved_targets_opened": false,
+  "promotion": false,
+  "decision": "Do not promote matched_title or optimize the coverage flag. Suspend this small lexical overlay as a performance improvement; larger historical admission or different pre-vote information requires independent evidence and a fixed benchmark. Prioritize V2 baseline reconstruction and new independent source coverage; do not rerun this experiment without material changes."
+}
