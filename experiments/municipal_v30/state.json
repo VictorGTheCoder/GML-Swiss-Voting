@@ -432,10 +432,38 @@
       "new_fits": 0,
       "new_scores": 0,
       "reserved_targets_opened": false
+    },
+    {
+      "version": "V30.5n",
+      "status": "completed_historical_exploratory_ablation_no_meaningful_gain",
+      "result": "reports/experiments/v30_campaign/V30.5n-results.json",
+      "run": 46363788794,
+      "artifact": 15350699922,
+      "objects": 66,
+      "dates": 23,
+      "rows": 138868,
+      "admitted_overlay": 5,
+      "document_train_coverage": [
+        158,
+        160
+      ],
+      "document_validation_coverage": [
+        59,
+        62
+      ],
+      "new_experimental_arms": 3,
+      "replay_mae_pp": 6.950427808889041,
+      "matched_title_mae_pp": 6.931133515773178,
+      "enriched_mae_pp": 6.983261619566486,
+      "title_only_mae_pp": 7.39293008651592,
+      "strict_forecast_ready": false,
+      "reserved_targets_opened": false,
+      "promoted": false
     }
   ],
   "backlog": [
-    "P1 V30.5k: 55 textes train acquis et 7 références validation inspectées ; readback du lot validation, admission explicite des seuls textes conformes (6170 date inconnue), puis ablation TF-IDF16 préspécifiée. 27 objets sans notice suspendus jusqu'à preuve nouvelle; ne pas réacquérir les 55 textes.",
+    "P0: recover and verify frozen V2 baseline and ex-ante weights from an independent existing source, confirm only publication status without accessing reserved targets; separate authorized scoring. Prepare independent reproducible V24.1 capture.",
+    "P1 V30.5n: fixed TF-IDF16 ablation completed and read back. Small legal overlay does not improve local MAE; do not rerun or optimize coverage flag. 53 train and 4 validation candidates remain unadmitted. Resume documentary benchmark only with substantial new evidence and coverage; preserve pinned five-text overlay durably.",
     "P1 V30.4a: vérifier l'artefact existant du workflow push dès accès disponible, ne pas relancer. V30.4b: 12/12 références à candidat unique après date de l'acte final, identité PDF et portée toujours non certifiées. Suspendre toute nouvelle requête Fedlex indistincte; pas de couverture train sur ce pilote.",
     "P0: preserve V2 capture and reconstruct frozen baseline/weights without reserved target access; separate authorized prospective scoring; no promotion.",
     "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
@@ -444,5 +472,10 @@
     "P1: fixed matched ablation with/without admitted new source on full population and covered support; preserve reference.",
     "P2: OS isolation and remaining vintage checks, proportional to impact.",
     "P0 V2: les runs 45184663188 et 45182557773 ne publient aucun artefact; rechercher le dataset/poids figés via un autre emplacement vérifiable, sans régénération ni cible réservée."
-  ]
+  ],
+  "latest_exploratory_numeric_minimum": {
+    "version": "V30.5n matched_title",
+    "mae_pp": 6.931133515773178,
+    "status": "unpromoted, small uncertain gain on reused dates"
+  }
 }
