@@ -332,3 +332,20 @@ CI générale initiale : lint F841 (variable de l'ancienne ablation inutilisée)
 | V2 prospectif | Priorité P0 : retrouver référence et poids historiques vérifiables, vérifier uniquement statut de publication sans ouvrir les cibles; autorisation distincte obligatoire. |
 
 Prochaine priorité : revenir à P0 (référence et poids V2, protocole reproductible) et à des sources agrégées nouvelles ou admissions historiques substantielles avec hypothèse distincte, plutôt que micro-gains TF-IDF. L'overlay est conservé dans l'artefact de 90 jours et reproductible par les ZIP épinglés; pérennisation indépendante des artefacts à compléter. Meilleur comparateur conservé V24.1 6,950427808889042 pp ; minimum exploratoire numérique 6,931133515773178 non promu. Aucune cible réservée, aucun test final, fusion ni promotion.
+
+
+## V30.6a — Préflight prospectif : incompatibilité d'identifiants levée (30.11.2026)
+
+Head initial cef75008f98971399c2890aca35a54f53d9ebb24 ; #96 draft ouverte, #95/#94 ouvertes. [CI générale 46364321272](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46364321272) : 3/3 jobs réussis, correction lint V30.5n vérifiée ; l'ablation précédente n'a pas été relancée.
+
+Retour à P0 : sur le vrai blob de capture V2, **1956 lignes sur 8420 utilisent des codes OFS à zéro initial (489 communes)**, incompatibles tels quels avec le noyau de scoring strict §6. Un [adaptateur de capture seul](../../../experiments/prospective/preflight_v2_capture.mjs) a été implémenté et exécuté sur les deux blobs épinglés (prévisions et résumé pré-scrutin). 8420 clés canoniques distinctes, quatre objets et 2105 communes, aucune collision ni différence de canton/panel. Les quatre moyennes non pondérées du résumé ont été recalculées (écart max 6,661338147750939e-16 en proportion), 14 tests synthétiques réussis dans l'environnement JS, readback du code distant identique. Le wrapper Node vérifie les deux SHA256 historiques avant lecture logique, non exécuté avec I/O durant ce passage. Les trois blobs de prévision/résumé/manifeste sont identiques à ceux épinglés au parent. [Protocole actualisé §7](../prospective/V2-20261129-protocol.md).
+
+| Source / priorité | Couverture, coût, décision |
+|---|---|
+| Capture V2 | 8420/8420 clés normalisées injectivement en mémoire, 4 objets ; capture intacte. Côté résultats et géographie officielle non vérifiés, aucune cible ouverte. |
+| Résumé V2 / poids | 4/4 moyennes non pondérées concordantes, 8420 poids déclarés mais 0 vérifiés individuellement ; pas de recalcul pondéré ni d'inférence de poids. |
+| Archive binaire V2 | Manifeste #74 identifie GML_municipal_v2_20261123.zip, 25 016 574 octets, SHA256 072f4bdea6fbab398fa9b4f17fd25ca051d0d02720fde5ca849cefacc96bc37e ; deux membres attendus hachés dans le protocole. Pas de résultat de recherche bibliothèque, accès serveur suspendu par quota ; deux runs déjà vérifiés sans artefact. Référence historique du train non reconstruite. |
+| V30.5n | Ablation juridique terminée, faible overlay négatif, pas de nouveau réglage. CI correction confirmée. |
+| V30.2/3a | Quarantaine inchangée, aucune preuve nouvelle ; pas de répétition. |
+
+Priorité P0 : récupérer l'archive exacte par un autre emplacement vérifiable ou après rétablissement de l'accès distant ; ne pas régénérer les prévisions ni assimiler l'historique cumulatif au train V2. Préparer le côté résultats uniquement après autorisation distincte, source officielle définitive et correspondance géographique. Disponibilité définitive non vérifiée par canal statut seul. En parallèle, privilégier une source indépendante historique ou une admission substantielle de couverture sur plusieurs dates, pas de micro-réglage. V24.1 conservée 6,950427808889042 pp, minimum numérique V30.5n 6,931133515773178 non promu. Aucun nouveau fit, score, test final, fusion ou promotion.
