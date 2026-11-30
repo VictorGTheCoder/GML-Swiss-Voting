@@ -399,3 +399,30 @@ Sources contemporaines : [méthode février 2014](https://www.srf.ch/news/schwei
 | V30.2/3a, textes juridiques | Quarantaine/suspension inchangées, aucune preuve nouvelle. |
 
 Meilleur comparateur conservé V24.1 6,950427808889042 pp ; minimum numérique exploratoire non promu 6,931133515773178. Aucun nouvel entraînement, score, admission, promotion, fusion, test final ni modification des candidats gelés.
+
+
+## V30.6d — Support national réel et redondance avec V8 (30.11.2026)
+
+Head initial 5e3ad7443d39f4f50b999c77c95abd38906cd670 ; #96 ouverte draft, #95 et #94 ouvertes. Sept workflows du head initial : six réussis dont CI 46387743400, ablation V30.5n ignorée. Pas de rerun. [Résultats](V30.6d-national-support-results.json) : deux ZIP historiques réellement téléchargés, SHA256 concordants avec pins V29.6 et V8.1 ; roster 306 objets, 66 validation/23 dates, contrôle des clés/dates et des deux CSV nationaux avec manifeste. Les 22 candidats des deux manifestes épinglés ont été projetés sur les seuls champs utiles, transférés manuellement vers le script Python exécuté sur ces ZIP. Seuls identité, date, pli et disponibilité ont été exploités dans le CSV de métriques historiques, aucun résultat ou erreur par objet utilisé pour choisir la suite.
+
+**Correction importante :** 48 n'est pas la taille d'un registre de train, mais la couverture nationale effective des 66 objets de validation V29.6. Les 17 triplets candidats explicites représentent 13 objets du train initial et 4 de validation (une seule date). Support candidat complet dans les trois trains cumulatifs : 13/240, 17/270, 17/282. Couverture validation conditionnelle 52/66, et non 65/66. Les quatre objets ne sont pas une information nationale oui nouvelle : l'artefact [acquisition V8](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/45292731014/artifacts/14873834489) contient déjà les mêmes quatre oui J−11, la même publication et la même source PDF, ainsi que les premières vagues, dans national_pairs.csv. L'artefact contient 66 entrées national_latest et 17 paires. Les huit valeurs non/indécis sont supplémentaires par rapport à ces tables oui-seul, mais ne constituent pas une nouvelle date de validation et n'ont pas été admises. Les rapports de fusion V8 avaient déjà testé les variantes d'extension nationale : ne pas réessayer sous un nouveau nom sans hypothèse distincte.
+
+| Fenêtre | National gelé | Potentiel V30.6b+c |
+|---|---:|---:|
+| 2016–2018 | 13/30 | 17/30 |
+| 2019–2020 | 11/12 | 11/12 |
+| 2021–2022 | 24/24 | 24/24 |
+| Total | 48/66 | 52/66 |
+
+Le [rapport producteur](https://www.igk-cic.ch/file/Aktuell/SRG_Trend_28%2002%202016.pdf), pages imprimées 2 et 12, confirme le sous-échantillon d'intention parmi les participants certains (n=1167, enquête complète n=1411), la publication du 17.02.2016 à 17h et l'autorisation d'utiliser rapport et chiffres après embargo avec attribution. Accès web visuel seulement : récupération directe des octets échouée, édition historique immuable non prouvée, aucune admission.
+
+**Blocage de conception résolu :** dans [V29.6](../../../scripts/modeling/isolated_replay_v296.py), les variables sondage sont explicitement exclues du fit structurel. L'ancrage national est appliqué aux seuls cas de validation sur la prévision V8 gelée ([anchor](../../../scripts/modeling/enrichment_v1089.py)). Ajouter les 13 anciens triplets au CSV ne change donc pas le fit ni cet ancrage dans le replay inchangé. Pour tester leur valeur, il faudrait une hypothèse distincte de calibration nationale sur passé strict, avec cohortes homogènes et comparaison à l'extension V8 déjà évaluée ; ne pas réintroduire une calibration redondante sans preuve de couverture. Pas de changement de modèle.
+
+| Source / priorité | Couverture et décision |
+|---|---|
+| V30.6b+c national | 22/22 clés historiques, 17 explicites : 13 train initial, 4 validation redondants avec V8 oui-seul. 0 admis. Prioriser provenance du national déjà utilisé, vérifier univers, dates de terrain et droits pour train ancien, suspendre collecte répétée de oui déjà disponibles. |
+| V8 national | 17 paires déjà récupérées sur validation ; quatre doublons démontrés. Les 18 objets sans ancrage V24.1 ne sont pas équivalents à 18 sondages introuvables. |
+| V2 prospectif | Archive originale non récupérée précédemment ; pas de nouvelle tentative identique ni ouverture des cibles. |
+| V30.2/3a, textes juridiques | Suspension inchangée. |
+
+Prochaine priorité : provenance des ancrages nationaux existants sur plusieurs dates et recherche de preuves réellement nouvelles (notamment train pré-2016), avant toute nouvelle calibration. Les résultats d'acquisition V30.6b+c restent candidats ; pas de nouvelle ablation portant uniquement sur les quatre oui redondants. Aucun fit, score, admission, promotion, fusion ou accès aux cibles réservées. V24.1 conservée 6,950427808889042 pp ; minimum exploratoire numérique 6,931133515773178 non promu.
