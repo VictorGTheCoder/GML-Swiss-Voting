@@ -210,3 +210,28 @@ Deux nouvelles notices AFS inspectées visuellement et épinglées indépendamme
 | V2 prospectif | Pas de nouvelle preuve disponibilité définitive; références historiques/poids manquants | Aucun accès réservé ni modification. |
 
 Préspécification de l'ablation (avant tout score) : figer le manifeste des seuls textes admis, conserver les 66 objets/23 dates et les trois fenêtres V29.6; même vocabulaire ajusté sur le train strictement passé, budget TF-IDF16, mêmes hyperparamètres, mêmes lignes et fallback titre sur les objets non couverts; comparer titre allemand à texte légal allemand sur support identique, puis ajout au corpus historique gelé contre fallback à population complète. Rapport MAE macro, centrée, cantonale, nationale et delta apparié par date; pas de sélection des objets d'après erreurs. Aucun fit avant admission et contrôle d'identité. Meilleur comparable V24.1 6,950427808889042 pp inchangé. Aucun score, cible réservée, test final, promotion ni fusion.
+
+
+## V30.5j — Readback complet des quatre lots (30.11.2026)
+
+Head initial c3805a26baa1f718c403cdbc6aa07ba1964e80a9, #96/#95/#94 ouvertes et draft. [Run 46332394050](https://github.com/VictorGTheCoder/GML-Swiss-Voting/actions/runs/46332394050) : quatre jobs terminés avec succès. Les trois jobs de CI générale 46332394001 sont également réussis. Les quatre ZIP ont été réellement téléchargés et leurs SHA256 recalculés conformes à l'API. Les corpus et manifestes ont été relus, les hashes textuels recalculés, les 67 identités/dates/shards rapprochés exactement du plan, sans doublon ni objet postérieur à 2015. La cohérence des métadonnées, pages et flags mécaniques a été contrôlée. Le décompte de mots par page reste celui du runner, pas une retokenisation indépendante. Les PDF eux-mêmes ne sont pas dans les ZIP ; leurs empreintes ne sont donc pas recalculées ici.
+
+| Lot | Objets demandés | Textes candidats | Mécanique complète | Mots (runner) | Pages |
+|---|---:|---:|---:|---:|---:|
+| 0 | 17 | 11 | 9 | 3123 | 20 |
+| 1 | 17 | 11 | 8 | 13022 | 57 |
+| 2 | 17 | 8 | 8 | 10849 | 46 |
+| 3 | 16 | 10 | 8 | 23724 | 105 |
+| Total | 67 | 40 | 33 | 50718 | 228 |
+
+Les 67 requêtes ont produit une empreinte PDF, soit 65 empreintes distinctes. Les 27 sans notice AFS n'ont pas été exportés comme texte ; ce n'est pas un échec de téléchargement. Deux paires partagent exactement le même PDF (4651/4652, 4891/4892), toutes en quarantaine. Aucune fusion de texte multi-objet ni assimilation de date d'acte à publication. Sept candidats présentent huit pages avec anomalie de densité/pagination ; ne pas abaisser les seuils automatiquement. [Résultats et identités](V30.5j-readback-results.json), [vérificateur hors ligne](../../../experiments/municipal_v30/verify_v305j.py) (équivalent exécuté localement sur les quatre ZIP, version publiée à rejouer séparément).
+
+| Source / priorité | Couverture, coût et redondance | Décision |
+|---|---|---|
+| Actes Swissvotes / AFS | 40 nouveaux textes sur 15 dates, 33 mécaniquement conformes ; cumul 55 textes candidats, 67 717 mots et 320 pages. Couverture potentielle du train 213/240 (88,75 %), réelle 158/240. | P1 immédiate : validation de portée, transcription, provenance et droits sur textes déjà récupérés, admission explicite des seuls cas démontrés. Pas de re-téléchargement global. |
+| Actes sans notice AFS | 27 objets / 16 dates, 25 PDF distincts ; deux paires multi-objets. | Suspendre la même voie d'extraction. Rechercher une preuve Fedlex/Feuille fédérale contemporaine et des segments normatifs spécifiques uniquement sur source nouvelle. |
+| Validation documentaire | 7 lacunes sur 5 dates non demandées ; 59/66 couverts historiquement. | Récupération ciblée avec preuves antérieures au vote et identité, sans consulter les erreurs. Puis ablation TF-IDF16 préspécifiée à couverture constante ; ne pas confondre enrichissement du train avec disponibilité en validation. |
+| V30.2/3a | Pas de nouvelle preuve | Suspendues. |
+| V2 prospectif | Pas d'ouverture des cibles, pas de vérification nouvelle de publication définitive | Références et poids ex ante restent à compléter ; autorisation distincte avant ouverture. |
+
+Aucun nouveau document admis, fit, score, promotion ou fusion. V24.1 inchangée 6,950427808889042 pp (replay V29.6 6,950427808889041), résultat exploratoire et non prospectif. Prochaine priorité : convertir le volume candidat existant en corpus réellement admissible, avec règle de contrôle préalable et traitement explicite des sept lacunes de validation, plutôt que poursuivre des collectes indéfinies. Aucun accès aux cibles réservées, aucun test final.
