@@ -372,3 +372,30 @@ Deux anomalies concrètes de la presse actuelle : l'encadré méthode de l'artic
 | V30.2/3a et textes juridiques V30.5n | Pas de nouvelle preuve d'admission; ablation faible overlay déjà négative | Suspendus sans preuve nouvelle; pas de rerun. |
 
 Aucun nouveau fit, score, document admis, promotion, fusion, test final ou modification des candidats gelés. Meilleur comparable conservé V24.1 6,950427808889042 pp, minimum numérique exploratoire non promu 6,931133515773178. Prochaine priorité : consolider une extension nationale réellement utile couvrant davantage le train pré-2016, établir la provenance et les droits, puis préspécifier une ablation source vs fallback sur population complète et support couvert, avec horizon fixe, les trois fenêtres et le magasin isolé V29.6 inchangés.
+
+
+## V30.6c — Extension J−11 de quatre dates du train ancien (30.11.2026)
+
+Head initial 4e7869bfff1299a1e92be276adb7e74cf444be10, #96 ouverte draft, #95/#94 ouvertes. Sept workflows au head initial : six réussis (CI générale 46378029930 et cinq acquisitions), ablation documentaire 46378029747 ignorée par son gate. Pas de rerun demandé.
+
+[Manifeste candidat V30.6c](V30.6c-national-poll-candidates.json), commit cd5c83f51cdd6be7674df1507cc8252235ccb7af, readback exact. **Douze nouveaux objets sur quatre dates pré-2016, tous J−11.** Neuf contrôles sur les blobs historiques épinglés et le manifeste V30.6b : identité clé/date, absence de chevauchement, unicité, horizon, date historique, chronologie, sommes des triplets explicites, valeurs manquantes préservées, quarantaine. Pas de vérification des octets originaux des pages ni de preuve d'édition immuable. Les dates et titres ont été vérifiés par fiches Swissvotes d'identité historiques exactes.
+
+| Date | Publication | Objets candidats | Triplets explicites | Reste arithmétique seul | Partiel/conflit |
+|---|---|---:|---:|---:|---:|
+| 09.02.2014 | 29.01.2014 | 3 | 2 | 1 | 0 |
+| 18.05.2014 | 07.05.2014 | 4 | 2 | 1 | 1 |
+| 30.11.2014 | 19.11.2014 | 3 | 2 | 0 | 1 |
+| 08.03.2015 | 25.02.2015 | 2 | 1 | 1 | 0 |
+
+Sources contemporaines : [méthode février 2014](https://www.srf.ch/news/schweiz/masseneinwanderungs-initiative-die-eckwerte-der-srg-umfrage), [méthode mai 2014](https://www.srf.ch/news/schweiz/gripen-die-eckwerte-der-srg-umfrage-1), [RSI mai](https://www.rsi.ch/info/svizzera/Ali-meno-pesanti-per-i-Gripen--804525.html), [SWI novembre](https://www.swissinfo.ch/ger/politik/ecopop-initiative-kaum-mehrheitsfaehig-aber-ja-lager-legt-zu/41124656), [RSI novembre](https://www.rsi.ch/info/svizzera/Verso-un-triplice-rifiuto--845676.html), [Le Temps février 2015](https://www.letemps.ch/suisse/forte-chute-linitiative-pdc-aider-familles). Le manifeste distingue les indécis effectivement publiés du complément arithmétique (non substitué au champ manquant). L'objet 5820 est partiel et 5870 présente deux triplets incohérents (sommes 102 et 103) : aucune renormalisation, valeurs contradictoires conservées en note uniquement. L'encadré SRF mai affiche n=1413 mais un exemple d'intervalle hérité de la première vague n=1209 ; ne pas utiliser ce dernier comme effectif. Dates de terrain et n de mars 2015 non établis. L'univers du tableau national (participants probables vs ensemble des éligibles) reste à confirmer sur les rapports producteurs, et les droits/éditions/hashes binaires ne sont pas certifiés.
+
+**Incident de séparation :** lors d'une recherche web d'identifiants historiques, un extrait de liste Swissvotes contenant fortuitement un résultat national de la date réservée a été retourné. Aucun lien cible ouvert, aucune valeur transcrite dans le projet ou utilisée, aucun fit/calibration/score effectué. Ne pas certifier une absence totale d'exposition de l'agent. Pour la suite, proscrire les recherches de listes Swissvotes non bornées ; utiliser les blobs historiques ou des URL exactes historiques. Scoring prospectif à isoler, autorisation distincte obligatoire. La capture V2 et ses baselines n'ont pas été modifiées.
+
+| Source / priorité | Couverture et décision |
+|---|---|
+| National J−11 V30.6b+c | 22 objets candidats/7 dates, dont 18 pré-2016 ; 17 triplets explicitement documentés, 3 restes arithmétiques, 2 partiels/conflits. Potentiel strict de 65 objets contre 48 au registre si les 17 triplets sont tous admissibles et distincts sur le registre complet ; exact recouvrement des autres sources et support des fenêtres à établir. Coût faible, redondance statistique non mesurée. 0 admis. |
+| National J−11 — prochaine priorité | Arrêter la simple accumulation de candidats ; établir le support réel par fenêtre à partir du roster V29.6, confirmer l'univers et les droits via rapports du producteur, admettre un lot homogène et préspécifier source vs fallback à hyperparamètres fixes sur population complète et support couvert. Ne pas imputer les cas contradictoires. |
+| V2 | Archive exacte toujours non récupérée ; statut de publication définitive non vérifié. Ne pas reconstruire de poids ni ouvrir les cibles sans autorisation. |
+| V30.2/3a, textes juridiques | Quarantaine/suspension inchangées, aucune preuve nouvelle. |
+
+Meilleur comparateur conservé V24.1 6,950427808889042 pp ; minimum numérique exploratoire non promu 6,931133515773178. Aucun nouvel entraînement, score, admission, promotion, fusion, test final ni modification des candidats gelés.
