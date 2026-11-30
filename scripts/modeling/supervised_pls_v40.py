@@ -54,7 +54,7 @@ def standardized_heads(heads):
 def fit_pls(x, heads, k, scaled=True):
     """All supervised directions, X means/scales and Y statistics use train only."""
     y, mean, scale = standardized_heads(heads)
-    model = PLSRegression(n_components=k, scale=scaled, max_iter=1000, tol=1e-08)
+    model = PLSRegression(n_components=k, scale=scaled, max_iter=50000, tol=1e-08)
     model.fit(x, y)
     if len(model.n_iter_) != k or max(model.n_iter_) >= model.max_iter:
         raise ValueError("PLS rank/convergence gate failed")
