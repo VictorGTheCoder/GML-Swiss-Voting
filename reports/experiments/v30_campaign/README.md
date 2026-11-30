@@ -426,3 +426,25 @@ Le [rapport producteur](https://www.igk-cic.ch/file/Aktuell/SRG_Trend_28%2002%20
 | V30.2/3a, textes juridiques | Suspension inchangée. |
 
 Prochaine priorité : provenance des ancrages nationaux existants sur plusieurs dates et recherche de preuves réellement nouvelles (notamment train pré-2016), avant toute nouvelle calibration. Les résultats d'acquisition V30.6b+c restent candidats ; pas de nouvelle ablation portant uniquement sur les quatre oui redondants. Aucun fit, score, admission, promotion, fusion ou accès aux cibles réservées. V24.1 conservée 6,950427808889042 pp ; minimum exploratoire numérique 6,931133515773178 non promu.
+
+
+## V30.6e — Corroboration des sondages nationaux utilisés (30.11.2026)
+
+Head initial 74d53daf6682b6243b125ba999d9c45ed891eb66 ; PR #96 draft, #95/#94 ouvertes. CI générale 46397331280 et cinq workflows d'acquisition réussis, ablation documentaire 46397331198 ignorée par son gate. [Manifeste de preuve et comparaisons](V30.6e-national-provenance.json), commit b1f0a04bc2372a6797c601413d6228041872a628, readback exact. Comparaison exécutée en JS sur le blob national épinglé 189eec60cf9fff2f46c2afc4550c44fdf93c26c0, projection de trois dates historiques uniquement : 10 objets / 3 dates, 12 lignes objet-vague, 51 cellules concordantes, zéro écart, 7 lignes avec mise à jour du graphique le jour du vote ou après. Les 10 lignes de vague 2 sont à J−11 ; les deux vagues 1 de septembre sont corroborées au plus tard à la vague 2 et non au jour de leur publication initiale.
+
+| Date | Preuve | Résultat |
+|---|---|---|
+| 07.03.2021 | Trois articles SRF du 24.02.2021 | 3 lignes vague 2, oui/non uniquement, 6 cellules |
+| 13.06.2021 | [PDF producteur](https://cockpit.gfsbern.ch/wp-content/uploads/2021/05/213004_srg_trend_13.06.2021_w2_vollerversion.pdf), p. physiques 4–5 ; [SDA contemporain](https://www.watson.ch/schweiz/umwelt/119080161-abstimmung-mehrheiten-bei-agrarinitiativen-gekippt-co2-gesetz-umkaempft) | 5 lignes vague 2, 25 cellules (texte extrait du PDF et inspection visuelle partielle, triplets corroborés par SDA) |
+| 26.09.2021 | [PDF producteur](https://cockpit.gfsbern.ch/wp-content/uploads/2021/09/213005_srg_trend_26.09.2021_vollversion-1.pdf), p. physiques 4–5 | 4 lignes sur deux vagues, 20 cellules visuellement vérifiées |
+
+Les deux PDF confirment la date et l'heure de publication, les trois dates de terrain (début, fin, milieu) et le sous-univers des personnes certaines de participer. Juin : n enquête 17959, n graphique 17202 ; septembre : 13261 et 12375. Le compte rendu SDA de juin indique 17050 et fin de terrain 26 mai plutôt que 27 mai ; conserver cette divergence, ne pas inventer sa cause. Les intentions ne sont pas des anticipations du résultat. Les octets historiques immuables et les droits de redistribution ne sont pas établis ; aucune admission ni modification des drapeaux temporels. Les sept mises à jour tardives ne constituent pas une preuve de fuite. Cette vérification porte sur les entrées SRG, pas sur la totalité de la fusion nationale gelée.
+
+| Source / priorité | Couverture et décision |
+|---|---|
+| National SRG V30.6e | 10/48 objets à ancrage national couvert documentés numériquement à J−11 dans ce passage, trois dates ; 2 vagues 1 corroborées plus tard. Coût faible : deux PDF producteurs et presse contemporaine, pas de nouvel apprentissage. Provenance partielle, aucune certification binaire. |
+| National V30.6b+c | 22 candidats, redondance de quatre oui démontrée V30.6d ; suspension de la collecte répétitive. |
+| V2 prospectif | Archive originale manquante, pas de nouvel accès ni de scoring ; autorisation distincte indispensable. |
+| V30.2/3a et textes juridiques | Quarantaine/suspension inchangée. |
+
+Prochaine priorité : élargir la preuve aux autres dates et aux entrées de fusion réellement utilisées, notamment avant 2021, ou retrouver l'archive V2 par un chemin distinct. Ne pas répéter les comparaisons déjà réalisées ni relancer un benchmark sans information nouvelle. Meilleur comparable conservé 6,950427808889042 pp ; minimum numérique exploratoire 6,931133515773178 non promu. Aucun fit, nouveau score, admission, promotion, fusion, accès aux cibles réservées ni modification des candidats gelés.
