@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "verification": {
+    "passed": true,
+    "issues": [],
+    "missing_source_pins": [],
+    "files": [
+      {
+        "file": "sources.parquet",
+        "expected_sha256": "6c46728515346cf7121fe5444d6eda16b1c0a2a430932d77c702dab96cba0124",
+        "actual_sha256": "6c46728515346cf7121fe5444d6eda16b1c0a2a430932d77c702dab96cba0124",
+        "status": "verified"
+      },
+      {
+        "file": "objects.parquet",
+        "expected_sha256": "5ca74d6aa78037e9764976b2eeef3461e08b660677f9783a4a140999ff6e0586",
+        "actual_sha256": "5ca74d6aa78037e9764976b2eeef3461e08b660677f9783a4a140999ff6e0586",
+        "status": "verified"
+      },
+      {
+        "file": "sections.parquet",
+        "expected_sha256": "07756928aa9f93f830219f13f58e156b125014bafe65a1749699db0c187223aa",
+        "actual_sha256": "07756928aa9f93f830219f13f58e156b125014bafe65a1749699db0c187223aa",
+        "status": "verified"
+      },
+      {
+        "file": "pages.parquet",
+        "expected_sha256": "bcb69b0369a35bb35f95531febae03706c276de918f734d95b19aa106d525383",
+        "actual_sha256": "bcb69b0369a35bb35f95531febae03706c276de918f734d95b19aa106d525383",
+        "status": "verified"
+      },
+      {
+        "file": "section_links.parquet",
+        "expected_sha256": "15cf3c91bdf454125e945b6c654a5efceae185778f88712a30c9f68362a4e50e",
+        "actual_sha256": "15cf3c91bdf454125e945b6c654a5efceae185778f88712a30c9f68362a4e50e",
+        "status": "verified"
+      },
+      {
+        "file": "text_corpus.parquet",
+        "expected_sha256": "f9458deb8bba815f1b7ecd7b620bb43559ae874a31733a11bdec7d4ae711f487",
+        "actual_sha256": "f9458deb8bba815f1b7ecd7b620bb43559ae874a31733a11bdec7d4ae711f487",
+        "status": "verified"
+      }
+    ]
+  },
+  "status": "complete",
+  "replay_exact": true,
+  "objects": 306,
+  "mismatch_count": 0,
+  "summary": [
+    {
+      "period": "all",
+      "objects": 306,
+      "matched": 217,
+      "fallbacks": 89,
+      "reasons": {
+        "title_match_blocked_by_page_filters": 44,
+        "ambiguous_title_matches": 33,
+        "no_title_match_in_eligible_headers": 5,
+        "no_page_passes_layout_filters": 7
+      }
+    },
+    {
+      "period": "historical_before_2016",
+      "objects": 240,
+      "matched": 158,
+      "fallbacks": 82,
+      "reasons": {
+        "title_match_blocked_by_page_filters": 42,
+        "ambiguous_title_matches": 30,
+        "no_title_match_in_eligible_headers": 3,
+        "no_page_passes_layout_filters": 7
+      }
+    },
+    {
+      "period": "validation_2016_2022",
+      "objects": 66,
+      "matched": 59,
+      "fallbacks": 7,
+      "reasons": {
+        "title_match_blocked_by_page_filters": 2,
+        "ambiguous_title_matches": 3,
+        "no_title_match_in_eligible_headers": 2
+      }
+    }
+  ],
+  "evidence": {
+    "matching_rules": "scripts.modeling.text_v108.pick_pages",
+    "requires_source_identity_verification": true,
+    "aliases": "Original official and short Swissvotes titles; exact frozen output replay verified.",
+    "historical_publication_certified": false,
+    "page_semantics_manually_validated": false,
+    "scope": "Explanation of frozen admission, not a replacement corpus or an error verdict."
+  },
+  "title_metadata": {
+    "not_separately_pinned_in_original_manifest": true,
+    "swissvotes_projection_sha256": "aa57b7977ff964f2aff5479b4a388f2f21431be7493690284e0109339dc6d13a",
+    "roster_projection_sha256": "d9d1e64671569e27045454a5ce0cf6524d5d110ff8e69d2d67c3732955fbbd62",
+    "outcome_columns_read": false
+  }
+}

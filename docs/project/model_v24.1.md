@@ -31,3 +31,11 @@ Preuves : [V29.6, run 46231617702](https://github.com/VictorGTheCoder/GML-Swiss-
 ## Limites
 
 Les audits V29 et V30 ne certifient pas intégralement la disponibilité documentaire, la géographie harmonisée 2026 ni les versions historiques des sondages. La validation a servi à de nombreux choix exploratoires. Les résultats concernent uniquement des agrégats communaux; pas d'inférence individuelle. Le modèle reste rétrospectif, non certifié pour la prévision stricte et non déployé comme service de production.
+
+## Audit des données sans sondages — 1er décembre 2026
+
+La campagne [qualité et représentation des entrées](../../reports/experiments/data_quality_20261201/README.md) reproduit les prédictions structurelles de V24.1 ligne par ligne (écart maximal de `1.45e-15`) et confirme une MAE communale macro-objet de **9.321595 pp**, sur 66 objets et 23 dates de 2016 à 2022.
+
+Les 15 configurations prédéclarées représentent 270 ajustements indépendants : référence, huit variantes de représentation et six ablations de blocs. Aucune des huit nouvelles représentations n'améliore la moyenne globale. Le retrait du texte atteint 9.260031 pp, mais son gain de 0.061565 pp a un intervalle bootstrap par dates de [-0.508238, 0.586398] pp et dégrade la première fenêtre. La préparation de référence est conservée.
+
+La campagne ajoute des contrats d'entrée, un mapping des colonnes encodées vers leurs sources, des mesures d'utilisation par tête, des ablations avec réentraînement et un audit reproductible des 89 replis documentaires vers le titre. La recherche et les décisions méthodologiques sont décrites dans [les pratiques de qualité des données](data_quality_practices.md). Les résultats restent rétrospectifs ; les éditions historiques des sources et les géographies ne sont pas certifiées ex ante.

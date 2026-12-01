@@ -1,0 +1,25 @@
+{
+  "selected_representation": "baseline",
+  "reference_structural_mae_pp": 9.321595094040534,
+  "representation_candidates_tested": 8,
+  "ablation_candidates_tested": 6,
+  "models_fitted": 270,
+  "seed_stability_eligible_candidates": [],
+  "additional_seed_models_fitted": 0,
+  "reason": "Every representation candidate has a worse aggregate point estimate; none improves every chronological window.",
+  "no_text": {
+    "mae_pp": 9.260030523316397,
+    "decision": "Diagnostic only: small mean improvement, date-cluster interval spans zero, early-window degradation."
+  },
+  "changes_applied": [
+    "input contracts",
+    "strict train-only preprocessing alternatives",
+    "source/encoded mapping",
+    "activity and retrained block-ablation reports",
+    "traceable document fallback reasons",
+    "CI coverage"
+  ],
+  "strict_forecast_ready": false,
+  "new_validation_or_test_dates_used": false,
+  "interval_note": "95% paired date-cluster bootstrap, stratified by window; no multiplicity correction; descriptive retrospective evidence."
+}

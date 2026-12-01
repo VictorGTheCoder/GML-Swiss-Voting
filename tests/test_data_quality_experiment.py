@@ -1,4 +1,7 @@
 """Tests for scoring/ablation risks; the frozen replay is the integration gate."""
+import subprocess
+import sys
+
 import numpy as np
 import pandas as pd
 
@@ -8,6 +11,13 @@ from scripts.modeling.data_quality_experiment import (
     object_metrics,
     source_block,
 )
+
+
+def test_runner_import_does_not_require_optional_booster():
+    subprocess.run(
+        [sys.executable, "-c", "import sys; sys.modules['xgboost'] = None; import scripts.modeling.data_quality_experiment"],
+        check=True, capture_output=True, text=True,
+    )
 
 
 def test_macro_object_score_does_not_overweight_large_objects():

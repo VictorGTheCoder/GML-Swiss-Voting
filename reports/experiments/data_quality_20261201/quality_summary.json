@@ -1,0 +1,461 @@
+{
+  "input_checks": 83,
+  "input_failures": [],
+  "summary": {
+    "objects": 306,
+    "numeric_features": 19,
+    "categorical_features": 23,
+    "extra_features": [
+      "parliamentary_initiative",
+      "chamber_share_gap",
+      "nr_binary_seat_fraction",
+      "sr_binary_seat_fraction"
+    ],
+    "dates": {
+      "n": 306,
+      "missing": 0,
+      "unparseable": 0,
+      "n_dates": 102,
+      "first": "1990-04-01T00:00:00+00:00",
+      "last": "2022-09-25T00:00:00+00:00"
+    }
+  },
+  "political_missingness": [
+    {
+      "feature": "political_recommendation_plr",
+      "entity": "plr",
+      "true_missing": 0,
+      "known_binary": 305,
+      "known_nonbinary": 1,
+      "not_existing": 0,
+      "categories": {
+        "yes": 162,
+        "no": 143,
+        "free_vote": 1
+      },
+      "direction_feature": "political_direction_plr",
+      "direction_missing": 1,
+      "direction_structural_missing": 1,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_pdc",
+      "entity": "pdc",
+      "true_missing": 0,
+      "known_binary": 281,
+      "known_nonbinary": 25,
+      "not_existing": 24,
+      "categories": {
+        "yes": 159,
+        "no": 122,
+        "not_existing": 24,
+        "free_vote": 1
+      },
+      "direction_feature": "political_direction_pdc",
+      "direction_missing": 25,
+      "direction_structural_missing": 25,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_ps",
+      "entity": "ps",
+      "true_missing": 0,
+      "known_binary": 292,
+      "known_nonbinary": 14,
+      "not_existing": 0,
+      "categories": {
+        "yes": 190,
+        "no": 102,
+        "free_vote": 13,
+        "blank_ballot": 1
+      },
+      "direction_feature": "political_direction_ps",
+      "direction_missing": 14,
+      "direction_structural_missing": 14,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_udc",
+      "entity": "udc",
+      "true_missing": 0,
+      "known_binary": 302,
+      "known_nonbinary": 4,
+      "not_existing": 0,
+      "categories": {
+        "no": 162,
+        "yes": 140,
+        "free_vote": 4
+      },
+      "direction_feature": "political_direction_udc",
+      "direction_missing": 4,
+      "direction_structural_missing": 4,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_pev",
+      "entity": "pev",
+      "true_missing": 0,
+      "known_binary": 298,
+      "known_nonbinary": 8,
+      "not_existing": 0,
+      "categories": {
+        "yes": 193,
+        "no": 105,
+        "free_vote": 8
+      },
+      "direction_feature": "political_direction_pev",
+      "direction_missing": 8,
+      "direction_structural_missing": 8,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_verts",
+      "entity": "verts",
+      "true_missing": 0,
+      "known_binary": 293,
+      "known_nonbinary": 13,
+      "not_existing": 0,
+      "categories": {
+        "yes": 181,
+        "no": 112,
+        "free_vote": 11,
+        "blank_ballot": 2
+      },
+      "direction_feature": "political_direction_verts",
+      "direction_missing": 13,
+      "direction_structural_missing": 13,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_pvl",
+      "entity": "pvl",
+      "true_missing": 0,
+      "known_binary": 128,
+      "known_nonbinary": 178,
+      "not_existing": 173,
+      "categories": {
+        "not_existing": 173,
+        "no": 65,
+        "yes": 63,
+        "free_vote": 5
+      },
+      "direction_feature": "political_direction_pvl",
+      "direction_missing": 178,
+      "direction_structural_missing": 178,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_pbd",
+      "entity": "pbd",
+      "true_missing": 0,
+      "known_binary": 103,
+      "known_nonbinary": 203,
+      "not_existing": 202,
+      "categories": {
+        "not_existing": 202,
+        "no": 53,
+        "yes": 50,
+        "free_vote": 1
+      },
+      "direction_feature": "political_direction_pbd",
+      "direction_missing": 203,
+      "direction_structural_missing": 203,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_centre",
+      "entity": "centre",
+      "true_missing": 0,
+      "known_binary": 23,
+      "known_nonbinary": 283,
+      "not_existing": 282,
+      "categories": {
+        "not_existing": 282,
+        "yes": 15,
+        "no": 8,
+        "free_vote": 1
+      },
+      "direction_feature": "political_direction_centre",
+      "direction_missing": 283,
+      "direction_structural_missing": 283,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_federal_council",
+      "entity": "federal_council",
+      "true_missing": 0,
+      "known_binary": 305,
+      "known_nonbinary": 1,
+      "not_existing": 0,
+      "categories": {
+        "yes": 176,
+        "no": 129,
+        "no_recommendation": 1
+      },
+      "direction_feature": "political_direction_federal_council",
+      "direction_missing": 1,
+      "direction_structural_missing": 1,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_parliament",
+      "entity": "parliament",
+      "true_missing": 0,
+      "known_binary": 302,
+      "known_nonbinary": 4,
+      "not_existing": 0,
+      "categories": {
+        "yes": 177,
+        "no": 125,
+        "no_recommendation": 4
+      },
+      "direction_feature": "political_direction_parliament",
+      "direction_missing": 4,
+      "direction_structural_missing": 4,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_national_council",
+      "entity": "national_council",
+      "true_missing": 0,
+      "known_binary": 304,
+      "known_nonbinary": 2,
+      "not_existing": 0,
+      "categories": {
+        "yes": 179,
+        "no": 125,
+        "no_recommendation": 2
+      },
+      "direction_feature": "political_direction_national_council",
+      "direction_missing": 2,
+      "direction_structural_missing": 2,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    },
+    {
+      "feature": "political_recommendation_council_of_states",
+      "entity": "council_of_states",
+      "true_missing": 0,
+      "known_binary": 304,
+      "known_nonbinary": 2,
+      "not_existing": 0,
+      "categories": {
+        "yes": 177,
+        "no": 127,
+        "no_recommendation": 2
+      },
+      "direction_feature": "political_direction_council_of_states",
+      "direction_missing": 2,
+      "direction_structural_missing": 2,
+      "direction_true_missing": 0,
+      "direction_mismatches": 0
+    }
+  ],
+  "lineage": {
+    "direct_numeric": [
+      "political_direction_plr",
+      "political_direction_pdc",
+      "political_direction_ps",
+      "political_direction_udc",
+      "political_direction_pev",
+      "political_direction_verts",
+      "political_direction_pvl",
+      "political_direction_pbd",
+      "political_direction_centre",
+      "political_direction_federal_council",
+      "political_direction_parliament",
+      "political_direction_national_council",
+      "political_direction_council_of_states",
+      "political_nr_yes_fraction",
+      "political_sr_yes_fraction",
+      "political_national_yes_electoral_share",
+      "political_national_no_electoral_share",
+      "political_national_binary_coverage",
+      "political_national_yes_fraction_known"
+    ],
+    "direct_categorical": [
+      "object_legal_form",
+      "object_domain_1",
+      "object_domain_2",
+      "object_domain_3",
+      "political_recommendation_plr",
+      "political_recommendation_pdc",
+      "political_recommendation_ps",
+      "political_recommendation_udc",
+      "political_recommendation_pev",
+      "political_recommendation_verts",
+      "political_recommendation_pvl",
+      "political_recommendation_pbd",
+      "political_recommendation_centre",
+      "political_recommendation_federal_council",
+      "political_recommendation_parliament",
+      "political_recommendation_national_council",
+      "political_recommendation_council_of_states",
+      "political_domain_d1e2",
+      "political_domain_d1e3",
+      "political_domain_d2e2",
+      "political_domain_d2e3",
+      "political_domain_d3e2",
+      "political_domain_d3e3"
+    ],
+    "direct_institutional": [
+      "parliamentary_initiative",
+      "chamber_share_gap",
+      "nr_binary_seat_fraction",
+      "sr_binary_seat_fraction"
+    ],
+    "direct_text": [
+      "document_text",
+      "usable_summary"
+    ],
+    "historical_target_representation": "train-only recency5 PCA, residual missingness=0",
+    "demography": "not directly provided to the six heads; used for retained scoring control weights",
+    "polls": "no source loaded, no model feature, no prediction adjustment",
+    "historical_availability": "not certified by current source editions"
+  },
+  "text": {
+    "objects": 306,
+    "historical_availability_certified": false,
+    "title_text": {
+      "missing_values": 0,
+      "empty_after_strip": 0,
+      "shorter_than_80_characters": 135,
+      "length": {
+        "min": 15,
+        "p10": 50.5,
+        "median": 87.0,
+        "p90": 152.0,
+        "max": 412
+      },
+      "replacement_characters": 0,
+      "objects_with_replacement_characters": 0,
+      "nul_characters": 0,
+      "other_control_characters": 0,
+      "objects_with_possible_mojibake": 0,
+      "duplicates": {
+        "groups": [
+          {
+            "sha256": "36a9b906527d8b80c1b80639033488f04f006058d008689ffb17ffef6720ce42",
+            "objects": [
+              "5250",
+              "6040"
+            ],
+            "n_objects": 2
+          }
+        ],
+        "n_groups": 1,
+        "objects_in_repeated_groups": 2,
+        "normalization": "whitespace only; contents are not emitted"
+      }
+    },
+    "document_text": {
+      "missing_values": 0,
+      "empty_after_strip": 0,
+      "shorter_than_80_characters": 37,
+      "length": {
+        "min": 15,
+        "p10": 69.0,
+        "median": 499.0,
+        "p90": 1223.0,
+        "max": 2630
+      },
+      "replacement_characters": 0,
+      "objects_with_replacement_characters": 0,
+      "nul_characters": 0,
+      "other_control_characters": 0,
+      "objects_with_possible_mojibake": 0,
+      "duplicates": {
+        "groups": [],
+        "n_groups": 0,
+        "objects_in_repeated_groups": 0,
+        "normalization": "whitespace only; contents are not emitted"
+      }
+    },
+    "usable_summary": 217,
+    "without_usable_summary": 89,
+    "document_equals_title": 89,
+    "document_equals_title_with_flag_false": 89,
+    "document_equals_title_with_flag_true": 0,
+    "document_differs_from_title_with_flag_false": 0,
+    "limitations": [
+      "Equality with title is a fallback signal, not proof of source coverage.",
+      "No automatic proof of page/object matching, language, or pre-vote publication."
+    ]
+  },
+  "folds": [
+    {
+      "fold": "2016-2018",
+      "train_objects": 240,
+      "validation_objects": 30,
+      "failures": [],
+      "pca": {
+        "cells": 504720,
+        "missing_cells": 649,
+        "missing_rate": 0.001285861467744492,
+        "municipalities": 2103,
+        "objects_with_missing": 90,
+        "municipalities_with_missing": 15,
+        "all_missing_municipalities": 0,
+        "current_completion_policy": "Missing training residuals become zero in metric_basis.",
+        "cold_start_assessed": false,
+        "geography_scope": "Identifier coverage only; municipality mergers and historical boundaries are not certified."
+      },
+      "cold_start_evaluation_rows": 10,
+      "training_text_documents": 158,
+      "validation_text_documents": 25
+    },
+    {
+      "fold": "2019-2020",
+      "train_objects": 270,
+      "validation_objects": 12,
+      "failures": [],
+      "pca": {
+        "cells": 568080,
+        "missing_cells": 909,
+        "missing_rate": 0.0016001267427122941,
+        "municipalities": 2104,
+        "objects_with_missing": 260,
+        "municipalities_with_missing": 16,
+        "all_missing_municipalities": 0,
+        "current_completion_policy": "Missing training residuals become zero in metric_basis.",
+        "cold_start_assessed": false,
+        "geography_scope": "Identifier coverage only; municipality mergers and historical boundaries are not certified."
+      },
+      "cold_start_evaluation_rows": 0,
+      "training_text_documents": 183,
+      "validation_text_documents": 11
+    },
+    {
+      "fold": "2021-2022",
+      "train_objects": 282,
+      "validation_objects": 24,
+      "failures": [],
+      "pca": {
+        "cells": 593328,
+        "missing_cells": 909,
+        "missing_rate": 0.0015320362430224091,
+        "municipalities": 2104,
+        "objects_with_missing": 260,
+        "municipalities_with_missing": 16,
+        "all_missing_municipalities": 0,
+        "current_completion_policy": "Missing training residuals become zero in metric_basis.",
+        "cold_start_assessed": false,
+        "geography_scope": "Identifier coverage only; municipality mergers and historical boundaries are not certified."
+      },
+      "cold_start_evaluation_rows": 24,
+      "training_text_documents": 194,
+      "validation_text_documents": 23
+    }
+  ]
+}

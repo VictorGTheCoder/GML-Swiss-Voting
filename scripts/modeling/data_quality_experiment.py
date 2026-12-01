@@ -16,7 +16,6 @@ from time import monotonic
 import numpy as np
 import pandas as pd
 import sklearn
-import xgboost
 from threadpoolctl import threadpool_limits
 
 from scripts.common.config import ROOT
@@ -185,6 +184,8 @@ def grouped_permutation(models, mean, scale, query, sources, basis, fold, evalua
 
 
 def run(args):
+    import xgboost
+
     output = args.output
     if output.exists() and any(output.iterdir()):
         raise FileExistsError("Preserve previous experiment outputs")
