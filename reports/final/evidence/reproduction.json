@@ -1,0 +1,30 @@
+{
+  "dev": {
+    "rows": 138868,
+    "max_absolute_delta": {
+      "yes_share": 0.0,
+      "reference_weight": 0.0,
+      "replay": 5.717648576819556e-15,
+      "national_only": 4.9960036108132044e-15,
+      "margins_only": 1.4432899320127035e-15,
+      "structural": 1.4432899320127035e-15
+    },
+    "parquet_sha256": [
+      "d55ad6d76e377570beace99d2a03f0fd10b39a34d3e5def14740f706d556fb0a",
+      "8ea1ad403c6fd9ef6fdee4d8bef0e0ccc01bad08f27164b8acea34a77a1040b3"
+    ]
+  },
+  "test": {
+    "rows": 31575,
+    "max_absolute_delta": {
+      "yes_share": 0.0,
+      "weight": 0.0,
+      "raw_v241": 0.0,
+      "v241": 0.0
+    },
+    "parquet_sha256": [
+      "6ac0ee5177cf409b41f3132116e82e5c040fc79087775bb13a9fbbf526056fc3",
+      "6ac0ee5177cf409b41f3132116e82e5c040fc79087775bb13a9fbbf526056fc3"
+    ]
+  }
+}

@@ -2,6 +2,8 @@
 
 Ce dossier contient des **rapports humains versionnés** : audits datés, synthèses de résultats et, plus tard, éléments destinés au rapport final.
 
+Le [rapport scientifique communal V24.1](final/main.pdf) est accompagné de ses [instructions de reproduction](final/README.md) et de son [audit scientifique](final/AUDIT.md).
+
 ## Organisation
 
 ```text

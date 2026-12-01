@@ -1,0 +1,15 @@
+{
+  "prediction_sha256": "37526979ff394448cfcd09784f539293cce1d0807d07796dc5daa4fa30b7588e",
+  "training_data_sha256": "4372f3097742b5d3f11b35894918ad350dc4e97bb5fb361212224260a1fc4ec4",
+  "historical_corpus_sha256": "f9458deb8bba815f1b7ecd7b620bb43559ae874a31733a11bdec7d4ae711f487",
+  "national_poll_source_sha256": "cf491f402341df2aa9e66fc5de384ae0d7c98fbc69ef3b2a6fa2a557d4d8a827",
+  "design_shape": [
+    306,
+    399
+  ],
+  "objects": 15,
+  "dates": 5,
+  "rows": 31575,
+  "test_targets_read_before_freeze": false,
+  "contrast_heads_identical": true
+}

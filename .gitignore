@@ -39,6 +39,8 @@ data/interim/*
 !/reports/README.md
 !/reports/datasets/
 !/reports/presentation/
+!/reports/final/
+!/reports/final/main.pdf
 /reports/datasets/repertoire_communes/vote_code_check.csv
 
 # Models and experiment artifacts

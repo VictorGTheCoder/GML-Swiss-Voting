@@ -1,0 +1,404 @@
+{
+  "status": "complete",
+  "rows": 31575,
+  "objects": 15,
+  "dates": 5,
+  "prediction_rows": 31575,
+  "excluded_after_freeze": 0,
+  "exclusions": [
+    {
+      "reason": "is_special_unit",
+      "rows": 180
+    },
+    {
+      "reason": "is_tiebreak_question",
+      "rows": 0
+    },
+    {
+      "reason": "is_provisional",
+      "rows": 0
+    },
+    {
+      "reason": "flag_valid_gt_ballots",
+      "rows": 0
+    },
+    {
+      "reason": "flag_yes_no_gt_valid",
+      "rows": 0
+    },
+    {
+      "reason": "undefined_target",
+      "rows": 0
+    }
+  ],
+  "poll_objects": 15,
+  "brochure_objects": 15,
+  "language_objects": 0,
+  "settlement_objects": 0,
+  "gain_ci_date_bootstrap": [
+    -1.2621482806264937e-15,
+    3.3104832007004666e-15
+  ],
+  "max_model_difference_pp": 2.220446049250313e-14,
+  "summary": [
+    {
+      "variant": "raw_v241",
+      "mae_pp": 11.397120597051575,
+      "centered_mae_pp": 4.9256944930627204,
+      "national_mae_pp": 9.854668650727232,
+      "canton_mae_pp": 10.098472361526573
+    },
+    {
+      "variant": "raw_v41",
+      "mae_pp": 11.860997320376336,
+      "centered_mae_pp": 4.9256944930627204,
+      "national_mae_pp": 10.354079649739354,
+      "canton_mae_pp": 10.46473412033622
+    },
+    {
+      "variant": "v241",
+      "mae_pp": 8.460138711796723,
+      "centered_mae_pp": 4.9256944930627204,
+      "national_mae_pp": 5.332488791817239,
+      "canton_mae_pp": 6.792426665390999
+    },
+    {
+      "variant": "v41",
+      "mae_pp": 8.460138711796723,
+      "centered_mae_pp": 4.9256944930627204,
+      "national_mae_pp": 5.332488791817239,
+      "canton_mae_pp": 6.792426665390999
+    }
+  ],
+  "date_metrics": [
+    {
+      "variant": "raw_v241",
+      "vote_date": "2023-06-18",
+      "mae_pp": 12.054888889790796,
+      "centered_mae_pp": 3.80057182688031,
+      "national_mae_pp": 9.440296813296252,
+      "canton_mae_pp": 10.565173557458259
+    },
+    {
+      "variant": "raw_v241",
+      "vote_date": "2024-03-03",
+      "mae_pp": 20.641120635469868,
+      "centered_mae_pp": 5.357547160727906,
+      "national_mae_pp": 17.34591590105595,
+      "canton_mae_pp": 17.92320488685525
+    },
+    {
+      "variant": "raw_v241",
+      "vote_date": "2024-06-09",
+      "mae_pp": 9.386263317288085,
+      "centered_mae_pp": 5.411663755304872,
+      "national_mae_pp": 8.548248995916309,
+      "canton_mae_pp": 8.242877597132788
+    },
+    {
+      "variant": "raw_v241",
+      "vote_date": "2024-09-22",
+      "mae_pp": 12.017618773813119,
+      "centered_mae_pp": 4.1226220132521965,
+      "national_mae_pp": 10.00785913904841,
+      "canton_mae_pp": 10.48684976081082
+    },
+    {
+      "variant": "raw_v241",
+      "vote_date": "2024-11-24",
+      "mae_pp": 7.982402549670729,
+      "centered_mae_pp": 5.469177136530045,
+      "national_mae_pp": 7.649648314286443,
+      "canton_mae_pp": 7.497486266665131
+    },
+    {
+      "variant": "raw_v41",
+      "vote_date": "2023-06-18",
+      "mae_pp": 11.476348042967127,
+      "centered_mae_pp": 3.800571826880311,
+      "national_mae_pp": 9.128880814936279,
+      "canton_mae_pp": 10.021349221391116
+    },
+    {
+      "variant": "raw_v41",
+      "vote_date": "2024-03-03",
+      "mae_pp": 22.35095970763071,
+      "centered_mae_pp": 5.357547160727906,
+      "national_mae_pp": 19.096780271141476,
+      "canton_mae_pp": 19.674069256940786
+    },
+    {
+      "variant": "raw_v41",
+      "vote_date": "2024-06-09",
+      "mae_pp": 11.431404136939275,
+      "centered_mae_pp": 5.411663755304872,
+      "national_mae_pp": 10.971740075993337,
+      "canton_mae_pp": 10.513303037247402
+    },
+    {
+      "variant": "raw_v41",
+      "vote_date": "2024-09-22",
+      "mae_pp": 11.626983930646851,
+      "centered_mae_pp": 4.1226220132521965,
+      "national_mae_pp": 9.633442005293915,
+      "canton_mae_pp": 10.091978872687514
+    },
+    {
+      "variant": "raw_v41",
+      "vote_date": "2024-11-24",
+      "mae_pp": 7.451102963107864,
+      "centered_mae_pp": 5.469177136530045,
+      "national_mae_pp": 6.6442868611093315,
+      "canton_mae_pp": 6.330413933155933
+    },
+    {
+      "variant": "v241",
+      "vote_date": "2023-06-18",
+      "mae_pp": 7.624718148561269,
+      "centered_mae_pp": 3.800571826880311,
+      "national_mae_pp": 5.613482232577027,
+      "canton_mae_pp": 6.342688576430657
+    },
+    {
+      "variant": "v241",
+      "vote_date": "2024-03-03",
+      "mae_pp": 11.842655028542552,
+      "centered_mae_pp": 5.357547160727907,
+      "national_mae_pp": 8.327566141332916,
+      "canton_mae_pp": 9.107463892907091
+    },
+    {
+      "variant": "v241",
+      "vote_date": "2024-06-09",
+      "mae_pp": 7.10985385840965,
+      "centered_mae_pp": 5.411663755304873,
+      "national_mae_pp": 4.116223915788813,
+      "canton_mae_pp": 5.877991733235246
+    },
+    {
+      "variant": "v241",
+      "vote_date": "2024-09-22",
+      "mae_pp": 7.061969196723333,
+      "centered_mae_pp": 4.122622013252196,
+      "national_mae_pp": 4.394799841093267,
+      "canton_mae_pp": 5.226499102292463
+    },
+    {
+      "variant": "v241",
+      "vote_date": "2024-11-24",
+      "mae_pp": 9.444815586774169,
+      "centered_mae_pp": 5.469177136530046,
+      "national_mae_pp": 5.3093143878799705,
+      "canton_mae_pp": 7.6696103320582285
+    },
+    {
+      "variant": "v41",
+      "vote_date": "2023-06-18",
+      "mae_pp": 7.624718148561269,
+      "centered_mae_pp": 3.80057182688031,
+      "national_mae_pp": 5.613482232577031,
+      "canton_mae_pp": 6.342688576430657
+    },
+    {
+      "variant": "v41",
+      "vote_date": "2024-03-03",
+      "mae_pp": 11.842655028542548,
+      "centered_mae_pp": 5.357547160727906,
+      "national_mae_pp": 8.327566141332909,
+      "canton_mae_pp": 9.10746389290709
+    },
+    {
+      "variant": "v41",
+      "vote_date": "2024-06-09",
+      "mae_pp": 7.109853858409652,
+      "centered_mae_pp": 5.411663755304872,
+      "national_mae_pp": 4.116223915788813,
+      "canton_mae_pp": 5.877991733235247
+    },
+    {
+      "variant": "v41",
+      "vote_date": "2024-09-22",
+      "mae_pp": 7.061969196723329,
+      "centered_mae_pp": 4.1226220132521965,
+      "national_mae_pp": 4.394799841093262,
+      "canton_mae_pp": 5.226499102292461
+    },
+    {
+      "variant": "v41",
+      "vote_date": "2024-11-24",
+      "mae_pp": 9.444815586774169,
+      "centered_mae_pp": 5.469177136530045,
+      "national_mae_pp": 5.309314387879975,
+      "canton_mae_pp": 7.66961033205823
+    }
+  ],
+  "coverage": [
+    {
+      "vote_id": "6620",
+      "vote_key": "6620",
+      "vote_date": "2023-06-18",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.6553846153846155,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6630",
+      "vote_key": "6630",
+      "vote_date": "2023-06-18",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.5723076923076924,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6640",
+      "vote_key": "6640",
+      "vote_date": "2023-06-18",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.6430769230769231,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6650",
+      "vote_key": "6650",
+      "vote_date": "2024-03-03",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.4648148148148149,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6660",
+      "vote_key": "6660",
+      "vote_date": "2024-03-03",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.3011111111111111,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6670",
+      "vote_key": "6670",
+      "vote_date": "2024-06-09",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.4544827586206896,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6680",
+      "vote_key": "6680",
+      "vote_date": "2024-06-09",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.326551724137931,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6690",
+      "vote_key": "6690",
+      "vote_date": "2024-06-09",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.18206896551724136,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6700",
+      "vote_key": "6700",
+      "vote_date": "2024-06-09",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.7148275862068966,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6710",
+      "vote_key": "6710",
+      "vote_date": "2024-09-22",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.4192592592592593,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6720",
+      "vote_key": "6720",
+      "vote_date": "2024-09-22",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.36296296296296293,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6730",
+      "vote_key": "6730",
+      "vote_date": "2024-11-24",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.4359259259259259,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6740",
+      "vote_key": "6740",
+      "vote_date": "2024-11-24",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.42333333333333334,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6750",
+      "vote_key": "6750",
+      "vote_date": "2024-11-24",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.39740740740740743,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    },
+    {
+      "vote_id": "6760",
+      "vote_key": "6760",
+      "vote_date": "2024-11-24",
+      "poll_available": true,
+      "waves": 2,
+      "national_target": 0.48037037037037045,
+      "language_available": false,
+      "settlement_available": false,
+      "brochure_available": true
+    }
+  ],
+  "strict_forecast_ready": false,
+  "independent_final_test": false
+}

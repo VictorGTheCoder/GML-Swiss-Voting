@@ -1,0 +1,6 @@
+claim_id,location,claim_type,claim_summary,evidence_ids,support_level,alignment_issue,limitation,requested_action
+R001,Résumé,primary_outcome,"MAE macro-objet de 6.95042781 et 8.46013871 points",E6;E7,supported,none,"Calcul indépendant sur 138868 et 31575 lignes archivées",
+R002,Section 4.1,secondary_outcome,"Médianes de 6.37643 et 8.04153 points et écarts-types de 2.47973 et 3.23364",E6;E7,supported,none,"Dispersion entre objets et dates dépendantes",
+R003,Section 3.4,methods,Marges constituées de contrastes entre trois groupes,E5,supported,none,,"Préciser la normalisation parmi les décidés et le recalage par bissection"
+R004,Section 4.1,secondary_outcome,"Le bilan de départ décrit une sous-dispersion des profils communaux",E6;E7,supported,none,"Les circonscriptions partagent les mêmes objets","Rendre visible la dispersion prédite par rapport à la dispersion observée"
+R005,Conclusion,generalization,Portée rétrospective du test sur cinq dates,E7;E8,supported,none,Période déjà consultée lors de la recherche,

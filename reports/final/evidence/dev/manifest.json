@@ -1,0 +1,186 @@
+{
+  "status": "complete",
+  "strict_forecast_ready": false,
+  "comparison_targets_loaded": false,
+  "configs": [
+    "replay",
+    "national_only",
+    "margins_only",
+    "structural"
+  ],
+  "ablation_scope": "postprocessing only",
+  "no_other_source_certification": true,
+  "coverage": {
+    "reference": 48,
+    "replay": 48,
+    "national_only": 48,
+    "margins_only": 24,
+    "structural": 0
+  },
+  "corpus_sha256": "f9458deb8bba815f1b7ecd7b620bb43559ae874a31733a11bdec7d4ae711f487",
+  "procedure_source_sha256": "3a85f3daee25d8f963737075a7a9e79fb6f43d9397f4fd364809cc0bcc13be04",
+  "source_coverage": {
+    "message_to_parliament_logdays": 277,
+    "parliament_to_vote_logdays": 306,
+    "parliamentary_initiative": 306,
+    "chamber_share_gap": 304,
+    "nr_binary_seat_fraction": 304,
+    "sr_binary_seat_fraction": 304
+  },
+  "selection": [
+    {
+      "fold": "2016-2018",
+      "retained": [
+        "parliamentary_initiative",
+        "chamber_share_gap",
+        "nr_binary_seat_fraction",
+        "sr_binary_seat_fraction"
+      ],
+      "train_coverage": {
+        "parliamentary_initiative": 240,
+        "chamber_share_gap": 238,
+        "nr_binary_seat_fraction": 238,
+        "sr_binary_seat_fraction": 238
+      },
+      "eval_coverage": {
+        "parliamentary_initiative": 30,
+        "chamber_share_gap": 30,
+        "nr_binary_seat_fraction": 30,
+        "sr_binary_seat_fraction": 30
+      }
+    },
+    {
+      "fold": "2019-2020",
+      "retained": [
+        "parliamentary_initiative",
+        "chamber_share_gap",
+        "nr_binary_seat_fraction",
+        "sr_binary_seat_fraction"
+      ],
+      "train_coverage": {
+        "parliamentary_initiative": 270,
+        "chamber_share_gap": 268,
+        "nr_binary_seat_fraction": 268,
+        "sr_binary_seat_fraction": 268
+      },
+      "eval_coverage": {
+        "parliamentary_initiative": 12,
+        "chamber_share_gap": 12,
+        "nr_binary_seat_fraction": 12,
+        "sr_binary_seat_fraction": 12
+      }
+    },
+    {
+      "fold": "2021-2022",
+      "retained": [
+        "parliamentary_initiative",
+        "chamber_share_gap",
+        "nr_binary_seat_fraction",
+        "sr_binary_seat_fraction"
+      ],
+      "train_coverage": {
+        "parliamentary_initiative": 282,
+        "chamber_share_gap": 280,
+        "nr_binary_seat_fraction": 280,
+        "sr_binary_seat_fraction": 280
+      },
+      "eval_coverage": {
+        "parliamentary_initiative": 24,
+        "chamber_share_gap": 24,
+        "nr_binary_seat_fraction": 24,
+        "sr_binary_seat_fraction": 24
+      }
+    }
+  ],
+  "document_evidence_recomputed": false,
+  "isolated_file_inputs": true,
+  "os_level_isolation": false,
+  "prediction_sha256": "d55ad6d76e377570beace99d2a03f0fd10b39a34d3e5def14740f706d556fb0a",
+  "summary": [
+    {
+      "variant": "reference",
+      "objects": 66,
+      "covered_objects": 48,
+      "mae_pp": 7.229527497606816,
+      "centered_mae_pp": 5.370058554693702,
+      "national_mae_pp": 3.775669209992063,
+      "canton_mae_pp": 5.703708259264074,
+      "gain_interval": [
+        0.0,
+        0.0
+      ],
+      "vs_replay_interval": [
+        -0.686575058950465,
+        0.03620932070685717
+      ]
+    },
+    {
+      "variant": "replay",
+      "objects": 66,
+      "covered_objects": 48,
+      "mae_pp": 6.950427808889041,
+      "centered_mae_pp": 5.289253543823442,
+      "national_mae_pp": 3.772388336313257,
+      "canton_mae_pp": 5.493756152418615,
+      "gain_interval": [
+        -0.03620932070685716,
+        0.6865750589504652
+      ],
+      "vs_replay_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "variant": "national_only",
+      "objects": 66,
+      "covered_objects": 48,
+      "mae_pp": 7.344937085893139,
+      "centered_mae_pp": 5.665644838641589,
+      "national_mae_pp": 3.772388336313277,
+      "canton_mae_pp": 5.788734781451499,
+      "gain_interval": [
+        -0.5958122302014277,
+        0.4248058936845163
+      ],
+      "vs_replay_interval": [
+        -0.689298700106872,
+        -0.12912288986665996
+      ]
+    },
+    {
+      "variant": "margins_only",
+      "objects": 66,
+      "covered_objects": 24,
+      "mae_pp": 8.874079281818661,
+      "centered_mae_pp": 5.289253543823442,
+      "national_mae_pp": 6.682627908889097,
+      "canton_mae_pp": 7.703868405740747,
+      "gain_interval": [
+        -3.1264546923922465,
+        -0.23437974059801844
+      ],
+      "vs_replay_interval": [
+        -3.269419904905111,
+        -0.6334807397849188
+      ]
+    },
+    {
+      "variant": "structural",
+      "objects": 66,
+      "covered_objects": 0,
+      "mae_pp": 9.321595094040534,
+      "centered_mae_pp": 5.665644838641589,
+      "national_mae_pp": 6.682627908889106,
+      "canton_mae_pp": 7.9127348817086505,
+      "gain_interval": [
+        -3.610396190031878,
+        -0.6072963346884175
+      ],
+      "vs_replay_interval": [
+        -3.8034222196847125,
+        -1.0291553214708895
+      ]
+    }
+  ]
+}
