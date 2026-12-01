@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from sklearn.impute import SimpleImputer
 from sklearn.linear_model import Ridge
 from threadpoolctl import threadpool_limits
 
@@ -41,6 +42,9 @@ def local_predict(tx, vx, y, proto, kind):
     """One independent regression per observed municipal column; no eval targets."""
     out = np.zeros((len(vx), y.shape[1]))
     if kind == "ridge":
+        # XGBoost accepts missing features natively; Ridge needs train-only imputation.
+        imputer = SimpleImputer(strategy="median", keep_empty_features=True)
+        tx, vx = imputer.fit_transform(tx), imputer.transform(vx)
         # Multioutput ridge with shared design is exactly independent ridge
         # when masks agree; group masks to avoid thousands of redundant solves.
         groups = {}
@@ -98,6 +102,15 @@ def local_self_test():
     np.testing.assert_allclose(assemble(np.array([.5]), np.array([[.1, -.2]]),
                                         np.array([0, 0, 0]), np.array([0, 1, -1])),
                                [.6, .3, .5])
+    x[0, 0] = np.nan
+    x[:, 4] = np.nan
+    p = local_predict(x, x[:3], y, None, "ridge")
+    imp = SimpleImputer(strategy="median", keep_empty_features=True)
+    xx = imp.fit_transform(x)
+    for j in range(3):
+        ok = np.isfinite(y[:, j])
+        expected = Ridge(alpha=100.).fit(xx[ok], y[ok, j]).predict(xx[:3])
+        np.testing.assert_allclose(p[:, j], expected, atol=1e-10)
     print("LOCAL_SELF_TEST passed", flush=True)
 
 METRICS = ("mae_pp", "centered_mae_pp", "national_mae_pp", "canton_mae_pp")
