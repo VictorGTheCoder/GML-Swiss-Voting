@@ -1,0 +1,2402 @@
+{
+  "version": "V36.2-batch-01",
+  "status": "candidate_only",
+  "artifact": {
+    "id": 15389142695,
+    "run_id": 46440304183,
+    "sha256": "355b112c367e847fbf6bd65425c0c56001d7e667b3275d1c319d102af4966efd",
+    "verified_zip_and_corpus_sha256": true,
+    "exact_keys_dates": 20
+  },
+  "taxonomy": {
+    "direction": [
+      "introduire",
+      "supprimer",
+      "étendre",
+      "restreindre",
+      "augmenter",
+      "diminuer",
+      "maintenir",
+      "réallouer",
+      "mixte",
+      null
+    ],
+    "fields": "theme, subtheme, instrument, direction, scope, article, printed_page, numbers(value/unit/meaning), conditions; null if unknown",
+    "rule": "direction porte sur instrument juridique, pas intention politique; aucune cible; ne pas assimiler le titre ou la recommandation au texte soumis."
+  },
+  "counts": {
+    "pilot_candidate": 58,
+    "first_read_pending": 190,
+    "first_read_batch_01": 9
+  },
+  "old_candidates_to_reaudit": 104,
+  "admitted": 0,
+  "notes": [
+    "3060: acte à deux textes, preuve pré-scrutin de la portée non relue; brochure BK inaccessible au rendu, ne pas choisir automatiquement art. 1 ou 2.",
+    "4550: extraction corrompue, alternative FR ou OCR requise; ne pas utiliser le texte garbled.",
+    "Les périodes ne sont pas des partitions exactes train/extension: assignation par clés du magasin historique encore nécessaire.",
+    "Aucune nouvelle acquisition PDF ni relance de workflow. Archive de travail récupérée pour annotation; pas de scans ou texte brut publié.",
+    "Revue indépendante et vérification de publication manquante restent obligatoires; aucune admission ni benchmark."
+  ],
+  "candidates": [
+    {
+      "vote_id": "3150",
+      "vote_date": "1983-12-04",
+      "theme": "nationalité",
+      "publication_date": "1983-07-05",
+      "text_sha256": "9e27e361fe609986f16982a35974be568052d3e0b6ef46f12a2153b657c90fcd",
+      "source_url": "https://swissvotes.ch/vote/315.00/abstimmungstext-de.pdf",
+      "effects": [
+        {
+          "subtheme": "naturalisation facilitée",
+          "instrument": "compétence constitutionnelle",
+          "direction": "étendre",
+          "scope": "Permettre à la Confédération de faciliter la naturalisation des jeunes étrangers ayant grandi en Suisse, des réfugiés et des apatrides.",
+          "article": "I, art. 44bis",
+          "printed_page": 705,
+          "numbers": [],
+          "conditions": "Intégration aux conditions suisses; renumérotation si entrée en vigueur conjointe de l'autre arrêté du 24 juin 1983."
+        }
+      ],
+      "review_note": "Revue indépendante à faire; texte mécanique OK.",
+      "scope_source": null,
+      "semantic_review": "first_read",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "3250",
+      "vote_date": "1984-12-02",
+      "theme": "justice",
+      "publication_date": "1984-07-03",
+      "text_sha256": "b754bcbc1a95b31fa12157244c82bc763b3930c9cd921797cf732cfe4e2c7205",
+      "source_url": "https://swissvotes.ch/vote/325.00/abstimmungstext-de.pdf",
+      "effects": [
+        {
+          "subtheme": "aide aux victimes",
+          "instrument": "obligation publique",
+          "direction": "introduire",
+          "scope": "Confédération et cantons doivent assurer une aide aux victimes d'infractions contre la vie et l'intégrité corporelle.",
+          "article": "arrêté art. 2, art. 64ter",
+          "printed_page": 805,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "indemnisation des victimes",
+          "instrument": "prestation conditionnelle",
+          "direction": "introduire",
+          "scope": "Indemnisation équitable si la victime rencontre des difficultés économiques consécutives à l'infraction.",
+          "article": "arrêté art. 2, art. 64ter",
+          "printed_page": 805,
+          "numbers": [],
+          "conditions": null
+        }
+      ],
+      "review_note": "Brochure officielle p.12–13: initiative retirée, seul contre-projet soumis; screenshot inaccessible. Ne pas encoder l'art. 1.",
+      "scope_source": "https://www.bk.admin.ch/dam/bk/fr/dokumente/Abstimmungsbuechlein/erlaeuterungen_desbundesrates02121984.pdf.download.pdf/explications_du_conseilfederal02121984.pdf",
+      "semantic_review": "first_read",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "3540",
+      "vote_date": "1988-12-04",
+      "theme": "travail",
+      "publication_date": "1988-03-29",
+      "text_sha256": "76007ee2ed39d378fb3a29b387ccc53790b8d9a9bea659c79462f5ff5ace9a00",
+      "source_url": "https://swissvotes.ch/vote/354.00/abstimmungstext-de.pdf",
+      "effects": [
+        {
+          "subtheme": "durée du travail",
+          "instrument": "norme de durée",
+          "direction": "diminuer",
+          "scope": "Réduire progressivement la durée maximale hebdomadaire ou la moyenne hebdomadaire des catégories de salariés visées.",
+          "article": "art. 34ter al. 3 et disp. trans. art. 19 al. 1–2",
+          "printed_page": 1427,
+          "numbers": [
+            {
+              "value": 2,
+              "unit": "heures/an",
+              "meaning": "réduction annuelle"
+            },
+            {
+              "value": 40,
+              "unit": "heures/semaine",
+              "meaning": "objectif"
+            },
+            {
+              "value": 1,
+              "unit": "an",
+              "meaning": "première réduction après acceptation"
+            }
+          ],
+          "conditions": null
+        },
+        {
+          "subtheme": "salaire",
+          "instrument": "garantie de revenu",
+          "direction": "maintenir",
+          "scope": "Interdire une baisse du salaire hebdomadaire résultant de cette réduction.",
+          "article": "disp. trans. art. 19 al. 3–4",
+          "printed_page": 1427,
+          "numbers": [],
+          "conditions": "Réductions légales supplémentaires réservées."
+        }
+      ],
+      "review_note": "Contrôle mécanique non passé; relire page finale.",
+      "scope_source": null,
+      "semantic_review": "first_read",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "3960",
+      "vote_date": "1993-09-26",
+      "theme": "travail",
+      "publication_date": "1993-07-06",
+      "text_sha256": "dd3d4559f6c752d04bb5754f4c3ae240465e7d4ab470379336a041849dadc03e",
+      "source_url": "https://swissvotes.ch/vote/396.00/abstimmungstext-de.pdf",
+      "effects": [
+        {
+          "subtheme": "jours fériés",
+          "instrument": "norme de calendrier",
+          "direction": "introduire",
+          "scope": "Faire du 1er août un jour férié fédéral sur tout le territoire, assimilé au dimanche en droit du travail.",
+          "article": "art. 116bis",
+          "printed_page": 871,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "jours fériés",
+          "instrument": "exception de comptabilisation",
+          "direction": "introduire",
+          "scope": "Ne pas imputer ce jour au contingent des jours fériés de la loi sur le travail; règlement provisoire par ordonnance.",
+          "article": "disp. trans. art. 20",
+          "printed_page": 871,
+          "numbers": [
+            {
+              "value": 3,
+              "unit": "ans",
+              "meaning": "délai de mise en vigueur après acceptation"
+            }
+          ],
+          "conditions": null
+        }
+      ],
+      "review_note": "Contrôle mécanique non passé; relire page finale.",
+      "scope_source": null,
+      "semantic_review": "first_read",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "4440",
+      "vote_date": "1998-09-27",
+      "theme": "protection sociale",
+      "publication_date": "1997-12-31",
+      "text_sha256": "1f60d75838a54f68217932a0eb194300d3d14819a97b83780ca8434448078f0d",
+      "source_url": "https://swissvotes.ch/vote/444.00/abstimmungstext-de.pdf",
+      "effects": [
+        {
+          "subtheme": "âge de référence AVS",
+          "instrument": "seuil légal",
+          "direction": "diminuer",
+          "scope": "Remplacer 64 par 62 ans dans les quatre dispositions citées de la dixième révision AVS.",
+          "article": "disp. trans. art. 23 al. 1 ch. 1",
+          "printed_page": 1606,
+          "numbers": [
+            {
+              "value": 64,
+              "unit": "ans",
+              "meaning": "ancien seuil dans dispositions citées"
+            },
+            {
+              "value": 62,
+              "unit": "ans",
+              "meaning": "nouveau seuil"
+            }
+          ],
+          "conditions": null
+        },
+        {
+          "subtheme": "anticipation de rente",
+          "instrument": "prestation conditionnelle",
+          "direction": "mixte",
+          "scope": "Permettre aux hommes une anticipation de rente d'un ou deux ans; exclure les rentes pour enfants durant l'anticipation, réduire les rentes concernées selon principes actuariels.",
+          "article": "art. 23 al. 1 ch. 2–3",
+          "printed_page": 1606,
+          "numbers": [
+            {
+              "value": 1,
+              "unit": "an",
+              "meaning": "anticipation"
+            },
+            {
+              "value": 2,
+              "unit": "ans",
+              "meaning": "anticipation alternative"
+            }
+          ],
+          "conditions": "Disposition complémentaire p.1607: introduction à 63 ans pour hommes quatre ans après entrée en vigueur; applicable jusqu'à la 11e révision."
+        }
+      ],
+      "review_note": "Revue de la loi antérieure nécessaire pour détailler les quatre renvois.",
+      "scope_source": null,
+      "semantic_review": "first_read",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "4780",
+      "vote_date": "2001-06-10",
+      "theme": "défense",
+      "publication_date": "2000-10-17",
+      "text_sha256": "d09da0ae9aa249f6967e675c8870ce496b060d226d0505f7097b219311793699",
+      "source_url": "https://swissvotes.ch/vote/478.00/abstimmungstext-de.pdf",
+      "effects": [
+        {
+          "subtheme": "coopération militaire",
+          "instrument": "compétence conventionnelle",
+          "direction": "introduire",
+          "scope": "Autoriser des accords d'instruction militaire à l'étranger, en Suisse avec des troupes étrangères et exercices communs; délégation possible au département.",
+          "article": "art. 48a",
+          "printed_page": 5142,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "statut des militaires",
+          "instrument": "compétence conventionnelle",
+          "direction": "introduire",
+          "scope": "Autoriser les accords sur le statut de militaires temporairement présents à l'étranger ou en Suisse, y compris dérogations limitées en responsabilité, juridiction et import/export.",
+          "article": "art. 150a",
+          "printed_page": 5143,
+          "numbers": [],
+          "conditions": "Ne pas porter atteinte au statut juridique des particuliers en Suisse en matière de responsabilité."
+        }
+      ],
+      "review_note": "Publication explicite p.5143; contrôle AFS non applicable; revue indépendante requise.",
+      "scope_source": null,
+      "semantic_review": "first_read",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "4880",
+      "vote_date": "2002-06-02",
+      "theme": "santé",
+      "publication_date": null,
+      "text_sha256": "24431bedf128f4c01b50dd8d8edb1f06c3b2dc63e8af0ad1eb1cb85fe4c859ae",
+      "source_url": "https://swissvotes.ch/vote/488.00/abstimmungstext-de.pdf",
+      "effects": [
+        {
+          "subtheme": "interruption de grossesse",
+          "instrument": "interdiction pénale",
+          "direction": "restreindre",
+          "scope": "Punir la mise à mort de l'enfant à naître ou la contribution déterminante, sauf danger vital aigu d'origine physique non évitable autrement pour la mère.",
+          "article": "art. 10a al. 2 let. a et art. 197",
+          "printed_page": 6486,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "pression sur la grossesse",
+          "instrument": "interdiction",
+          "direction": "introduire",
+          "scope": "Interdire toute pression visant la mise à mort de l'enfant à naître.",
+          "article": "art. 10a al. 2 let. b",
+          "printed_page": 6487,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "adoption",
+          "instrument": "condition de consentement",
+          "direction": "étendre",
+          "scope": "En cas de grossesse consécutive à la violence, permettre à la mère seule de consentir à l'adoption dès constat de grossesse.",
+          "article": "art. 10a al. 2 let. c",
+          "printed_page": 6487,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "aide à la maternité",
+          "instrument": "obligation publique",
+          "direction": "introduire",
+          "scope": "Imposer aux cantons une aide en cas de détresse liée à la grossesse, délégable à des institutions privées.",
+          "article": "art. 10a al. 1 et 2 let. d",
+          "printed_page": 6487,
+          "numbers": [],
+          "conditions": null
+        }
+      ],
+      "review_note": "Date de publication inconnue; vérifier FF 2001/2002 p.6486–6487, jamais utiliser la date d'acte comme publication.",
+      "scope_source": null,
+      "semantic_review": "first_read",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "6090",
+      "vote_date": "2017-02-12",
+      "theme": "nationalité",
+      "publication_date": null,
+      "text_sha256": "c81fa593bde46990ff76cafdc9751f1c027115ae2cf14b89a0255bddaf911d1b",
+      "source_url": "https://swissvotes.ch/vote/609.00/abstimmungstext-de.pdf",
+      "effects": [
+        {
+          "subtheme": "naturalisation facilitée",
+          "instrument": "obligation constitutionnelle",
+          "direction": "étendre",
+          "scope": "La Confédération facilite la naturalisation des personnes de troisième génération étrangère et des enfants apatrides.",
+          "article": "art. 38 al. 3",
+          "printed_page": 7581,
+          "numbers": [],
+          "conditions": "Ne pas importer les conditions détaillées de la loi d'exécution non reproduite dans cet arrêté."
+        }
+      ],
+      "review_note": "Date de publication inconnue; FF 2016 p.7581–7582.",
+      "scope_source": null,
+      "semantic_review": "first_read",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "6230",
+      "vote_date": "2018-11-25",
+      "theme": "agriculture",
+      "publication_date": null,
+      "text_sha256": "cb63df78aa857f2a562843207c2b26f4b148260334893798f69d9a96de4b3f8b",
+      "source_url": "https://swissvotes.ch/vote/623.00/abstimmungstext-de.pdf",
+      "effects": [
+        {
+          "subtheme": "bien-être animal",
+          "instrument": "incitation financière",
+          "direction": "étendre",
+          "scope": "Soutenir financièrement les détenteurs de vaches, taureaux reproducteurs, chèvres et boucs reproducteurs tant que les animaux adultes portent leurs cornes.",
+          "article": "art. 104 al. 3 let. b",
+          "printed_page": 3499,
+          "numbers": [],
+          "conditions": "Aucun montant fixé dans le texte."
+        }
+      ],
+      "review_note": "Date de publication inconnue; FF 2018 p.3499–3500.",
+      "scope_source": null,
+      "semantic_review": "first_read",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false
+    }
+  ],
+  "roster": [
+    {
+      "vote_id": "3590",
+      "vote_date": "1990-04-01",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3600",
+      "vote_date": "1990-04-01",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3610",
+      "vote_date": "1990-04-01",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3620",
+      "vote_date": "1990-04-01",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3630",
+      "vote_date": "1990-04-01",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3640",
+      "vote_date": "1990-04-01",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3650",
+      "vote_date": "1990-09-23",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3660",
+      "vote_date": "1990-09-23",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3670",
+      "vote_date": "1990-09-23",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3680",
+      "vote_date": "1990-09-23",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3690",
+      "vote_date": "1991-03-03",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3700",
+      "vote_date": "1991-03-03",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3710",
+      "vote_date": "1991-06-02",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3720",
+      "vote_date": "1991-06-02",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3730",
+      "vote_date": "1992-02-16",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3740",
+      "vote_date": "1992-02-16",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3750",
+      "vote_date": "1992-05-17",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3760",
+      "vote_date": "1992-05-17",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3770",
+      "vote_date": "1992-05-17",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3780",
+      "vote_date": "1992-05-17",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3790",
+      "vote_date": "1992-05-17",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3800",
+      "vote_date": "1992-05-17",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3810",
+      "vote_date": "1992-05-17",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3820",
+      "vote_date": "1992-09-27",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3840",
+      "vote_date": "1992-09-27",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3850",
+      "vote_date": "1992-09-27",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3860",
+      "vote_date": "1992-09-27",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3870",
+      "vote_date": "1992-09-27",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3890",
+      "vote_date": "1993-03-07",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3900",
+      "vote_date": "1993-03-07",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3910",
+      "vote_date": "1993-03-07",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3930",
+      "vote_date": "1993-06-06",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3990",
+      "vote_date": "1993-11-28",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4000",
+      "vote_date": "1993-11-28",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4010",
+      "vote_date": "1993-11-28",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4020",
+      "vote_date": "1993-11-28",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4030",
+      "vote_date": "1993-11-28",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4040",
+      "vote_date": "1993-11-28",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4050",
+      "vote_date": "1994-02-20",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4060",
+      "vote_date": "1994-02-20",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4070",
+      "vote_date": "1994-02-20",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4160",
+      "vote_date": "1994-12-04",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4180",
+      "vote_date": "1995-03-12",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4200",
+      "vote_date": "1995-03-12",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4220",
+      "vote_date": "1995-06-25",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4230",
+      "vote_date": "1995-06-25",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4270",
+      "vote_date": "1996-03-10",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4280",
+      "vote_date": "1996-03-10",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4290",
+      "vote_date": "1996-03-10",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4380",
+      "vote_date": "1997-09-28",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4540",
+      "vote_date": "1999-06-13",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4580",
+      "vote_date": "1999-06-13",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4620",
+      "vote_date": "2000-03-12",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4690",
+      "vote_date": "2000-11-26",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4700",
+      "vote_date": "2000-11-26",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "6170",
+      "vote_date": "2018-03-04",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6530",
+      "vote_date": "2022-02-13",
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "3060",
+      "vote_date": "1981-06-14",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3070",
+      "vote_date": "1981-06-14",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3080",
+      "vote_date": "1981-11-29",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3090",
+      "vote_date": "1982-06-06",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3100",
+      "vote_date": "1982-06-06",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3111",
+      "vote_date": "1982-11-28",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3112",
+      "vote_date": "1982-11-28",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3120",
+      "vote_date": "1983-02-27",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3130",
+      "vote_date": "1983-02-27",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3140",
+      "vote_date": "1983-12-04",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3150",
+      "vote_date": "1983-12-04",
+      "shard": 0,
+      "status": "first_read_batch_01",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3160",
+      "vote_date": "1984-02-26",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3170",
+      "vote_date": "1984-02-26",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3180",
+      "vote_date": "1984-02-26",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3190",
+      "vote_date": "1984-05-20",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3200",
+      "vote_date": "1984-05-20",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3210",
+      "vote_date": "1984-09-23",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3220",
+      "vote_date": "1984-09-23",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3230",
+      "vote_date": "1984-12-02",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3240",
+      "vote_date": "1984-12-02",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3250",
+      "vote_date": "1984-12-02",
+      "shard": 0,
+      "status": "first_read_batch_01",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3260",
+      "vote_date": "1985-03-10",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3270",
+      "vote_date": "1985-03-10",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3280",
+      "vote_date": "1985-03-10",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3290",
+      "vote_date": "1985-03-10",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3300",
+      "vote_date": "1985-06-09",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3310",
+      "vote_date": "1985-06-09",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3320",
+      "vote_date": "1985-06-09",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3330",
+      "vote_date": "1985-06-09",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3340",
+      "vote_date": "1985-09-22",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3350",
+      "vote_date": "1985-09-22",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3360",
+      "vote_date": "1985-09-22",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3370",
+      "vote_date": "1985-12-01",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3380",
+      "vote_date": "1986-03-16",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3391",
+      "vote_date": "1986-09-28",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3392",
+      "vote_date": "1986-09-28",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3400",
+      "vote_date": "1986-09-28",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3410",
+      "vote_date": "1986-09-28",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3420",
+      "vote_date": "1986-12-07",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3430",
+      "vote_date": "1986-12-07",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3440",
+      "vote_date": "1987-04-05",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3450",
+      "vote_date": "1987-04-05",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3460",
+      "vote_date": "1987-04-05",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3470",
+      "vote_date": "1987-04-05",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3480",
+      "vote_date": "1987-12-06",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3490",
+      "vote_date": "1987-12-06",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3500",
+      "vote_date": "1987-12-06",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3510",
+      "vote_date": "1988-06-12",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3520",
+      "vote_date": "1988-06-12",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3530",
+      "vote_date": "1988-12-04",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3540",
+      "vote_date": "1988-12-04",
+      "shard": 0,
+      "status": "first_read_batch_01",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3550",
+      "vote_date": "1988-12-04",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3560",
+      "vote_date": "1989-06-04",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3570",
+      "vote_date": "1989-11-26",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3580",
+      "vote_date": "1989-11-26",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3830",
+      "vote_date": "1992-09-27",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3880",
+      "vote_date": "1992-12-06",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3920",
+      "vote_date": "1993-06-06",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3940",
+      "vote_date": "1993-09-26",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3950",
+      "vote_date": "1993-09-26",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3960",
+      "vote_date": "1993-09-26",
+      "shard": 0,
+      "status": "first_read_batch_01",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3970",
+      "vote_date": "1993-09-26",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "3980",
+      "vote_date": "1993-09-26",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4080",
+      "vote_date": "1994-02-20",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4090",
+      "vote_date": "1994-02-20",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4100",
+      "vote_date": "1994-06-12",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4110",
+      "vote_date": "1994-06-12",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4120",
+      "vote_date": "1994-06-12",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4130",
+      "vote_date": "1994-09-25",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4140",
+      "vote_date": "1994-09-25",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4150",
+      "vote_date": "1994-12-04",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4170",
+      "vote_date": "1994-12-04",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4190",
+      "vote_date": "1995-03-12",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4210",
+      "vote_date": "1995-03-12",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4240",
+      "vote_date": "1995-06-25",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4250",
+      "vote_date": "1996-03-10",
+      "shard": 5,
+      "status": "pilot_candidate",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4260",
+      "vote_date": "1996-03-10",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4300",
+      "vote_date": "1996-06-09",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4310",
+      "vote_date": "1996-06-09",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4320",
+      "vote_date": "1996-12-01",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4330",
+      "vote_date": "1996-12-01",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4340",
+      "vote_date": "1997-06-08",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4350",
+      "vote_date": "1997-06-08",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4360",
+      "vote_date": "1997-06-08",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4370",
+      "vote_date": "1997-09-28",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4390",
+      "vote_date": "1998-06-07",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4400",
+      "vote_date": "1998-06-07",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4410",
+      "vote_date": "1998-06-07",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4420",
+      "vote_date": "1998-09-27",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4430",
+      "vote_date": "1998-09-27",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4440",
+      "vote_date": "1998-09-27",
+      "shard": 0,
+      "status": "first_read_batch_01",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4450",
+      "vote_date": "1998-11-29",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4460",
+      "vote_date": "1998-11-29",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4470",
+      "vote_date": "1998-11-29",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4480",
+      "vote_date": "1998-11-29",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4490",
+      "vote_date": "1999-02-07",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4500",
+      "vote_date": "1999-02-07",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4510",
+      "vote_date": "1999-02-07",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4520",
+      "vote_date": "1999-02-07",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4530",
+      "vote_date": "1999-04-18",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4550",
+      "vote_date": "1999-06-13",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4560",
+      "vote_date": "1999-06-13",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4570",
+      "vote_date": "1999-06-13",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4590",
+      "vote_date": "2000-03-12",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4600",
+      "vote_date": "2000-03-12",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4610",
+      "vote_date": "2000-03-12",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4630",
+      "vote_date": "2000-03-12",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4640",
+      "vote_date": "2000-05-21",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4651",
+      "vote_date": "2000-09-24",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4652",
+      "vote_date": "2000-09-24",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4660",
+      "vote_date": "2000-09-24",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4670",
+      "vote_date": "2000-09-24",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4680",
+      "vote_date": "2000-09-24",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4710",
+      "vote_date": "2000-11-26",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4720",
+      "vote_date": "2000-11-26",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4730",
+      "vote_date": "2000-11-26",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4740",
+      "vote_date": "2001-03-04",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4750",
+      "vote_date": "2001-03-04",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4760",
+      "vote_date": "2001-03-04",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4770",
+      "vote_date": "2001-06-10",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4780",
+      "vote_date": "2001-06-10",
+      "shard": 0,
+      "status": "first_read_batch_01",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4790",
+      "vote_date": "2001-06-10",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4800",
+      "vote_date": "2001-12-02",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4810",
+      "vote_date": "2001-12-02",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4820",
+      "vote_date": "2001-12-02",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4830",
+      "vote_date": "2001-12-02",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4840",
+      "vote_date": "2001-12-02",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4850",
+      "vote_date": "2002-03-03",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4860",
+      "vote_date": "2002-03-03",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4870",
+      "vote_date": "2002-06-02",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4880",
+      "vote_date": "2002-06-02",
+      "shard": 0,
+      "status": "first_read_batch_01",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4891",
+      "vote_date": "2002-09-22",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4892",
+      "vote_date": "2002-09-22",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4900",
+      "vote_date": "2002-09-22",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4910",
+      "vote_date": "2002-11-24",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4920",
+      "vote_date": "2002-11-24",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4930",
+      "vote_date": "2003-02-09",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4940",
+      "vote_date": "2003-02-09",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4950",
+      "vote_date": "2003-05-18",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4960",
+      "vote_date": "2003-05-18",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4970",
+      "vote_date": "2003-05-18",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4980",
+      "vote_date": "2003-05-18",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "4990",
+      "vote_date": "2003-05-18",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5000",
+      "vote_date": "2003-05-18",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5010",
+      "vote_date": "2003-05-18",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5020",
+      "vote_date": "2003-05-18",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5030",
+      "vote_date": "2003-05-18",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5040",
+      "vote_date": "2004-02-08",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5050",
+      "vote_date": "2004-02-08",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5060",
+      "vote_date": "2004-02-08",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5070",
+      "vote_date": "2004-05-16",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5080",
+      "vote_date": "2004-05-16",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5090",
+      "vote_date": "2004-05-16",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5100",
+      "vote_date": "2004-09-26",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5110",
+      "vote_date": "2004-09-26",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5120",
+      "vote_date": "2004-09-26",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5130",
+      "vote_date": "2004-09-26",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5140",
+      "vote_date": "2004-11-28",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5150",
+      "vote_date": "2004-11-28",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5160",
+      "vote_date": "2004-11-28",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "5340",
+      "vote_date": "2008-06-01",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "pre_validation_train_or_extension"
+    },
+    {
+      "vote_id": "6000",
+      "vote_date": "2016-06-05",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6010",
+      "vote_date": "2016-06-05",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6020",
+      "vote_date": "2016-06-05",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6030",
+      "vote_date": "2016-06-05",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6040",
+      "vote_date": "2016-06-05",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6050",
+      "vote_date": "2016-09-25",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6060",
+      "vote_date": "2016-09-25",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6070",
+      "vote_date": "2016-09-25",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6080",
+      "vote_date": "2016-11-27",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6090",
+      "vote_date": "2017-02-12",
+      "shard": 0,
+      "status": "first_read_batch_01",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6100",
+      "vote_date": "2017-02-12",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6110",
+      "vote_date": "2017-02-12",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6120",
+      "vote_date": "2017-05-21",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6160",
+      "vote_date": "2018-03-04",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6190",
+      "vote_date": "2018-06-10",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6200",
+      "vote_date": "2018-09-23",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6210",
+      "vote_date": "2018-09-23",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6220",
+      "vote_date": "2018-09-23",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6230",
+      "vote_date": "2018-11-25",
+      "shard": 0,
+      "status": "first_read_batch_01",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6240",
+      "vote_date": "2018-11-25",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6250",
+      "vote_date": "2018-11-25",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6260",
+      "vote_date": "2019-02-10",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6360",
+      "vote_date": "2020-11-29",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6370",
+      "vote_date": "2020-11-29",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6380",
+      "vote_date": "2021-03-07",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6390",
+      "vote_date": "2021-03-07",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6400",
+      "vote_date": "2021-03-07",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6460",
+      "vote_date": "2021-09-26",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6470",
+      "vote_date": "2021-09-26",
+      "shard": 0,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6480",
+      "vote_date": "2021-11-28",
+      "shard": 1,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6490",
+      "vote_date": "2021-11-28",
+      "shard": 2,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6500",
+      "vote_date": "2021-11-28",
+      "shard": 3,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6510",
+      "vote_date": "2022-02-13",
+      "shard": 4,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6520",
+      "vote_date": "2022-02-13",
+      "shard": 5,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6540",
+      "vote_date": "2022-02-13",
+      "shard": 6,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6550",
+      "vote_date": "2022-05-15",
+      "shard": 7,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6560",
+      "vote_date": "2022-05-15",
+      "shard": 8,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    },
+    {
+      "vote_id": "6570",
+      "vote_date": "2022-05-15",
+      "shard": 9,
+      "status": "first_read_pending",
+      "admitted": false,
+      "period": "validation_period_2016_2022"
+    }
+  ]
+}

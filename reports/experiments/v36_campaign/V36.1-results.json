@@ -1,0 +1,153 @@
+{
+  "version": "V36.1-readback",
+  "date": "2026-11-30",
+  "status": "source_acquisition_complete_candidate_review_pending",
+  "roster": 257,
+  "existing_annotation_candidates_to_reaudit": 104,
+  "reused_documents": 57,
+  "new_pdfs": 200,
+  "new_texts": 199,
+  "extracted_texts": 256,
+  "alternate_text": 1,
+  "source_identified": 257,
+  "publication_evidence": 183,
+  "publication_unresolved": 74,
+  "mechanical_pass": 112,
+  "mechanical_unknown": 8,
+  "pilot_candidate_count": 58,
+  "pilot_candidate_publication_evidence": 57,
+  "remaining_first_semantic_read": 199,
+  "lexical_signals": 2019,
+  "objects_with_signals": 222,
+  "objects_with_signals_or_pilot": 228,
+  "shared_pdf_pairs": [
+    [
+      "3111",
+      "3112"
+    ],
+    [
+      "3391",
+      "3392"
+    ],
+    [
+      "4651",
+      "4652"
+    ],
+    [
+      "4891",
+      "4892"
+    ]
+  ],
+  "run_id": 46440304183,
+  "ci_run": 46440303964,
+  "jobs_completed_successfully": 10,
+  "ci_jobs_successful": 3,
+  "sha256_verified_zip_count": 17,
+  "artifacts": [
+    {
+      "shard": 0,
+      "artifact_id": 15389142695,
+      "sha256": "355b112c367e847fbf6bd65425c0c56001d7e667b3275d1c319d102af4966efd",
+      "attempted": 20,
+      "texts": 20,
+      "publication": 13,
+      "mechanical": 6
+    },
+    {
+      "shard": 1,
+      "artifact_id": 15389960537,
+      "sha256": "f838c2477d0d9eb953860ecfc588daa57a4f1c8cc25066757091733fc7771d13",
+      "attempted": 20,
+      "texts": 20,
+      "publication": 10,
+      "mechanical": 8
+    },
+    {
+      "shard": 2,
+      "artifact_id": 15389715636,
+      "sha256": "d320223eaf8c5d1591f8408154d11439e305a9202f9c1e456e0041b9c17d1e99",
+      "attempted": 20,
+      "texts": 20,
+      "publication": 13,
+      "mechanical": 10
+    },
+    {
+      "shard": 3,
+      "artifact_id": 15388569072,
+      "sha256": "f7140457e71a91a3e588223bff9811184a7154123c38c1dc1ae2509d955462c6",
+      "attempted": 20,
+      "texts": 20,
+      "publication": 12,
+      "mechanical": 6
+    },
+    {
+      "shard": 4,
+      "artifact_id": 15387718884,
+      "sha256": "01b6c1faf882cf30bceedbefc624044c467dfed5e621e009ed76ccdda645f6fc",
+      "attempted": 20,
+      "texts": 20,
+      "publication": 10,
+      "mechanical": 7
+    },
+    {
+      "shard": 5,
+      "artifact_id": 15388634506,
+      "sha256": "588d54793cd63841578e82f1ea40f5276ff7535fd1b6fff8e339e6354fc8f83e",
+      "attempted": 20,
+      "texts": 19,
+      "publication": 12,
+      "mechanical": 7
+    },
+    {
+      "shard": 6,
+      "artifact_id": 15389650838,
+      "sha256": "fa1a360e6675be23482b9426d0e17593bb25d31824aa48ba07151812e4a20cab",
+      "attempted": 20,
+      "texts": 20,
+      "publication": 13,
+      "mechanical": 6
+    },
+    {
+      "shard": 7,
+      "artifact_id": 15389442775,
+      "sha256": "9ee573bbe13de9e2871bb52500a687a3823a7b401bfc8bba4616f10fd4cbc044",
+      "attempted": 20,
+      "texts": 20,
+      "publication": 13,
+      "mechanical": 8
+    },
+    {
+      "shard": 8,
+      "artifact_id": 15388748521,
+      "sha256": "4c0bef73a42dfaee18157a68809db2e0187d6e6d0c33158b7647004fac818f16",
+      "attempted": 20,
+      "texts": 20,
+      "publication": 15,
+      "mechanical": 7
+    },
+    {
+      "shard": 9,
+      "artifact_id": 15389820590,
+      "sha256": "4b153585f7cc120f25d6f16b51444f5364ccae6f55967e642bc61874d1bb3a46",
+      "attempted": 20,
+      "texts": 20,
+      "publication": 15,
+      "mechanical": 7
+    }
+  ],
+  "alternative_4250": {
+    "url": "https://www.parlament.ch/centers/documents/de/VH_91_019.pdf",
+    "printed_page": 92,
+    "act_date": "1995-10-06",
+    "publication_month": "1995-12",
+    "source_reference": "FF 1995 IV 451",
+    "original_pdf_sha256": "d0f6fab9e6f66677192105213c8359388559b5279b97d8572757368f4d127de0",
+    "web_text_verified": true,
+    "visual_render": false
+  },
+  "admitted": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reference_v24_1": 6.950427808889042,
+  "next": "Start with 199 new extracted texts in the 10 artifact archives; produce effect records with exact scope and article anchors. Reaudit the 58 pilot descriptions and 104 older annotations. Resolve 74 publication gaps and all shared-PDF/other counterproject scopes. No repeated successful acquisition. Use official dated sources, preserve uncertainty. Do not benchmark before admission. No 2023+ targets or promotion."
+}
