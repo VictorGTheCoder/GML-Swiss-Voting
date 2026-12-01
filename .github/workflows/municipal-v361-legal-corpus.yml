@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   acquisition:
-    if: github.event.pull_request.head.ref == 'experiment/municipal-v36-legal-corpus-20261130'
+    if: github.event.pull_request.head.ref == 'experiment/V2.3-legal-corpus'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:

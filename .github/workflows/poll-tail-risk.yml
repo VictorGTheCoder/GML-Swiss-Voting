@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
-    if: github.head_ref == 'experiment/robust-poll-tail-risk' || github.ref == 'refs/heads/experiment/robust-poll-tail-risk'
+    if: github.ref == 'refs/heads/dev' || github.head_ref == 'experiment/V2.13-poll-tail-risk' || github.ref == 'refs/heads/experiment/V2.13-poll-tail-risk'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:

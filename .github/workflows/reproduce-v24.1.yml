@@ -1,4 +1,4 @@
-name: V24.1 reference reproduction
+name: V2 reference reproduction (legacy V24.1)
 on:
   workflow_dispatch:
   pull_request:
@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
-    if: github.head_ref == 'V24.1' || github.ref == 'refs/heads/V24.1' || github.ref == 'refs/heads/main'
+    if: github.head_ref == 'V2' || github.ref == 'refs/heads/V2' || github.head_ref == 'V24.1' || github.ref == 'refs/heads/V24.1' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:

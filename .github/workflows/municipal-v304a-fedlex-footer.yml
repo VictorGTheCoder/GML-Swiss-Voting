@@ -2,7 +2,7 @@ name: V30.4a pinned historical Fedlex footer check
 on:
   push:
     branches:
-      - experiment/municipal-prospective-v2-protocol-20261129
+      - experiment/V2.2-prospective-protocol
     paths:
       - .github/workflows/municipal-v304a-fedlex-footer.yml
       - experiments/municipal_v30/recheck_fedlex_footer_v304a.mjs

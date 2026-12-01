@@ -1,4 +1,9 @@
-# Notebooks d'exploration
+# Notebooks
+
+- [V2 (référence stable)](GML_modele_V2.ipynb).
+- [V2.1 (imputation zéro, développement)](GML_modele_V2_1.ipynb) — [mesures](../reports/experiments/v2.1-imputation/README.md).
+
+## Exploration
 
 Ouvrir les notebooks avec l'environnement `swiss-votes-ml`. Ils retrouvent la racine
 via `environment.yml` et lisent les fichiers déjà préparés : aucun téléchargement

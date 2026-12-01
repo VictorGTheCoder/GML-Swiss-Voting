@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
-    if: github.head_ref == 'experiment/output-pca-rank-supervised-residual' || github.ref == 'refs/heads/experiment/output-pca-rank-supervised-residual'
+    if: github.ref == 'refs/heads/dev' || github.head_ref == 'experiment/V2.12-output-geometry' || github.ref == 'refs/heads/experiment/V2.12-output-geometry'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
