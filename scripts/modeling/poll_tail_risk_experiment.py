@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from scipy.optimize import minimize
 from threadpoolctl import threadpool_limits
 
 from scripts.modeling.audit_xgboost_capacity import prepare_fold, reconstruct
@@ -19,10 +20,8 @@ from scripts.modeling.expectations_v101 import REFERENCE, multiscale
 from scripts.modeling.local_profiles_v7 import historical_matrix, metric_basis
 from scripts.modeling.object_profile_v2 import ObjectProfileRegressor
 from scripts.modeling.procedure_v113 import INSTITUTION, RAW, encode_extra, match_procedure
-from scripts.modeling.remaining_priorities_v9 import text_features
 from scripts.modeling.regional_anchor_v8 import shift_to
-from scripts.modeling.spatial_margins_v81 import joint_adjust, observation_system
-from scipy.optimize import minimize
+from scripts.modeling.remaining_priorities_v9 import text_features
 from scripts.modeling.replay_supplement_v294 import scoring_ballots
 from scripts.modeling.robust_v241 import scaled_heads
 from scripts.modeling.semantic_poll_comparison_v4 import paired_date_bootstrap, sha
@@ -30,9 +29,11 @@ from scripts.modeling.semantic_training_v5 import PLAN, prepare_data
 from scripts.modeling.spatial_margins_v81 import (
     CROSSWALK,
     REGIONS,
+    joint_adjust,
     latest_settlement,
     load_regional,
     load_settlement,
+    observation_system,
     regional_target,
 )
 from scripts.modeling.temporal_drift_v6 import recency_weights
@@ -73,8 +74,16 @@ def poll_inputs(v, f, p):
         raise ValueError("Frozen national target differs from latest + capped trend")
     if horizon <= 0 or not np.isfinite([latest, no, undecided, delta, horizon, structural]).all():
         raise ValueError("Invalid available poll")
-    return dict(latest=latest, undecided=undecided, decided=latest/(latest+no),
-                horizon=horizon, trend=trend, delta=delta, structural=structural, frozen=anchor_value)
+    return {
+        "latest": latest,
+        "undecided": undecided,
+        "decided": latest / (latest + no),
+        "horizon": horizon,
+        "trend": trend,
+        "delta": delta,
+        "structural": structural,
+        "frozen": anchor_value,
+    }
 
 
 def adaptive_features(raw):
@@ -125,8 +134,19 @@ def target_variants(raw, beta):
     }
 
 
-VARIANTS = tuple(target_variants(dict(latest=.5,delta=.05,undecided=.05,structural=.5,
-                                      horizon=20.,decided=.53),np.array([.75,0.,0.])))
+VARIANTS = tuple(
+    target_variants(
+        {
+            "latest": .5,
+            "delta": .05,
+            "undecided": .05,
+            "structural": .5,
+            "horizon": 20.,
+            "decided": .53,
+        },
+        np.array([.75, 0., 0.]),
+    )
+)
 
 
 def calibrated_forecasts(raw, beta, p, v, lm, um):
@@ -143,10 +163,16 @@ def tail_metrics(g):
     a = g.mae_pp.to_numpy(float)
     n = g.national_mae_pp.to_numpy(float)
     k = max(1, int(np.ceil(.1*len(a))))
-    return dict(rmse_object_mae=float(np.sqrt(np.mean(a*a))), p90_object_mae=float(np.quantile(a,.9)),
-                worst10_mean=float(np.sort(a)[-k:].mean()), max_object_mae=float(a.max()),
-                objects_over10=int((a>10).sum()), objects_over15=int((a>15).sum()),
-                national_over10=int((n>10).sum()), max_national_error=float(n.max()))
+    return {
+        "rmse_object_mae": float(np.sqrt(np.mean(a * a))),
+        "p90_object_mae": float(np.quantile(a, .9)),
+        "worst10_mean": float(np.sort(a)[-k:].mean()),
+        "max_object_mae": float(a.max()),
+        "objects_over10": int((a > 10).sum()),
+        "objects_over15": int((a > 15).sum()),
+        "national_over10": int((n > 10).sum()),
+        "max_national_error": float(n.max()),
+    }
 
 
 def run(base, acquisition, old_acquisition, fusion, frozen, output, auxiliary, sources, scoring):
@@ -415,7 +441,15 @@ def self_test():
                 pass
             else:
                 raise AssertionError("Changed input accepted")
-    raw = dict(latest=.5, delta=.12, undecided=.1, structural=.6, horizon=30., trend=True, decided=.55)
+    raw = {
+        "latest": .5,
+        "delta": .12,
+        "undecided": .1,
+        "structural": .6,
+        "horizon": 30.,
+        "trend": True,
+        "decided": .55,
+    }
     assert target_variants(raw,np.array([.75,0.,0.]))["trend_cap5"] == .55
     assert target_variants(raw,np.array([.75,0.,0.]))["latest_no_trend"] == .5
     day=pd.Timestamp("2020-01-01")

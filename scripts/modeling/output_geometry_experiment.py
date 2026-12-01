@@ -4,14 +4,14 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 import pandas as pd
-from threadpoolctl import threadpool_limits
-from sklearn.linear_model import Ridge
 from sklearn.impute import SimpleImputer
+from sklearn.linear_model import Ridge
 from sklearn.utils.extmath import randomized_svd
-from types import SimpleNamespace
+from threadpoolctl import threadpool_limits
 
 from scripts.modeling.audit_xgboost_capacity import prepare_fold, reconstruct
 from scripts.modeling.auxiliary_store_v295c import checked
