@@ -62,3 +62,8 @@ jobs:
           tests/test_enrichment_experiment_v3_review.py
           tests/test_poll_timing_sensitivity_v3.py
           tests/test_robust_v241.py
+          tests/test_data_quality_audit.py
+          tests/test_data_quality_features.py
+          tests/test_data_quality_experiment.py
+          tests/test_text_coverage_audit.py
+

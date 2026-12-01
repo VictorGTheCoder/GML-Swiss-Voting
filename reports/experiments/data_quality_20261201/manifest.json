@@ -1,0 +1,332 @@
+{
+  "status": "complete",
+  "reference_commit": "37ca7bfe7757e37f76e1d0225f3af20f8c4885d9",
+  "worktree_head": "34211e3bcad234487f5044f26bcbd5621dc042f6",
+  "code_sha256": {
+    "experiments/data_quality_20261201/plan.json": "5c6620f9ec45a8b62ceb8d7cbde5217d3d2d36028bc98220be9b57b0c26873e9",
+    "experiments/municipal_v5/plan.json": "1a9170b987d8f90ff07371212b80cb15c8aa12b822d0208b269a6ee3a2441ced",
+    "scripts/modeling/data_quality_experiment.py": "ce8ef8863ff00ea26f5958186da5436f3b6c2e28b79efe8c0ab38a4c88f5b174",
+    "scripts/modeling/data_quality_features.py": "b5c8c9781218c203cea7b3f6356cc163ce4c0e57775a26a3b618239fc1d16fc2",
+    "scripts/modeling/data_quality_audit.py": "be0432e135a70b270d197b8ec071c6af20f93888027e1a058c1adaa42a3544e1"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "xgboost": "3.4.1"
+  },
+  "input_projections": {
+    "ofs": {
+      "rows": 966627,
+      "columns": [
+        "municipality_id",
+        "vote_id",
+        "vote_key",
+        "vote_date",
+        "canton",
+        "votes_yes",
+        "votes_no",
+        "is_special_unit",
+        "is_tiebreak_question",
+        "is_provisional",
+        "flag_valid_gt_ballots",
+        "flag_yes_no_gt_valid"
+      ],
+      "projection_sha256": "ddaa165a9fa4ceed8cc096a5eae40516492e6d4ba1975298e93a4b8ce81171a6"
+    },
+    "swissvotes": {
+      "rows": 680,
+      "columns": [
+        "vote_key",
+        "swissvotes_id",
+        "vote_date",
+        "is_tiebreak_question",
+        "rechtsform",
+        "d1e1",
+        "d2e1",
+        "d3e1",
+        "p-fdp",
+        "p-cvp",
+        "p-sps",
+        "p-svp",
+        "p-evp",
+        "p-gps",
+        "p-glp",
+        "p-bdp",
+        "p-mitte",
+        "br-pos",
+        "bv-pos",
+        "nr-pos",
+        "sr-pos",
+        "nrja",
+        "nrnein",
+        "srja",
+        "srnein",
+        "ja-lager",
+        "nein-lager",
+        "d1e2",
+        "d1e3",
+        "d2e2",
+        "d2e3",
+        "d3e2",
+        "d3e3",
+        "titel_off_f",
+        "titel_kurz_f"
+      ],
+      "projection_sha256": "117a2c047270e966ce1995e95ad5a0fdbe3765ae8c5520e2fcebe1284deb7446"
+    },
+    "statpop": {
+      "rows": 25320,
+      "columns": [
+        "municipality_id",
+        "year",
+        "available_from",
+        "pop_total",
+        "share_foreign",
+        "share_0_19",
+        "share_20_39",
+        "share_40_64",
+        "share_65_plus",
+        "share_80_plus",
+        "mean_age"
+      ],
+      "projection_sha256": "9cc27f57400542087c919723bcfe7819fd141b189efbc54b8747bbbcaa0896f3"
+    },
+    "elections": {
+      "rows": 160275,
+      "columns": [
+        "municipality_id",
+        "election_year",
+        "party_code",
+        "party_share",
+        "is_special_unit"
+      ],
+      "projection_sha256": "d4a8219485107f1f7aafaeaf9857c63603f2184f40fefdaa3ad032476b320812"
+    },
+    "typologies": {
+      "rows": 2110,
+      "columns": [
+        "municipality_id",
+        "urban_rural",
+        "language_region"
+      ],
+      "projection_sha256": "e84a226dd212bb4fda8076a6609b4994ec38c8ced402e94b5e9fc7a8c5e1d090"
+    }
+  },
+  "procedure_projection_sha256": "b74f59c455fec89d651ce59dbc18c24195c1b43854de263dc6302f2294b5930a",
+  "text_sha256": "f9458deb8bba815f1b7ecd7b620bb43559ae874a31733a11bdec7d4ae711f487",
+  "control_sha256": "d55ad6d76e377570beace99d2a03f0fd10b39a34d3e5def14740f706d556fb0a",
+  "prepared_dataset_sha256": "4372f3097742b5d3f11b35894918ad350dc4e97bb5fb361212224260a1fc4ec4",
+  "replay_checks": [
+    {
+      "fold": "2016-2018",
+      "rows": 63100,
+      "max_abs_prediction_delta": 3.3306690738754696e-16
+    },
+    {
+      "fold": "2019-2020",
+      "rows": 25248,
+      "max_abs_prediction_delta": 1.4432899320127035e-15
+    },
+    {
+      "fold": "2021-2022",
+      "rows": 50520,
+      "max_abs_prediction_delta": 4.996003610813204e-16
+    }
+  ],
+  "population_check": {
+    "rows": 138868,
+    "objects": 66,
+    "dates": 23,
+    "max_target_delta": 0.0,
+    "max_weight_delta": 0.0
+  },
+  "models_fitted": 270,
+  "seed": 20261123,
+  "poll_sources_loaded": false,
+  "poll_postprocessing": false,
+  "evaluation_targets_used_in_features": false,
+  "strict_forecast_ready": false,
+  "summary": [
+    {
+      "variant": "baseline",
+      "mae_pp": 9.321595094040534,
+      "centered_mae_pp": 5.6656448386415885,
+      "mean_abs_bias_pp": 7.430935396485218,
+      "gain_pp": 0.0,
+      "gain_ci_low_pp": 0.0,
+      "gain_ci_high_pp": 0.0,
+      "positive_windows": 0.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "native_nan",
+      "mae_pp": 9.374560574152886,
+      "centered_mae_pp": 5.681243546701179,
+      "mean_abs_bias_pp": 7.523490501506386,
+      "gain_pp": -0.052965480112352026,
+      "gain_ci_low_pp": -0.12191437189340146,
+      "gain_ci_high_pp": 0.022780161387985477,
+      "positive_windows": 1.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "native_nan_no_flags",
+      "mae_pp": 9.467585858654076,
+      "centered_mae_pp": 5.68539978145026,
+      "mean_abs_bias_pp": 7.7011941283358025,
+      "gain_pp": -0.14599076461354166,
+      "gain_ci_low_pp": -0.2887831584340382,
+      "gain_ci_high_pp": 0.0032814390164775877,
+      "positive_windows": 0.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "category_only",
+      "mae_pp": 9.470995224037486,
+      "centered_mae_pp": 5.683931881597319,
+      "mean_abs_bias_pp": 7.641853492831467,
+      "gain_pp": -0.14940012999695185,
+      "gain_ci_low_pp": -0.297826164735624,
+      "gain_ci_high_pp": 0.00667586757095284,
+      "positive_windows": 0.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "rare_domains5",
+      "mae_pp": 9.404909491414635,
+      "centered_mae_pp": 5.65713662063502,
+      "mean_abs_bias_pp": 7.456327019789832,
+      "gain_pp": -0.08331439737410129,
+      "gain_ci_low_pp": -0.24477920250749433,
+      "gain_ci_high_pp": 0.0699370877335062,
+      "positive_windows": 1.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "native_categorical",
+      "mae_pp": 11.153794412540748,
+      "centered_mae_pp": 5.869325167666662,
+      "mean_abs_bias_pp": 9.260371518952025,
+      "gain_pp": -1.832199318500214,
+      "gain_ci_low_pp": -3.030979833534937,
+      "gain_ci_high_pp": -0.7571092606620009,
+      "positive_windows": 1.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "drop_constants",
+      "mae_pp": 9.423536225611596,
+      "centered_mae_pp": 5.640383687227892,
+      "mean_abs_bias_pp": 7.640128296498912,
+      "gain_pp": -0.10194113157106166,
+      "gain_ci_low_pp": -0.25369361981148764,
+      "gain_ci_high_pp": 0.05089796683320981,
+      "positive_windows": 0.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "native_nan_category_only",
+      "mae_pp": 9.439257583493433,
+      "centered_mae_pp": 5.708970962099644,
+      "mean_abs_bias_pp": 7.59476506407931,
+      "gain_pp": -0.11766248945289881,
+      "gain_ci_low_pp": -0.25623238866101194,
+      "gain_ci_high_pp": 0.034323656800219336,
+      "positive_windows": 0.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "title_only",
+      "mae_pp": 9.52813835163331,
+      "centered_mae_pp": 5.637605829197553,
+      "mean_abs_bias_pp": 7.512366821190352,
+      "gain_pp": -0.20654325759277548,
+      "gain_ci_low_pp": -0.9417189788298432,
+      "gain_ci_high_pp": 0.4963084772741251,
+      "positive_windows": 1.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "no_text",
+      "mae_pp": 9.260030523316395,
+      "centered_mae_pp": 5.657457046173133,
+      "mean_abs_bias_pp": 7.611155632928826,
+      "gain_pp": 0.06156457072413879,
+      "gain_ci_low_pp": -0.5082382655152675,
+      "gain_ci_high_pp": 0.5863975543906428,
+      "positive_windows": 2.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "no_extra",
+      "mae_pp": 9.401077616401759,
+      "centered_mae_pp": 5.623158261934837,
+      "mean_abs_bias_pp": 7.647931723261455,
+      "gain_pp": -0.079482522361225,
+      "gain_ci_low_pp": -0.30105865756326666,
+      "gain_ci_high_pp": 0.12064091442641423,
+      "positive_windows": 0.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "no_parties",
+      "mae_pp": 10.209750317938227,
+      "centered_mae_pp": 6.781968897792777,
+      "mean_abs_bias_pp": 7.485330591993005,
+      "gain_pp": -0.8881552238976926,
+      "gain_ci_low_pp": -1.241554702031734,
+      "gain_ci_high_pp": -0.5054970087813233,
+      "positive_windows": 0.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "no_domains",
+      "mae_pp": 9.730932360920923,
+      "centered_mae_pp": 5.85344927190904,
+      "mean_abs_bias_pp": 7.852276625788246,
+      "gain_pp": -0.40933726688038874,
+      "gain_ci_low_pp": -0.6745944137487377,
+      "gain_ci_high_pp": -0.14444137124219097,
+      "positive_windows": 0.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "no_national_support",
+      "mae_pp": 9.625951465713573,
+      "centered_mae_pp": 5.738679140142586,
+      "mean_abs_bias_pp": 7.8229368852724335,
+      "gain_pp": -0.3043563716730393,
+      "gain_ci_low_pp": -0.7301964378913249,
+      "gain_ci_high_pp": 0.17269723763233868,
+      "positive_windows": 1.0,
+      "objects": 66.0
+    },
+    {
+      "variant": "no_institutions",
+      "mae_pp": 9.460239215671184,
+      "centered_mae_pp": 5.601346468132183,
+      "mean_abs_bias_pp": 7.712578677139645,
+      "gain_pp": -0.13864412163064976,
+      "gain_ci_low_pp": -0.6027885128116985,
+      "gain_ci_high_pp": 0.3207974723314023,
+      "positive_windows": 1.0,
+      "objects": 66.0
+    }
+  ],
+  "artifacts": {
+    "object_features.csv": "064c171048f4136c1e07dda136249aa786288b700c3281a556f1b6ee5a5c3725",
+    "fold_metrics.csv": "f9a8cc297ba0117da607589b0d6d021472ae7a93efa4fe855a7bcd21f1e5f4f9",
+    "encoded_importance.csv": "1eb7b5f61bafe56642673eff0de4c7bde95f85dc63a0838167409693a8af18ea",
+    "object_metrics.csv": "52a21c597178000eabd25d4c0b2d49a3ead6fa7f8395d5ca92f23f6a4c822471",
+    "plan.json": "8ea72854f02fac44525b843e582b80b8ce16dd9d1312fb71863673331e4f15c3",
+    "grouped_permutation.csv": "fe5a30744f11c5830e863ca4cd32c6224e78c10dc0cdc6d79b72a0acaf041443",
+    "predictions.parquet": "43b553e2b47a11617d58915667555cc6c53869dc89e0ebcfe1cc38f57f4d51aa",
+    "feature_designs.json": "3bbed70cbf6a2b5b1d857cc1516a6f3a1a18adfb12d995f4b8a37d28b0325690",
+    "summary.csv": "b4b056821ddc16b6996dc5a3f884e98b90c1a2d5ec73cd9bb6214b2c0007262e",
+    "fold_audits.json": "cd474ddc58605559255a4db148e3cc4c1b9ede5fe52b286e958cacd3201681fd",
+    "source_importance.csv": "5d63d36a55e57313edead63c7a6149c91b592b0e9ad376c8ed416e311e82d5b5",
+    "input_audit.json": "bbc4b54b034cc5dab323833ea3ea447028dafad6eb390b96e4e447fe2a136ad0"
+  }
+}
