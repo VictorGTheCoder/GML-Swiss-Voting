@@ -1,0 +1,28 @@
+name: V45 party-sign correlations
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/modeling/party_sign_correlation_v45.py'
+      - '.github/workflows/party-sign-correlation-v45.yml'
+permissions:
+  contents: read
+jobs:
+  correlation:
+    if: github.head_ref == 'experiment/V45-party-sign-correlation' || github.ref == 'refs/heads/experiment/V45-party-sign-correlation'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-experiments.txt
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0 pyarrow==26.0.1
+      - run: python -m scripts.modeling.party_sign_correlation_v45 --output reports/generated/v45_results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v45-party-sign-correlations
+          path: reports/generated/v45_results/
+          retention-days: 30
