@@ -13,17 +13,20 @@ Projet GML de la HEIG-VD consacré à l'analyse et à la prédiction des **résu
 
 Le projet porte sur les **votations fédérales**, avec des prédictions **par commune** ; ce n'est pas un modèle de prédiction des votations cantonales à partir de C2D.
 
-## Modèle de référence V24.1
+## Modèle de référence V2 (ancien V24.1)
 
-**Version retenue : V24.1.** La reproduction V29.6 confirme une MAE communale de **6,9504 points** sur les 66 objets de développement (2016–2022). Le test rétrospectif 2023–2024 donne **8,4601 points** sur 15 objets. Il ne constitue pas un test indépendant vierge.
+**Version retenue : V2 (ancien identifiant V24.1).** La reproduction V29.6 confirme une MAE communale de **6,9504 points** sur les 66 objets de développement (2016–2022). Le test rétrospectif 2023–2024 donne **8,4601 points** sur 15 objets. Il ne constitue pas un test indépendant vierge.
 
 - [Fiche du modèle, limites et reproduction](docs/project/model_v24.1.md)
-- [Registre des expérimentations et organisation des branches](docs/project/research_archive.md)
+- [Registre V2.x et organisation main/dev](docs/project/versions.md)
+- [Historique scientifique des expérimentations](docs/project/research_archive.md)
 - [Résultats historiques V29.6](reports/experiments/v29_campaign/V29.6-results.json)
 
 Les anciennes campagnes de recherche restent traçables dans le dépôt. Leurs workflows sont conservés à l'identique sous `experiments/archive/workflows/v24.1/`, hors déclenchement automatique. Le workflow actif de reproduction V24.1 et les vérifications générales sont distincts.
 
-## Enrichissement et investigation V3 — 23 novembre 2026
+Sur `dev`, la variante [V2.1 (imputation zéro)](reports/experiments/v2.1-imputation/README.md) est mesurée à 6,945022 pp ; ce micro-gain n’est pas significatif et ne change pas la référence stable.
+
+## Archives pré-V2 — enrichissement (ancien V3, 23 novembre 2026)
 
 L'ajout de 48 observations de sondages pour 24 objets de 2016–2020 porte la
 couverture du développement de 24 à 48 objets sur 66. Avec la tendance déjà
@@ -40,9 +43,9 @@ les résultats défavorables, est conservée avec sa configuration et ses preuve
 - [Collecte historique et provenance](data/external/polls_historical_v3/README.md)
 - [Registre synthétique des résultats](reports/datasets/municipal_v3_20261123/results.json)
 
-Le candidat V2 et sa capture prospective restent inchangés.
+Le candidat prospectif historique de novembre (ancien V2, distinct de la nouvelle référence V2) et sa capture restent inchangés.
 
-## Expériences de modèles V2 — 23 novembre 2026
+## Archives pré-V2 — expériences de modèles (ancien V2, 23 novembre 2026)
 
 La campagne V2 compare XGBoost, CatBoost, les profils communaux, la sélection
 de variables et les sondages publiés avant le vote. Elle conserve les essais
@@ -322,6 +325,22 @@ Le snapshot audité est dans `data/processed/modeling_v1/`.
 La population strictement admissible reste **vide** : les preuves de publication
 historiques manquent et les partitions ne sont pas encore justifiées. Aucun
 score réel, entraînement strict ni accès au test final n'est revendiqué.
+
+## Démonstration ML du 3 novembre 2026
+
+Une commande reproduit le modèle HistGradientBoostingRegressor exécuté sur la
+validation 2021–2022, les baselines, les références Ridge, le modèle sauvegardé
+et les figures de présentation :
+
+```bash
+python -m scripts.modeling.retrospective_demo
+```
+
+Voir le [guide de reproduction et environnement figé](docs/project/retrospective_demo.md)
+et la [présentation avec résultats mesurés](reports/datasets/retrospective_demo/presentation.md).
+Il s'agit d'une expérience **rétrospective exploratoire** distincte de la V1 stricte.
+Le test 2023–2025 reste réservé ; aucune performance de prévision opérationnelle
+n'est démontrée.
 
 ## Collaboration
 

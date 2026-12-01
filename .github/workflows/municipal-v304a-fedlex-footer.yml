@@ -1,0 +1,31 @@
+name: V30.4a pinned historical Fedlex footer check
+on:
+  push:
+    branches:
+      - experiment/V2.2-prospective-protocol
+    paths:
+      - .github/workflows/municipal-v304a-fedlex-footer.yml
+      - experiments/municipal_v30/recheck_fedlex_footer_v304a.mjs
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: v304a-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  historical-footer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+      - run: node experiments/municipal_v30/recheck_fedlex_footer_v304a.mjs --self-test
+      - run: node experiments/municipal_v30/recheck_fedlex_footer_v304a.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v304a-historical-footer-manifest
+          path: artifacts/v304a/manifest.json
+          if-no-files-found: error

@@ -1,0 +1,49 @@
+{
+  "version": "V36.2-suite-local",
+  "status": "complete_first_pass_not_admitted",
+  "scope": "1981-2022, roster V36.1, no new fit",
+  "roster": 257,
+  "previous_pilot": 58,
+  "new_descriptions": 199,
+  "first_pass_total": 257,
+  "locally_hashed_anchors": 252,
+  "verified_anchor_occurrences": 404,
+  "alternative_web_text": 5,
+  "original_publication_evidence": 183,
+  "publication_missing_original_register": 74,
+  "independent_review": 0,
+  "admitted": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "prior_104_not_reaudited": true,
+  "counts_by_split": {
+    "candidate_1981_1989": 55,
+    "train_1990_2015": 161,
+    "validation_2016_2022": 41
+  },
+  "review_flags": {
+    "non_exhaustive": 257,
+    "independent_semantic_review": 257,
+    "prior_law_comparison": 37,
+    "long_act_clause_review": 50,
+    "shared_pdf_scope": 8,
+    "publication_to_document": 74,
+    "alternative_web_not_binary_verified": 5,
+    "unmapped_family_candidate": 25
+  },
+  "new_alternative_ids": [
+    "3970",
+    "3980",
+    "4370",
+    "4550"
+  ],
+  "library_archive": {
+    "path": "/GML/V36/GML_V36_2_annotations_completes.zip",
+    "sha256": "61cc93e51856f055b8adeed6cc253c449f440a4c028d1bf9e7ddffd9a2a4ae18",
+    "annotation_json_sha256": "78a3f10d18eff92bfca3d8f69f4cd790ab1b0f0f9d9cd4c22257bc1d3f25001f",
+    "annotation_jsonl_sha256": "932bbb7e254ec7e5f616ab3c66e597d621695a7f8483bcc5e25cb9bf9420fe41",
+    "note": "Archive available in user's ChatGPT Library, not committed to GitHub; retrieve by exact basename and verify digest. Includes full 257 JSON/CSV/JSONL, review queue and code. Do not treat this checkpoint as the annotation dataset."
+  },
+  "parallel_work": "V36.2-batch-01.json appeared while local review was underway. Reconcile by vote_id and source before admission; do not overwrite or count both versions as distinct objects.",
+  "next": "Review each candidate independently, consolidate publication evidence and legal scope, harmonize instruments and 104 old annotations, then explicitly admit before V36.3. Keep 2023+ reserved."
+}

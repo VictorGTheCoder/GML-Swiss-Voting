@@ -1,0 +1,4400 @@
+{
+  "version": "V36.2-reconciliation-17",
+  "date": "2026-12-01",
+  "base_commit": "d63883e77006976a805d184413859aee0f8c258b",
+  "status": "candidate_only",
+  "archive": {
+    "library_path": "/GML/V36/GML_V36_2_annotations_completes.zip",
+    "sha256": "61cc93e51856f055b8adeed6cc253c449f440a4c028d1bf9e7ddffd9a2a4ae18",
+    "annotation_json_sha256": "78a3f10d18eff92bfca3d8f69f4cd790ab1b0f0f9d9cd4c22257bc1d3f25001f",
+    "recalculated_this_pass": false,
+    "plan_key_date_fnv64": "54e37f1038b179b9",
+    "plan_key_date_bytes": 4111,
+    "unique_archive_pairs": 257,
+    "archive_exact_comparison_this_pass": false,
+    "note": "Hash binaires du checkpoint antérieur conservés, non recalculés ce passage. Comparaison littérale des 257 couples plan/registre refait, sans différence.",
+    "plan_exact_registry_comparison_this_pass": true
+  },
+  "source_map": {
+    "run_id": 46440304183,
+    "jobs_success": 10,
+    "nonexpired_artifacts": 10,
+    "artifact_digest_matches_previous_manifest": true,
+    "source_zip_downloads_this_pass": 0,
+    "new_brochures": [],
+    "source_binary_hashes_new": null,
+    "source_rights": "Annotations originales et liens uniquement. Aucune redistribution de scans ou textes complets.",
+    "source_type": "Textes votés historiques FF/BBl, copies Swissvotes, pages sélectionnées inspectées visuellement; brochure COVID et synopse parlementaire antérieure. Aucun scan redistribué.",
+    "new_act_sources": [
+      {
+        "vote_id": "6040",
+        "url": "https://swissvotes.ch/attachments/d9613b827d8a997ed1b6d681acb79a720d226e42fed6b2255fc43acf26c3fc19",
+        "pages": [
+          6567,
+          6568,
+          6587
+        ],
+        "publication_reference": "FF 2015 6567"
+      },
+      {
+        "vote_id": "6070",
+        "url": "https://swissvotes.ch/attachments/8b2da57361fb627f07be9f17ba225767ef46ca253fc065c8bcb0080637f7c78d",
+        "pages": [
+          6597,
+          6598,
+          6608,
+          6609,
+          6610
+        ],
+        "publication_reference": "FF 2015 6597"
+      },
+      {
+        "vote_id": "6120",
+        "url": "https://swissvotes.ch/attachments/344c6300218039002104f95ceb45c215d81dbc31aec85f3b09c0453a20c62bbf",
+        "pages": [
+          7469,
+          7470,
+          7500,
+          7512
+        ],
+        "publication_reference": "FF 2016 7469"
+      },
+      {
+        "vote_id": "6190",
+        "url": "https://swissvotes.ch/attachments/4b3a4b8ec29697f21a8f912dbdddc8ff79fda82e41ca00aed0dbaf3ee79b04ca",
+        "pages": [
+          6245,
+          6247,
+          6248,
+          6269
+        ],
+        "publication_reference": "BBl 2017 6245"
+      }
+    ],
+    "blocked_paths": [
+      {
+        "vote_ids": [
+          "6400"
+        ],
+        "status": "Arrêté retrouvé et lu; traité principal, annexe V et mémorandum AELE retournent 403; portée tarifaire non certifiée.",
+        "urls": [
+          "https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/indonesia/efta-indonesia-main-agreement.pdf",
+          "https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/indonesia/efta-Indonesia-annex5-schedule-of-tariff-commitments-switzerland.pdf",
+          "https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/indonesia/EFTA%20Indonesia%20Memorandum%20of%20Understanding%20on%20Cooperation%20and%20Capacity%20Building.pdf"
+        ]
+      },
+      {
+        "vote_ids": [
+          "6460"
+        ],
+        "status": "Ancien lien 404 pour captures; nouveau lien officiel inspecté p.20. Fedlex ELI affiche un shell JS; date exacte de publication non confirmée."
+      },
+      {
+        "vote_ids": [
+          "6390"
+        ],
+        "status": "Relecture partielle p.28–35; suite p.36–43 à traiter."
+      },
+      {
+        "vote_ids": [
+          "6190"
+        ],
+        "status": "Texte FR inaccessible; version DE et attachment identifiés et inspectés partiellement.",
+        "urls": [
+          "https://swissvotes.ch/vote/619.00/abstimmungstext-fr.pdf",
+          "https://swissvotes.ch/attachments/4b3a4b8ec29697f21a8f912dbdddc8ff79fda82e41ca00aed0dbaf3ee79b04ca"
+        ]
+      }
+    ],
+    "artifacts_observed": [
+      {
+        "id": 15389960537,
+        "name": "v361-legal-candidates-1",
+        "digest": "sha256:f838c2477d0d9eb953860ecfc588daa57a4f1c8cc25066757091733fc7771d13",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      },
+      {
+        "id": 15389820590,
+        "name": "v361-legal-candidates-9",
+        "digest": "sha256:4b153585f7cc120f25d6f16b51444f5364ccae6f55967e642bc61874d1bb3a46",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      },
+      {
+        "id": 15389715636,
+        "name": "v361-legal-candidates-2",
+        "digest": "sha256:d320223eaf8c5d1591f8408154d11439e305a9202f9c1e456e0041b9c17d1e99",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      },
+      {
+        "id": 15389650838,
+        "name": "v361-legal-candidates-6",
+        "digest": "sha256:fa1a360e6675be23482b9426d0e17593bb25d31824aa48ba07151812e4a20cab",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      },
+      {
+        "id": 15389442775,
+        "name": "v361-legal-candidates-7",
+        "digest": "sha256:9ee573bbe13de9e2871bb52500a687a3823a7b401bfc8bba4616f10fd4cbc044",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      },
+      {
+        "id": 15389142695,
+        "name": "v361-legal-candidates-0",
+        "digest": "sha256:355b112c367e847fbf6bd65425c0c56001d7e667b3275d1c319d102af4966efd",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      },
+      {
+        "id": 15388748521,
+        "name": "v361-legal-candidates-8",
+        "digest": "sha256:4c0bef73a42dfaee18157a68809db2e0187d6e6d0c33158b7647004fac818f16",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      },
+      {
+        "id": 15388634506,
+        "name": "v361-legal-candidates-5",
+        "digest": "sha256:588d54793cd63841578e82f1ea40f5276ff7535fd1b6fff8e339e6354fc8f83e",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      },
+      {
+        "id": 15388569072,
+        "name": "v361-legal-candidates-3",
+        "digest": "sha256:f7140457e71a91a3e588223bff9811184a7154123c38c1dc1ae2509d955462c6",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      },
+      {
+        "id": 15387718884,
+        "name": "v361-legal-candidates-4",
+        "digest": "sha256:01b6c1faf882cf30bceedbefc624044c467dfed5e621e009ed76ccdda645f6fc",
+        "expires_at": "2027-02-28T14:33:36Z",
+        "expired": false
+      }
+    ]
+  },
+  "coverage": {
+    "total": 257,
+    "first_pass": 257,
+    "original_publication_evidence": 183,
+    "additional_partial_chronology": 74,
+    "remaining_without_additional_chronology_evidence": 0,
+    "shared_pdf_scope_second_read": 8,
+    "shared_pdf_scope_not_rechecked": 0,
+    "second_reading_cumulative": 94,
+    "independent_review_completed": 0,
+    "admitted": 0,
+    "prior_104_pending": 104,
+    "by_split": {
+      "train_1990_2015": {
+        "total": 161,
+        "original": 113,
+        "additional_partial": 48,
+        "missing": 0,
+        "second_reads": 49,
+        "admitted": 0
+      },
+      "validation_2016_2022": {
+        "total": 41,
+        "original": 15,
+        "additional_partial": 26,
+        "missing": 0,
+        "second_reads": 41,
+        "admitted": 0
+      },
+      "candidate_1981_1989": {
+        "total": 55,
+        "original": 55,
+        "additional_partial": 0,
+        "missing": 0,
+        "second_reads": 4,
+        "admitted": 0
+      }
+    },
+    "effects_this_pass": 27,
+    "revised_effects_total": 32,
+    "independent_review_findings_received": 10,
+    "independent_review_objects_with_findings": 4,
+    "independent_review_corrected_pending_recheck": 4,
+    "partial_scope_second_reads": 6
+  },
+  "reviews": [
+    {
+      "vote_id": "6500",
+      "vote_date": "2021-11-28",
+      "theme": "santé publique et mesures économiques",
+      "act_date": "2021-03-19",
+      "source_url": "https://www.admin.ch/dam/fr/sd-web/iknaU-Ij9X3l/28.11.2021%20-%20Explications%20du%20Conseil%20fe%CC%81de%CC%81ral.pdf",
+      "source_pages": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "publication_reference": "RO 2021 153 (registre antérieur); erratum RO 2021 527 (note p. 46)",
+      "publication_date_new": null,
+      "chronology_note": "L'erratum est daté et sa publication le 02.09.2021 est attestée par note de la brochure, mais la date de diffusion de l'édition n'est pas certifiée.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "visual_review": "official_pages_seen",
+      "independent_review": "findings_addressed_pending_recheck",
+      "admitted": false,
+      "exhaustive": false,
+      "remaining": "Trois constats Codex corrigés (4749986155, 4749986174, 4749986182). Relecture indépendante des corrections et comparaison du reste des alinéas avec le droit antérieur encore nécessaires; non exhaustif.",
+      "effects": [
+        {
+          "subtheme": "proportionnalité des mesures",
+          "instrument_family": "institution_procedure",
+          "direction": "introduire",
+          "scope": "Cadre de subsidiarité et de proportionnalité imposant de minimiser durée et portée des restrictions sociales et économiques.",
+          "article": "art. 1 al. 2bis; art. 1a",
+          "printed_page": 38,
+          "conditions": "Priorité aux moyens de protection, dépistage, vaccination et traçage; critères épidémiologiques, économiques et sociaux.",
+          "numbers": []
+        },
+        {
+          "subtheme": "consultation institutionnelle",
+          "instrument_family": "institution_procedure",
+          "direction": "mixte",
+          "scope": "Participation des gouvernements cantonaux et organisations faîtières des partenaires sociaux à la préparation des mesures relevant de leurs compétences.",
+          "article": "art. 1 al. 3",
+          "printed_page": 38,
+          "conditions": null,
+          "numbers": []
+        },
+        {
+          "subtheme": "dépôt des demandes de référendum et d'initiative",
+          "instrument_family": "institution_procedure",
+          "direction": "mixte",
+          "scope": "Faculté de permettre le dépôt des signatures nécessaires avant échéance sans exiger que toutes soient déjà accompagnées d'une attestation électorale.",
+          "article": "art. 2 al. 1",
+          "printed_page": 38,
+          "conditions": null,
+          "numbers": []
+        },
+        {
+          "subtheme": "approvisionnement médical",
+          "instrument_family": "taxe_financement",
+          "direction": "mixte",
+          "scope": "Compétence d'achat ou de production publique de biens médicaux importants et règlement du financement et des remboursements.",
+          "article": "art. 3 al. 2 let. e",
+          "printed_page": 39,
+          "conditions": null,
+          "numbers": []
+        },
+        {
+          "subtheme": "financement du dépistage",
+          "instrument_family": "taxe_financement",
+          "direction": "étendre",
+          "scope": "Soutien fédéral aux tests et couverture de leurs coûts non couverts.",
+          "article": "art. 3 al. 6",
+          "printed_page": 39,
+          "conditions": "Modalités fixées avec les cantons.",
+          "numbers": []
+        },
+        {
+          "subtheme": "traçage et surveillance épidémiologique",
+          "instrument_family": "institution_procedure",
+          "direction": "introduire",
+          "scope": "Mise en place d'un traçage électronique, suivi quotidien et dispositif national TTIQ; moyens subsidiaires si le dispositif cantonal échoue.",
+          "article": "art. 3 al. 7 let. a-c; art. 3b",
+          "printed_page": 39,
+          "conditions": "Suite de l'art. 3b p. 40; coordination cantonale.",
+          "numbers": []
+        },
+        {
+          "subtheme": "plan de vaccination et quarantaine",
+          "instrument_family": "institution_procedure",
+          "direction": "mixte",
+          "scope": "Plan facilitant la vaccination volontaire et réduction progressive de la quarantaine si les alternatives donnent une protection comparable.",
+          "article": "art. 3 al. 7 let. d-e",
+          "printed_page": 39,
+          "conditions": "Objectif fin mai 2021; équivalence de réduction de propagation.",
+          "numbers": []
+        },
+        {
+          "subtheme": "exemption de quarantaine des vaccinés",
+          "instrument_family": "institution_procedure",
+          "direction": "introduire",
+          "scope": "Crée une exemption de quarantaine pour les bénéficiaires remplissant les critères légaux; l'obligation ne s'applique plus à eux, sauf exception réglementaire.",
+          "article": "art. 3a",
+          "printed_page": 39,
+          "conditions": "Exceptions possibles par le Conseil fédéral.",
+          "numbers": []
+        },
+        {
+          "subtheme": "restauration professionnelle en période de fermeture",
+          "instrument_family": "institution_procedure",
+          "direction": "étendre",
+          "scope": "Accès à la restauration pour certains travailleurs mobiles et aux sanitaires et repas pour les chauffeurs de camion.",
+          "article": "art. 4 al. 3-4",
+          "printed_page": 40,
+          "conditions": "Conditions de protection et horaires des cantines pour les professionnels visés.",
+          "numbers": []
+        },
+        {
+          "subtheme": "insertion des jeunes",
+          "instrument_family": "taxe_financement",
+          "direction": "introduire",
+          "scope": "Possibilité de soutenir les dispositifs cantonaux de transition entre école et emploi.",
+          "article": "art. 4a",
+          "printed_page": 40,
+          "conditions": null,
+          "numbers": []
+        },
+        {
+          "subtheme": "certificat sanitaire",
+          "instrument_family": "institution_procedure",
+          "direction": "introduire",
+          "scope": "Cadre de délivrance sur demande d'un justificatif de vaccination, guérison ou test; authentification locale ou décentralisée et protection des données.",
+          "article": "art. 6a",
+          "printed_page": 40,
+          "conditions": "Ne constitue pas en soi une obligation générale de présenter le certificat; effet jusqu'au 31.12.2022 selon ch. III al. 12.",
+          "numbers": []
+        },
+        {
+          "subtheme": "allègements cantonaux",
+          "instrument_family": "institution_procedure",
+          "direction": "introduire",
+          "scope": "Obligation d'accorder des assouplissements aux cantons répondant aux critères épidémiologiques et de gestion.",
+          "article": "art. 8a",
+          "printed_page": 40,
+          "conditions": "Situation stable ou en amélioration et stratégie de tests ou mesure appropriée.",
+          "numbers": []
+        },
+        {
+          "subtheme": "mécanismes de soutien culturel",
+          "instrument_family": "taxe_financement",
+          "direction": "maintenir",
+          "scope": "Les conventions de soutien cantonales, les prestations via Suisseculture Sociale et les indemnisations via associations faîtières subsistent; leurs plafonds sont traités séparément.",
+          "article": "art. 11 al. 2, 4, 7",
+          "printed_page": 41,
+          "conditions": "Comparaison avec droit en vigueur dans la synopse du 9 mars 2021, p. 5–6.",
+          "numbers": []
+        },
+        {
+          "subtheme": "plafond des conventions culturelles",
+          "instrument_family": "taxe_financement",
+          "direction": "supprimer",
+          "scope": "Retire le plafond légal global des conventions de prestations avec les cantons; aucun nouveau montant dans la phrase modifiée.",
+          "article": "art. 11 al. 2",
+          "printed_page": 41,
+          "conditions": "Ancien droit, synopse p. 5; effet rétroactif au 01.11.2020 et jusqu'au 31.12.2021 selon ch. III al. 8.",
+          "numbers": [
+            {
+              "value": 100000000,
+              "unit": "CHF",
+              "qualifier": "ancien plafond supprimé"
+            }
+          ]
+        },
+        {
+          "subtheme": "plafond Suisseculture Sociale",
+          "instrument_family": "taxe_financement",
+          "direction": "supprimer",
+          "scope": "Retire le plafond légal des ressources mises à disposition pour prestations en espèces; les crédits budgétaires ne sont pas pour autant illimités.",
+          "article": "art. 11 al. 4",
+          "printed_page": 41,
+          "conditions": "Ancien droit, synopse p. 6.",
+          "numbers": [
+            {
+              "value": 20000000,
+              "unit": "CHF",
+              "qualifier": "ancien plafond 2021 supprimé"
+            }
+          ]
+        },
+        {
+          "subtheme": "plafond associations culturelles faîtières",
+          "instrument_family": "taxe_financement",
+          "direction": "supprimer",
+          "scope": "Retire le plafond légal global de ressources pour indemnisations des associations culturelles; ne supprime pas le plafond individuel de l'alinéa 7 non modifié.",
+          "article": "art. 11 al. 7",
+          "printed_page": 41,
+          "conditions": "Ancien droit, synopse p. 6.",
+          "numbers": [
+            {
+              "value": 10000000,
+              "unit": "CHF",
+              "qualifier": "ancien plafond global 2021 supprimé"
+            }
+          ]
+        },
+        {
+          "subtheme": "accès des intermittents aux aides culturelles",
+          "instrument_family": "taxe_financement",
+          "direction": "étendre",
+          "scope": "Le mandat de réglementation doit permettre aux acteurs culturels, notamment intermittents, d'accéder à l'indemnisation des pertes financières.",
+          "article": "art. 11 al. 11",
+          "printed_page": 41,
+          "conditions": "Ancien droit, synopse p. 7; explications officielles p. 31.",
+          "numbers": []
+        },
+        {
+          "subtheme": "garantie manifestations publiques",
+          "instrument_family": "taxe_financement",
+          "direction": "introduire",
+          "scope": "Participation fédérale aux coûts non couverts des manifestations supracantonales autorisées puis annulées ou reportées sur ordre public.",
+          "article": "art. 11a",
+          "printed_page": 41,
+          "conditions": "Du 01.06.2021 au 30.04.2022; remboursement des entrées payantes en cas d'annulation; participation fédérale au plus égale à celle des cantons.",
+          "numbers": []
+        },
+        {
+          "subtheme": "éligibilité cas de rigueur",
+          "instrument_family": "taxe_financement",
+          "direction": "mixte",
+          "scope": "Aides cantonales avec soutien fédéral aux entreprises suisses particulièrement affectées selon la nature de leur activité.",
+          "article": "art. 12 al. 1",
+          "printed_page": 42,
+          "conditions": "Création ou début d'activité avant le 01.10.2020; siège cantonal à cette date; début de l'alinéa p. 41.",
+          "numbers": []
+        },
+        {
+          "subtheme": "restrictions distributions des entreprises aidées",
+          "instrument_family": "taxe_financement",
+          "direction": "restreindre",
+          "scope": "Interdiction de décider ou verser dividendes, tantièmes ou remboursements d'apports durant l'exercice de soutien et les exercices suivants.",
+          "article": "art. 12 al. 1ter",
+          "printed_page": 42,
+          "conditions": null,
+          "numbers": [
+            {
+              "value": 3,
+              "unit": "exercices",
+              "qualifier": "après l'exercice d'octroi"
+            }
+          ]
+        },
+        {
+          "subtheme": "cofinancement fédéral des cas de rigueur",
+          "instrument_family": "taxe_financement",
+          "direction": "mixte",
+          "scope": "Barèmes distincts de participation fédérale aux aides cantonales selon le chiffre d'affaires annuel.",
+          "article": "art. 12 al. 1quater-1sexies",
+          "printed_page": 42,
+          "conditions": "Exigences fédérales minimales jusqu'au seuil; conditions fédérales uniformes au-dessus; aides cantonales propres réservées.",
+          "numbers": [
+            {
+              "value": 5000000,
+              "unit": "CHF/an",
+              "qualifier": "seuil de chiffre d'affaires"
+            },
+            {
+              "value": 70,
+              "unit": "%",
+              "qualifier": "participation jusqu'au seuil inclus"
+            },
+            {
+              "value": 100,
+              "unit": "%",
+              "qualifier": "participation au-dessus"
+            },
+            {
+              "value": 70,
+              "unit": "%",
+              "qualifier": "baisse de chiffre d'affaires strictement supérieure donnant lieu à plafonds majorés"
+            }
+          ]
+        },
+        {
+          "subtheme": "restitution bénéfices des entreprises aidées",
+          "instrument_family": "taxe_financement",
+          "direction": "introduire",
+          "scope": "Reversement du bénéfice imposable de l'année d'aide non remboursable au canton dans la limite de l'aide; transfert fédéral d'une part des sommes récupérées.",
+          "article": "art. 12 al. 1septies",
+          "printed_page": 43,
+          "conditions": "Chiffre d'affaires strictement supérieur à 5 millions CHF; début de l'alinéa p. 42.",
+          "numbers": [
+            {
+              "value": 5000000,
+              "unit": "CHF/an",
+              "qualifier": "seuil exclusif"
+            },
+            {
+              "value": 95,
+              "unit": "%",
+              "qualifier": "part reversée par le canton"
+            }
+          ]
+        },
+        {
+          "subtheme": "aides complémentaires et acomptes cas de rigueur",
+          "instrument_family": "taxe_financement",
+          "direction": "mixte",
+          "scope": "Possibilité de contributions fédérales supplémentaires sans cofinancement pour certains cantons et d'acomptes proportionnés aux besoins prévisibles.",
+          "article": "art. 12 al. 2,2quater,6,7",
+          "printed_page": 43,
+          "conditions": "Traitement égal des entreprises ayant siège dans le canton; compétences procédurales cantonales.",
+          "numbers": []
+        },
+        {
+          "subtheme": "soutien aux clubs sportifs",
+          "instrument_family": "taxe_financement",
+          "direction": "mixte",
+          "scope": "Condition salariale et plafond d'aide si baisse salariale requise non réalisée; limitation ultérieure de la masse salariale.",
+          "article": "art. 12b al. 5-7,9",
+          "printed_page": 43,
+          "conditions": "Exceptions de changement de ligue; référence salariale 2019/2020.",
+          "numbers": [
+            {
+              "value": 50,
+              "unit": "%",
+              "qualifier": "plafond de la perte de billetterie si baisse non réalisée"
+            },
+            {
+              "value": 5,
+              "unit": "ans",
+              "qualifier": "durée de limitation salariale"
+            }
+          ]
+        },
+        {
+          "subtheme": "aides médias audiovisuels privés",
+          "instrument_family": "taxe_financement",
+          "direction": "introduire",
+          "scope": "Paiements de redevance en faveur de catégories de diffuseurs concessionnés sur pertes publicitaires et de sponsoring attestées.",
+          "article": "art. 14 al. 1 let. d et 1bis",
+          "printed_page": 44,
+          "conditions": "Engagement écrit de rembourser si dividende versé pour 2021.",
+          "numbers": [
+            {
+              "value": 20000000,
+              "unit": "CHF",
+              "qualifier": "plafond global"
+            }
+          ]
+        },
+        {
+          "subtheme": "perte de gain",
+          "instrument_family": "taxe_financement",
+          "direction": "étendre",
+          "scope": "Abaisse le seuil de diminution du chiffre d'affaires conditionnant la limitation significative de l'activité, de 40 % à 30 %, élargissant l'éligibilité.",
+          "article": "art. 15 al. 1",
+          "printed_page": 44,
+          "conditions": "Perte personnelle de gain ou de salaire; référence chiffre d'affaires moyen 2015–2019; effet du 01.04.2021 au 30.06.2021 exclusivement (ch. III al. 13, p. 46). Seuil antérieur attesté par explications p. 31.",
+          "numbers": [
+            {
+              "value": 40,
+              "unit": "%",
+              "qualifier": "ancien seuil"
+            },
+            {
+              "value": 30,
+              "unit": "%",
+              "qualifier": "nouveau seuil minimal"
+            }
+          ]
+        },
+        {
+          "subtheme": "indemnités de chômage supplémentaires",
+          "instrument_family": "taxe_financement",
+          "direction": "étendre",
+          "scope": "Jours indemnisables additionnels pour mars à mai 2021 et prolongation des délais-cadres correspondants.",
+          "article": "art. 17 al. 1 let. h,2,3",
+          "printed_page": 44,
+          "conditions": "Sans réduire le maximum ordinaire de l'art. 27 LACI.",
+          "numbers": [
+            {
+              "value": 66,
+              "unit": "indemnités journalières",
+              "qualifier": "maximum supplémentaire"
+            }
+          ]
+        },
+        {
+          "subtheme": "réduction de l'horaire de travail",
+          "instrument_family": "institution_procedure",
+          "direction": "mixte",
+          "scope": "Suppression temporaire du préavis et possibilité de rétroactivité sous conditions; renouvellement lorsque durée dépassée.",
+          "article": "art. 17b",
+          "printed_page": 44,
+          "conditions": "Suite p. 45; demandes rétroactives jusqu'au 30.04.2021; limitations temporelles particulières.",
+          "numbers": [
+            {
+              "value": 6,
+              "unit": "mois",
+              "qualifier": "durée au-delà de laquelle renouvellement"
+            },
+            {
+              "value": 3,
+              "unit": "mois",
+              "qualifier": "durée de référence dès juillet 2021"
+            }
+          ]
+        },
+        {
+          "subtheme": "accueil extrafamilial public",
+          "instrument_family": "taxe_financement",
+          "direction": "introduire",
+          "scope": "Cofinancement des indemnités cantonales pour pertes de contributions parentales dues aux restrictions sanitaires.",
+          "article": "art. 17c",
+          "printed_page": 45,
+          "conditions": "Période au maximum 17.03–17.06.2020.",
+          "numbers": [
+            {
+              "value": 33,
+              "unit": "%",
+              "qualifier": "part fédérale des indemnités"
+            }
+          ]
+        },
+        {
+          "subtheme": "avances sur aides COVID",
+          "instrument_family": "taxe_financement",
+          "direction": "introduire",
+          "scope": "Faculté de verser une avance simplifiée si la complexité du calcul empêche le traitement rapide d'une demande.",
+          "article": "art. 17d",
+          "printed_page": 45,
+          "conditions": null,
+          "numbers": [
+            {
+              "value": 30,
+              "unit": "jours",
+              "qualifier": "délai de traitement"
+            }
+          ]
+        },
+        {
+          "subtheme": "protection transitoire des chômeurs âgés",
+          "instrument_family": "taxe_financement",
+          "direction": "étendre",
+          "scope": "Maintien temporaire des droits de chômage entre janvier 2021 et l'entrée en vigueur des prestations transitoires.",
+          "article": "ch. II modification LACI",
+          "printed_page": 46,
+          "conditions": "Début p. 45; âge atteint au plus tard le 01.07.2021.",
+          "numbers": [
+            {
+              "value": 60,
+              "unit": "ans",
+              "qualifier": "âge"
+            },
+            {
+              "value": 20,
+              "unit": "ans",
+              "qualifier": "cotisations AVS minimales"
+            }
+          ]
+        },
+        {
+          "subtheme": "durée et rétroactivité",
+          "instrument_family": "institution_procedure",
+          "direction": "mixte",
+          "scope": "Loi urgente soumise à référendum avec échéance générale fin 2021 et échéances spécifiques par article, y compris effets rétroactifs.",
+          "article": "ch. III",
+          "printed_page": 46,
+          "conditions": "Ne pas confondre avec prorogations légales ultérieures; erratum du 25.08.2021 publié le 02.09.2021 (RO 2021 527).",
+          "numbers": []
+        }
+      ],
+      "supersedes": "V36.2-reconciliation-16",
+      "comparative_source": {
+        "url": "https://www.parlament.ch/centers/eparl/curia/2021/20210016/S1%20F.pdf",
+        "printed_pages": [
+          5,
+          6,
+          7
+        ],
+        "date": "2021-03-09",
+        "scope": "Colonne droit en vigueur; pas les propositions comme texte voté."
+      }
+    },
+    {
+      "vote_id": "6040",
+      "vote_date": "2016-06-05",
+      "theme": "asile et procédures administratives",
+      "act_date": "2015-09-25",
+      "source_url": "https://swissvotes.ch/attachments/d9613b827d8a997ed1b6d681acb79a720d226e42fed6b2255fc43acf26c3fc19",
+      "source_pages": [
+        6567,
+        6568,
+        6587
+      ],
+      "publication_reference": "FF 2015 6567",
+      "publication_date_new": null,
+      "chronology_note": "Identité de l'acte, référence imprimée et délai référendaire vus sur la première page. Preuve antérieure du registre conservée, aucune nouvelle date exacte de publication ni hash binaire établi.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "visual_review": "official_pages_seen_partial",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false,
+      "remaining": "27 pages non inspectées visuellement; relire notamment procédures accélérées, centres, assistance juridique, décisions et règles transitoires. Comparer les directions nulles au droit antérieur.",
+      "effects": [
+        {
+          "subtheme": "qualité de réfugié et refus de servir",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Le refus de servir ou la désertion ne suffisent pas à fonder la qualité de réfugié selon cette disposition.",
+          "article": "LAsi art. 3 al. 3",
+          "printed_page": 6567,
+          "conditions": "Convention de 1951 réservée; delta par rapport au droit antérieur non vérifié.",
+          "numbers": []
+        },
+        {
+          "subtheme": "obligation de collaboration et disponibilité",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Classement de la demande sans décision formelle en cas de manquement ou d'indisponibilité sans motif valable; nouvelle demande différée.",
+          "article": "LAsi art. 8 al. 3bis",
+          "printed_page": 6568,
+          "conditions": "Convention relative aux réfugiés réservée.",
+          "numbers": [
+            {
+              "value": 20,
+              "unit": "jours",
+              "qualifier": "indisponibilité générale, strictement supérieure"
+            },
+            {
+              "value": 5,
+              "unit": "jours",
+              "qualifier": "indisponibilité dans un centre fédéral, strictement supérieure"
+            },
+            {
+              "value": 3,
+              "unit": "ans",
+              "qualifier": "délai minimal avant nouvelle demande"
+            }
+          ]
+        },
+        {
+          "subtheme": "notification cantonale",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Validité de la notification à la dernière adresse connue au terme du délai de garde; possibilité de notification orale documentée.",
+          "article": "LAsi art. 12",
+          "printed_page": 6568,
+          "conditions": null,
+          "numbers": [
+            {
+              "value": 7,
+              "unit": "jours",
+              "qualifier": "délai de garde ordinaire"
+            }
+          ]
+        },
+        {
+          "subtheme": "notification en centre fédéral",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Remise via le prestataire de représentation si désigné; celui-ci transmet la notification au représentant le jour même; à défaut remise au requérant.",
+          "article": "LAsi art. 12a",
+          "printed_page": 6568,
+          "conditions": "Règle cantonale si disparition du requérant.",
+          "numbers": []
+        },
+        {
+          "subtheme": "recours en procédure accélérée",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Délais de recours distincts selon type de décision.",
+          "article": "LAsi art. 108 al. 1",
+          "printed_page": 6587,
+          "conditions": "À partir de la notification.",
+          "numbers": [
+            {
+              "value": 7,
+              "unit": "jours ouvrables",
+              "qualifier": "décision art. 31a al. 4"
+            },
+            {
+              "value": 5,
+              "unit": "jours",
+              "qualifier": "décision incidente"
+            }
+          ]
+        },
+        {
+          "subtheme": "recours en procédure étendue",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Délais propres à la procédure étendue.",
+          "article": "LAsi art. 108 al. 2",
+          "printed_page": 6587,
+          "conditions": "À partir de la notification.",
+          "numbers": [
+            {
+              "value": 30,
+              "unit": "jours",
+              "qualifier": "décision art. 31a al. 4"
+            },
+            {
+              "value": 10,
+              "unit": "jours",
+              "qualifier": "décision incidente"
+            }
+          ]
+        },
+        {
+          "subtheme": "recours contre non-entrée en matière",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Délai spécifique pour non-entrée en matière et décisions liées aux renvois visés.",
+          "article": "LAsi art. 108 al. 3",
+          "printed_page": 6587,
+          "conditions": null,
+          "numbers": [
+            {
+              "value": 5,
+              "unit": "jours ouvrables",
+              "qualifier": "délai de recours"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vote_id": "6070",
+      "vote_date": "2016-09-25",
+      "theme": "renseignement, sécurité et garanties",
+      "act_date": "2015-09-25",
+      "source_url": "https://swissvotes.ch/attachments/8b2da57361fb627f07be9f17ba225767ef46ca253fc065c8bcb0080637f7c78d",
+      "source_pages": [
+        6597,
+        6598,
+        6608,
+        6609,
+        6610
+      ],
+      "publication_reference": "FF 2015 6597",
+      "publication_date_new": null,
+      "chronology_note": "Identité de l'acte, référence imprimée et délai référendaire vus sur la première page. Preuve antérieure du registre conservée, aucune nouvelle date exacte de publication ni hash binaire établi.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "visual_review": "official_pages_seen_partial",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false,
+      "remaining": "49 pages non inspectées visuellement; compléter surveillance institutionnelle, droits, données, voies de recours et dispositions finales. Comparer régime antérieur.",
+      "effects": [
+        {
+          "subtheme": "mandat et coopération du renseignement",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Cadre légal de l'activité du SRC, coopération fédérale, cantonale et internationale, pilotage et contrôle.",
+          "article": "LRens art. 1",
+          "printed_page": 6597,
+          "conditions": "Ne signifie pas que le SRC est créé par cette loi.",
+          "numbers": []
+        },
+        {
+          "subtheme": "missions exceptionnelles du SRC",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Le Conseil fédéral peut confier des missions complémentaires liées aux intérêts nationaux en cas de menace grave et imminente.",
+          "article": "LRens art. 3",
+          "printed_page": 6598,
+          "conditions": "Ordre constitutionnel, politique étrangère, place économique et financière.",
+          "numbers": []
+        },
+        {
+          "subtheme": "proportionnalité de la recherche",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Recherche de renseignements limitée par nécessité, adéquation et moindre atteinte aux droits fondamentaux.",
+          "article": "LRens art. 5 al. 1–3",
+          "printed_page": 6598,
+          "conditions": null,
+          "numbers": []
+        },
+        {
+          "subtheme": "protection des activités politiques",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Interdiction de principe de collecte et traitement liés aux libertés politiques, avec exceptions liées à des indices concrets de menaces légalement définies.",
+          "article": "LRens art. 5 al. 5–7",
+          "printed_page": 6598,
+          "conditions": "Al. 8 à relire; effacement si menace exclue ou non confirmée.",
+          "numbers": [
+            {
+              "value": 1,
+              "unit": "an",
+              "qualifier": "délai maximal sans preuve confirmant l'activité"
+            }
+          ]
+        },
+        {
+          "subtheme": "mesures de recherche sous autorisation",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Définit un régime d'autorisation de mesures intrusives de recherche de renseignements.",
+          "article": "LRens art. 26–27",
+          "printed_page": 6608,
+          "conditions": "Menace concrète ou intérêt national visé, gravité suffisante et subsidiarité.",
+          "numbers": []
+        },
+        {
+          "subtheme": "double contrôle préalable",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Autorisation judiciaire du Tribunal administratif fédéral et aval politique du chef du DDPS avant exécution, sous réserve du régime d'urgence.",
+          "article": "LRens art. 27 al. 2; art. 29–31",
+          "printed_page": 6609,
+          "conditions": "Procédure normale; consultation interministérielle p. 6610.",
+          "numbers": []
+        },
+        {
+          "subtheme": "durée des autorisations",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Limitation temporelle avec renouvellement motivé avant échéance et contrôle judiciaire.",
+          "article": "LRens art. 29 al. 6–7",
+          "printed_page": 6610,
+          "conditions": null,
+          "numbers": [
+            {
+              "value": 3,
+              "unit": "mois",
+              "qualifier": "durée maximale par autorisation ou prolongation"
+            }
+          ]
+        },
+        {
+          "subtheme": "fin des mesures autorisées",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Arrêt immédiat en cas d'expiration, disparition des conditions ou refus judiciaire ou politique.",
+          "article": "LRens art. 32 al. 1",
+          "printed_page": 6610,
+          "conditions": null,
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "vote_id": "6120",
+      "vote_date": "2017-05-21",
+      "theme": "énergie, efficacité et production électrique",
+      "act_date": "2016-09-30",
+      "source_url": "https://swissvotes.ch/attachments/344c6300218039002104f95ceb45c215d81dbc31aec85f3b09c0453a20c62bbf",
+      "source_pages": [
+        7469,
+        7470,
+        7500,
+        7512
+      ],
+      "publication_reference": "FF 2016 7469",
+      "publication_date_new": null,
+      "chronology_note": "Identité de l'acte, référence imprimée et délai référendaire vus sur la première page. Preuve antérieure du registre conservée, aucune nouvelle date exacte de publication ni hash binaire établi.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "visual_review": "official_pages_seen_partial",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false,
+      "remaining": "46 pages non inspectées visuellement; compléter instruments d'encouragement, prix, réseaux, bâtiments, mobilité, fiscalité et dispositions transitoires. Objectifs indicatifs distincts d'obligations de résultat.",
+      "effects": [
+        {
+          "subtheme": "production renouvelable hors hydraulique",
+          "instrument_family": "institution_procedure",
+          "direction": "augmenter",
+          "scope": "Valeurs indicatives minimales de production moyenne indigène d'électricité renouvelable hors hydraulique.",
+          "article": "LEne art. 2 al. 1",
+          "printed_page": 7470,
+          "conditions": "Objectifs, pas volumes effectivement observés.",
+          "numbers": [
+            {
+              "value": 4400,
+              "unit": "GWh",
+              "qualifier": "objectif 2020"
+            },
+            {
+              "value": 11400,
+              "unit": "GWh",
+              "qualifier": "objectif 2035"
+            }
+          ]
+        },
+        {
+          "subtheme": "production hydraulique",
+          "instrument_family": "institution_procedure",
+          "direction": "augmenter",
+          "scope": "Valeur indicative minimale de production moyenne indigène hydraulique.",
+          "article": "LEne art. 2 al. 2",
+          "printed_page": 7470,
+          "conditions": "Pompage-turbinage: seuls débits naturels comptés.",
+          "numbers": [
+            {
+              "value": 37400,
+              "unit": "GWh",
+              "qualifier": "objectif 2035"
+            }
+          ]
+        },
+        {
+          "subtheme": "consommation énergétique par habitant",
+          "instrument_family": "institution_procedure",
+          "direction": "diminuer",
+          "scope": "Objectif indicatif de baisse de la consommation moyenne d'énergie par habitant et par an.",
+          "article": "LEne art. 3 al. 1",
+          "printed_page": 7470,
+          "conditions": "Référence année 2000.",
+          "numbers": [
+            {
+              "value": 16,
+              "unit": "%",
+              "qualifier": "réduction 2020"
+            },
+            {
+              "value": 43,
+              "unit": "%",
+              "qualifier": "réduction 2035"
+            }
+          ]
+        },
+        {
+          "subtheme": "consommation électrique par habitant",
+          "instrument_family": "institution_procedure",
+          "direction": "diminuer",
+          "scope": "Objectif indicatif de baisse de la consommation moyenne d'électricité par habitant et par an.",
+          "article": "LEne art. 3 al. 2",
+          "printed_page": 7470,
+          "conditions": "Référence année 2000.",
+          "numbers": [
+            {
+              "value": 3,
+              "unit": "%",
+              "qualifier": "réduction 2020"
+            },
+            {
+              "value": 13,
+              "unit": "%",
+              "qualifier": "réduction 2035"
+            }
+          ]
+        },
+        {
+          "subtheme": "supplément réseau",
+          "instrument_family": "taxe_financement",
+          "direction": "augmenter",
+          "scope": "Augmente temporairement le supplément jusqu'au plafond légal puis l'ajuste aux besoins après la diminution des engagements de soutien.",
+          "article": "LEne art. 72 al. 6",
+          "printed_page": 7500,
+          "conditions": "Année suivante, ou année d'après si entrée en vigueur après le 1er juillet.",
+          "numbers": [
+            {
+              "value": 2.3,
+              "unit": "ct./kWh",
+              "qualifier": "maximum"
+            }
+          ]
+        },
+        {
+          "subtheme": "autorisations générales nucléaires",
+          "instrument_family": "institution_procedure",
+          "direction": "restreindre",
+          "scope": "Interdit l'octroi d'une autorisation générale pour construire de nouvelles centrales nucléaires et pour modifier des centrales existantes.",
+          "article": "LEne annexe, LENu art. 12a et 106 al. 1bis",
+          "printed_page": 7512,
+          "conditions": "Ne fixe pas de calendrier de fermeture des centrales existantes.",
+          "numbers": []
+        },
+        {
+          "subtheme": "retraitement des combustibles usés",
+          "instrument_family": "institution_procedure",
+          "direction": "restreindre",
+          "scope": "Interdit le retraitement et l'exportation à cette fin des combustibles usés, traités comme déchets radioactifs.",
+          "article": "LENu art. 9",
+          "printed_page": 7512,
+          "conditions": "Exceptions possibles à des fins de recherche; ancien moratoire à comparer.",
+          "numbers": []
+        }
+      ]
+    },
+    {
+      "vote_id": "6190",
+      "vote_date": "2018-06-10",
+      "theme": "jeux d'argent et régulation des offres",
+      "act_date": "2017-09-29",
+      "source_url": "https://swissvotes.ch/attachments/4b3a4b8ec29697f21a8f912dbdddc8ff79fda82e41ca00aed0dbaf3ee79b04ca",
+      "source_pages": [
+        6245,
+        6247,
+        6248,
+        6269
+      ],
+      "publication_reference": "BBl 2017 6245",
+      "publication_date_new": null,
+      "chronology_note": "Identité de l'acte, référence imprimée et délai référendaire vus sur la première page. Preuve antérieure du registre conservée, aucune nouvelle date exacte de publication ni hash binaire établi.",
+      "semantic_review": "second_source_reading_by_assistant",
+      "visual_review": "official_pages_seen_partial",
+      "independent_review": "pending",
+      "admitted": false,
+      "exhaustive": false,
+      "remaining": "48 pages non inspectées visuellement; FR inaccessible, texte voté DE récupéré; compléter protection des joueurs, fiscalité, affectations, sanctions et abrogations. Comparer anciennes lois sur loteries et maisons de jeu.",
+      "effects": [
+        {
+          "subtheme": "périmètre des jeux d'argent",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Cadre de licéité, exploitation et affectation des recettes; certaines activités privées ou promotionnelles et autres catégories sont exclues.",
+          "article": "BGS art. 1",
+          "printed_page": 6245,
+          "conditions": "Suite des exclusions p. 6246 non relue visuellement.",
+          "numbers": []
+        },
+        {
+          "subtheme": "autorisation territoriale",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "L'organisation de jeux d'argent requiert une autorisation ou concession valable en Suisse.",
+          "article": "BGS art. 4",
+          "printed_page": 6247,
+          "conditions": "Exceptions de champ art. 1.",
+          "numbers": []
+        },
+        {
+          "subtheme": "concessions de casinos en ligne",
+          "instrument_family": "institution_procedure",
+          "direction": "étendre",
+          "scope": "Possibilité d'étendre une concession de casino à l'exploitation en ligne, sous conditions.",
+          "article": "BGS art. 5 al. 2; art. 9",
+          "printed_page": 6248,
+          "conditions": "Conditions de l'art. 8 al. 1 let. a ch. 1–4 et b–d évaluées aussi pour l'offre en ligne.",
+          "numbers": []
+        },
+        {
+          "subtheme": "blocage des offres non autorisées",
+          "instrument_family": "institution_procedure",
+          "direction": "restreindre",
+          "scope": "Blocage des offres en ligne non autorisées accessibles depuis la Suisse lorsque l'exploitant est établi à l'étranger ou dissimule son siège.",
+          "article": "BGS art. 86 al. 1–5",
+          "printed_page": 6269,
+          "conditions": "Listes des autorités compétentes; dérogations pour surveillance ou recherche; première phrase p. 6268 repérée par texte.",
+          "numbers": []
+        },
+        {
+          "subtheme": "opposition au blocage",
+          "instrument_family": "institution_procedure",
+          "direction": null,
+          "scope": "Voie d'opposition ouverte aux exploitants et aux fournisseurs de télécommunications contre les décisions concernées.",
+          "article": "BGS art. 87 al. 2; art. 88 al. 3",
+          "printed_page": 6269,
+          "conditions": "Fournisseur: disproportion opérationnelle ou technique.",
+          "numbers": [
+            {
+              "value": 30,
+              "unit": "jours",
+              "qualifier": "délai d'opposition"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "roster": [
+    {
+      "vote_id": "3590",
+      "vote_date": "1990-04-01",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3600",
+      "vote_date": "1990-04-01",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3610",
+      "vote_date": "1990-04-01",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3620",
+      "vote_date": "1990-04-01",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3630",
+      "vote_date": "1990-04-01",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3640",
+      "vote_date": "1990-04-01",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3650",
+      "vote_date": "1990-09-23",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3660",
+      "vote_date": "1990-09-23",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3670",
+      "vote_date": "1990-09-23",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3680",
+      "vote_date": "1990-09-23",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3690",
+      "vote_date": "1991-03-03",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3700",
+      "vote_date": "1991-03-03",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3710",
+      "vote_date": "1991-06-02",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3720",
+      "vote_date": "1991-06-02",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3730",
+      "vote_date": "1992-02-16",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3740",
+      "vote_date": "1992-02-16",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3750",
+      "vote_date": "1992-05-17",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3760",
+      "vote_date": "1992-05-17",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3770",
+      "vote_date": "1992-05-17",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3780",
+      "vote_date": "1992-05-17",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3790",
+      "vote_date": "1992-05-17",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3800",
+      "vote_date": "1992-05-17",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3810",
+      "vote_date": "1992-05-17",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3820",
+      "vote_date": "1992-09-27",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3840",
+      "vote_date": "1992-09-27",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3850",
+      "vote_date": "1992-09-27",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3860",
+      "vote_date": "1992-09-27",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3870",
+      "vote_date": "1992-09-27",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3890",
+      "vote_date": "1993-03-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3900",
+      "vote_date": "1993-03-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3910",
+      "vote_date": "1993-03-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3930",
+      "vote_date": "1993-06-06",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3990",
+      "vote_date": "1993-11-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4000",
+      "vote_date": "1993-11-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4010",
+      "vote_date": "1993-11-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4020",
+      "vote_date": "1993-11-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4030",
+      "vote_date": "1993-11-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4040",
+      "vote_date": "1993-11-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4050",
+      "vote_date": "1994-02-20",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4060",
+      "vote_date": "1994-02-20",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4070",
+      "vote_date": "1994-02-20",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4160",
+      "vote_date": "1994-12-04",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4180",
+      "vote_date": "1995-03-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4200",
+      "vote_date": "1995-03-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4220",
+      "vote_date": "1995-06-25",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4230",
+      "vote_date": "1995-06-25",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4270",
+      "vote_date": "1996-03-10",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4280",
+      "vote_date": "1996-03-10",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4290",
+      "vote_date": "1996-03-10",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4380",
+      "vote_date": "1997-09-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4540",
+      "vote_date": "1999-06-13",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4580",
+      "vote_date": "1999-06-13",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4620",
+      "vote_date": "2000-03-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4690",
+      "vote_date": "2000-11-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4700",
+      "vote_date": "2000-11-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6170",
+      "vote_date": "2018-03-04",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "12",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2017 6237",
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6530",
+      "vote_date": "2022-02-13",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-09",
+      "independent_review": "pending",
+      "admitted": false,
+      "editorial_close": "2021-11-03"
+    },
+    {
+      "vote_id": "3060",
+      "vote_date": "1981-06-14",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3070",
+      "vote_date": "1981-06-14",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3080",
+      "vote_date": "1981-11-29",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3090",
+      "vote_date": "1982-06-06",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3100",
+      "vote_date": "1982-06-06",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3111",
+      "vote_date": "1982-11-28",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": true,
+      "scope_second_read": true,
+      "second_read": "04",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3112",
+      "vote_date": "1982-11-28",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": true,
+      "scope_second_read": true,
+      "second_read": "04",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3120",
+      "vote_date": "1983-02-27",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3130",
+      "vote_date": "1983-02-27",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3140",
+      "vote_date": "1983-12-04",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3150",
+      "vote_date": "1983-12-04",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3160",
+      "vote_date": "1984-02-26",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3170",
+      "vote_date": "1984-02-26",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3180",
+      "vote_date": "1984-02-26",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3190",
+      "vote_date": "1984-05-20",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3200",
+      "vote_date": "1984-05-20",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3210",
+      "vote_date": "1984-09-23",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3220",
+      "vote_date": "1984-09-23",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3230",
+      "vote_date": "1984-12-02",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3240",
+      "vote_date": "1984-12-02",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3250",
+      "vote_date": "1984-12-02",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3260",
+      "vote_date": "1985-03-10",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3270",
+      "vote_date": "1985-03-10",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3280",
+      "vote_date": "1985-03-10",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3290",
+      "vote_date": "1985-03-10",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3300",
+      "vote_date": "1985-06-09",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3310",
+      "vote_date": "1985-06-09",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3320",
+      "vote_date": "1985-06-09",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3330",
+      "vote_date": "1985-06-09",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3340",
+      "vote_date": "1985-09-22",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3350",
+      "vote_date": "1985-09-22",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3360",
+      "vote_date": "1985-09-22",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3370",
+      "vote_date": "1985-12-01",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3380",
+      "vote_date": "1986-03-16",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3391",
+      "vote_date": "1986-09-28",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": true,
+      "scope_second_read": true,
+      "second_read": "03",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3392",
+      "vote_date": "1986-09-28",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": true,
+      "scope_second_read": true,
+      "second_read": "03",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3400",
+      "vote_date": "1986-09-28",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3410",
+      "vote_date": "1986-09-28",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3420",
+      "vote_date": "1986-12-07",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3430",
+      "vote_date": "1986-12-07",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3440",
+      "vote_date": "1987-04-05",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3450",
+      "vote_date": "1987-04-05",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3460",
+      "vote_date": "1987-04-05",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3470",
+      "vote_date": "1987-04-05",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3480",
+      "vote_date": "1987-12-06",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3490",
+      "vote_date": "1987-12-06",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3500",
+      "vote_date": "1987-12-06",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3510",
+      "vote_date": "1988-06-12",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3520",
+      "vote_date": "1988-06-12",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3530",
+      "vote_date": "1988-12-04",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3540",
+      "vote_date": "1988-12-04",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3550",
+      "vote_date": "1988-12-04",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3560",
+      "vote_date": "1989-06-04",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3570",
+      "vote_date": "1989-11-26",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3580",
+      "vote_date": "1989-11-26",
+      "split": "candidate_1981_1989",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3830",
+      "vote_date": "1992-09-27",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3880",
+      "vote_date": "1992-12-06",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3920",
+      "vote_date": "1993-06-06",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3940",
+      "vote_date": "1993-09-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3950",
+      "vote_date": "1993-09-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3960",
+      "vote_date": "1993-09-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3970",
+      "vote_date": "1993-09-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "03",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "3980",
+      "vote_date": "1993-09-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "03",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4080",
+      "vote_date": "1994-02-20",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4090",
+      "vote_date": "1994-02-20",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4100",
+      "vote_date": "1994-06-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4110",
+      "vote_date": "1994-06-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4120",
+      "vote_date": "1994-06-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4130",
+      "vote_date": "1994-09-25",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4140",
+      "vote_date": "1994-09-25",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4150",
+      "vote_date": "1994-12-04",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4170",
+      "vote_date": "1994-12-04",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4190",
+      "vote_date": "1995-03-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4210",
+      "vote_date": "1995-03-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4240",
+      "vote_date": "1995-06-25",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4250",
+      "vote_date": "1996-03-10",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4260",
+      "vote_date": "1996-03-10",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4300",
+      "vote_date": "1996-06-09",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4310",
+      "vote_date": "1996-06-09",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4320",
+      "vote_date": "1996-12-01",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4330",
+      "vote_date": "1996-12-01",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4340",
+      "vote_date": "1997-06-08",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4350",
+      "vote_date": "1997-06-08",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4360",
+      "vote_date": "1997-06-08",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4370",
+      "vote_date": "1997-09-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4390",
+      "vote_date": "1998-06-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4400",
+      "vote_date": "1998-06-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4410",
+      "vote_date": "1998-06-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4420",
+      "vote_date": "1998-09-27",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4430",
+      "vote_date": "1998-09-27",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4440",
+      "vote_date": "1998-09-27",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "02",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4450",
+      "vote_date": "1998-11-29",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4460",
+      "vote_date": "1998-11-29",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4470",
+      "vote_date": "1998-11-29",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4480",
+      "vote_date": "1998-11-29",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4490",
+      "vote_date": "1999-02-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4500",
+      "vote_date": "1999-02-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4510",
+      "vote_date": "1999-02-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4520",
+      "vote_date": "1999-02-07",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4530",
+      "vote_date": "1999-04-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4550",
+      "vote_date": "1999-06-13",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4560",
+      "vote_date": "1999-06-13",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4570",
+      "vote_date": "1999-06-13",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4590",
+      "vote_date": "2000-03-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4600",
+      "vote_date": "2000-03-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4610",
+      "vote_date": "2000-03-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4630",
+      "vote_date": "2000-03-12",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4640",
+      "vote_date": "2000-05-21",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4651",
+      "vote_date": "2000-09-24",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": true,
+      "scope_second_read": true,
+      "second_read": "03",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4652",
+      "vote_date": "2000-09-24",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": true,
+      "scope_second_read": true,
+      "second_read": "03",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4660",
+      "vote_date": "2000-09-24",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4670",
+      "vote_date": "2000-09-24",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4680",
+      "vote_date": "2000-09-24",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4710",
+      "vote_date": "2000-11-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4720",
+      "vote_date": "2000-11-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4730",
+      "vote_date": "2000-11-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4740",
+      "vote_date": "2001-03-04",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4750",
+      "vote_date": "2001-03-04",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4760",
+      "vote_date": "2001-03-04",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4770",
+      "vote_date": "2001-06-10",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4780",
+      "vote_date": "2001-06-10",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4790",
+      "vote_date": "2001-06-10",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4800",
+      "vote_date": "2001-12-02",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4810",
+      "vote_date": "2001-12-02",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4820",
+      "vote_date": "2001-12-02",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4830",
+      "vote_date": "2001-12-02",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4840",
+      "vote_date": "2001-12-02",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4850",
+      "vote_date": "2002-03-03",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4860",
+      "vote_date": "2002-03-03",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4870",
+      "vote_date": "2002-06-02",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4880",
+      "vote_date": "2002-06-02",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "02",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4891",
+      "vote_date": "2002-09-22",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": true,
+      "scope_second_read": true,
+      "second_read": "04",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4892",
+      "vote_date": "2002-09-22",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": true,
+      "scope_second_read": true,
+      "second_read": "04",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4900",
+      "vote_date": "2002-09-22",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4910",
+      "vote_date": "2002-11-24",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4920",
+      "vote_date": "2002-11-24",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4930",
+      "vote_date": "2003-02-09",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4940",
+      "vote_date": "2003-02-09",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4950",
+      "vote_date": "2003-05-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4960",
+      "vote_date": "2003-05-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4970",
+      "vote_date": "2003-05-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4980",
+      "vote_date": "2003-05-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "4990",
+      "vote_date": "2003-05-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5000",
+      "vote_date": "2003-05-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5010",
+      "vote_date": "2003-05-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5020",
+      "vote_date": "2003-05-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5030",
+      "vote_date": "2003-05-18",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5040",
+      "vote_date": "2004-02-08",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5050",
+      "vote_date": "2004-02-08",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5060",
+      "vote_date": "2004-02-08",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5070",
+      "vote_date": "2004-05-16",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5080",
+      "vote_date": "2004-05-16",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5090",
+      "vote_date": "2004-05-16",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5100",
+      "vote_date": "2004-09-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5110",
+      "vote_date": "2004-09-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5120",
+      "vote_date": "2004-09-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-07",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5130",
+      "vote_date": "2004-09-26",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5140",
+      "vote_date": "2004-11-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5150",
+      "vote_date": "2004-11-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5160",
+      "vote_date": "2004-11-28",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": null,
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "5340",
+      "vote_date": "2008-06-01",
+      "split": "train_1990_2015",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "08",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6000",
+      "vote_date": "2016-06-05",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-05",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6010",
+      "vote_date": "2016-06-05",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-05",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6020",
+      "vote_date": "2016-06-05",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-05",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6030",
+      "vote_date": "2016-06-05",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-15",
+      "independent_review": "findings_addressed_pending_recheck",
+      "admitted": false,
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6040",
+      "vote_date": "2016-06-05",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-17",
+      "independent_review": "pending",
+      "admitted": false,
+      "second_read_status": "partial_scope_pending_review"
+    },
+    {
+      "vote_id": "6050",
+      "vote_date": "2016-09-25",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-05",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6060",
+      "vote_date": "2016-09-25",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-05",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6070",
+      "vote_date": "2016-09-25",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-17",
+      "independent_review": "pending",
+      "admitted": false,
+      "second_read_status": "partial_scope_pending_review"
+    },
+    {
+      "vote_id": "6080",
+      "vote_date": "2016-11-27",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-14",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2016 1937",
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6090",
+      "vote_date": "2017-02-12",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "02",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6100",
+      "vote_date": "2017-02-12",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-15",
+      "independent_review": "findings_addressed_pending_recheck",
+      "admitted": false,
+      "chronology_reference": "BBl 2016 7587",
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6110",
+      "vote_date": "2017-02-12",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-16",
+      "independent_review": "findings_addressed_pending_recheck",
+      "admitted": false,
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6120",
+      "vote_date": "2017-05-21",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-17",
+      "independent_review": "pending",
+      "admitted": false,
+      "second_read_status": "partial_scope_pending_review"
+    },
+    {
+      "vote_id": "6160",
+      "vote_date": "2018-03-04",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "12",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2017 4205",
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6180",
+      "vote_date": "2018-06-10",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "12",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2017 7895",
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6190",
+      "vote_date": "2018-06-10",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-17",
+      "independent_review": "pending",
+      "admitted": false,
+      "second_read_status": "partial_scope_pending_review"
+    },
+    {
+      "vote_id": "6200",
+      "vote_date": "2018-09-23",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "12",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2018 1483",
+      "second_read_status": "act_read_pending_review",
+      "brochure_editorial_close": "2018-06-08"
+    },
+    {
+      "vote_id": "6210",
+      "vote_date": "2018-09-23",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "12",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2018 1475",
+      "second_read_status": "act_read_pending_review",
+      "brochure_editorial_close": "2018-06-08"
+    },
+    {
+      "vote_id": "6220",
+      "vote_date": "2018-09-23",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "12",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2018 1477",
+      "second_read_status": "act_read_pending_review",
+      "brochure_editorial_close": "2018-06-08"
+    },
+    {
+      "vote_id": "6230",
+      "vote_date": "2018-11-25",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "02",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6240",
+      "vote_date": "2018-11-25",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "13",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2018 3497",
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6250",
+      "vote_date": "2018-11-25",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "13",
+      "independent_review": "pending",
+      "admitted": false,
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6260",
+      "vote_date": "2019-02-10",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "13",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2018 3501",
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6360",
+      "vote_date": "2020-11-29",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-10",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2020 5505",
+      "editorial_close": "2020-08-26"
+    },
+    {
+      "vote_id": "6370",
+      "vote_date": "2020-11-29",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-10",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2020 5509",
+      "editorial_close": "2020-08-26"
+    },
+    {
+      "vote_id": "6380",
+      "vote_date": "2021-03-07",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-10",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2020 5507"
+    },
+    {
+      "vote_id": "6390",
+      "vote_date": "2021-03-07",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "11",
+      "independent_review": "pending",
+      "admitted": false,
+      "second_read_status": "partial_scope_pending_review",
+      "dated_identity_evidence": {
+        "url": "https://www.admin.ch/fr/nsb?id=80966",
+        "date": "2020-11-04",
+        "meaning": "Communiqué officiel identifiant le texte voté et sa référence FF."
+      }
+    },
+    {
+      "vote_id": "6400",
+      "vote_date": "2021-03-07",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "11",
+      "independent_review": "pending",
+      "admitted": false,
+      "second_read_status": "partial_scope_pending_review",
+      "dated_identity_evidence": {
+        "url": "https://www.admin.ch/fr/nsb?id=80966",
+        "date": "2020-11-04",
+        "meaning": "Communiqué officiel identifiant l'arrêté et sa référence FF avant scrutin."
+      }
+    },
+    {
+      "vote_id": "6460",
+      "vote_date": "2021-09-26",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "11",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2021 662",
+      "second_read_status": "act_read_pending_review",
+      "dated_identity_evidence": {
+        "url": "https://www.admin.ch/fr/nsb?id=83585",
+        "date": "2021-05-19",
+        "meaning": "Communiqué officiel reliant le scrutin et la référence FF; borne supérieure de disponibilité de la référence, pas preuve d'identité binaire du PDF."
+      }
+    },
+    {
+      "vote_id": "6470",
+      "vote_date": "2021-09-26",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-10",
+      "independent_review": "pending",
+      "admitted": false
+    },
+    {
+      "vote_id": "6480",
+      "vote_date": "2021-11-28",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-06",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2021 1488"
+    },
+    {
+      "vote_id": "6490",
+      "vote_date": "2021-11-28",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-06",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2021 1490"
+    },
+    {
+      "vote_id": "6500",
+      "vote_date": "2021-11-28",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-17",
+      "independent_review": "findings_addressed_pending_recheck",
+      "admitted": false,
+      "chronology_reference": "AS 2021 153",
+      "second_read_status": "act_read_pending_review"
+    },
+    {
+      "vote_id": "6510",
+      "vote_date": "2022-02-13",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-09",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2021 1491",
+      "editorial_close": "2021-11-03"
+    },
+    {
+      "vote_id": "6520",
+      "vote_date": "2022-02-13",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "additional_partial_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-06",
+      "independent_review": "pending",
+      "admitted": false,
+      "chronology_reference": "BBl 2021 2315"
+    },
+    {
+      "vote_id": "6540",
+      "vote_date": "2022-02-13",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-09",
+      "independent_review": "pending",
+      "admitted": false,
+      "editorial_close": "2021-11-03"
+    },
+    {
+      "vote_id": "6550",
+      "vote_date": "2022-05-15",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-09",
+      "independent_review": "pending",
+      "admitted": false,
+      "editorial_close": "2022-02-16"
+    },
+    {
+      "vote_id": "6560",
+      "vote_date": "2022-05-15",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-09",
+      "independent_review": "pending",
+      "admitted": false,
+      "editorial_close": "2022-02-16"
+    },
+    {
+      "vote_id": "6570",
+      "vote_date": "2022-05-15",
+      "split": "validation_2016_2022",
+      "first_read": "candidate",
+      "chronology": "original_registry_evidence",
+      "shared_pdf": false,
+      "scope_second_read": false,
+      "second_read": "V36.2-reconciliation-09",
+      "independent_review": "pending",
+      "admitted": false,
+      "editorial_close": "2022-02-16"
+    }
+  ],
+  "decision_log_fr": [
+    "Les quatre clés multi-objet restantes ont une seconde lecture de la portée par brochure officielle; huit sur huit au total, pas une admission.",
+    "1982: contrôler le régime de scrutin (double oui nul), distinguer obligation ciblée permanente et habilitation plus générale temporaire. 2002: double oui possible et question subsidiaire; ne pas assimiler les régimes.",
+    "2002: le capital final a trois bénéficiaires dont la Confédération, non la fondation; la quantité de 1300 tonnes et la période de 30 ans appartiennent au contre-projet uniquement.",
+    "Les dates de diffusion des brochures restent inconnues, FF 2002 2573–2574 identifié mais jour de publication non attesté. Les neuf preuves additionnelles sont partielles.",
+    "Une recherche a retourné accidentellement des résultats historiques 2002; non utilisés ni consignés comme valeurs; aucun résultat réservé 2023+ ouvert. Cibler désormais ELI et références FF précises.",
+    "05: cinq objets des deux dates 2016 relus sur les clauses des brochures, aucun montant inventé. 6000 transparence, 6020 supplément conditionnel et différenciation route/aviation; 6050 pouvoirs facultatifs distingués des objectifs obligatoires; 6060 supplément relatif, non en points de pourcentage.",
+    "05: dossier UVEK liste une brochure au 04.04.2016; pas de confusion avec date d'acte, date de publication BBl ou hash de l'édition BK. Les index Fedlex mensuels renvoient JS/erreur, l'ancien lien de septembre est 404 en rendu; nouveau lien via collection officielle a permis inspection complète. Métadonnée du titre PDF septembre erronée (2015), couverture et pages 2016 concordent.",
+    "05: résultats historiques sont apparus dans des extraits de recherche non sollicités, non copiés ni exploités. Restreindre recherches à actes et index exacts; aucun résultat réservé ouvert.",
+    "Les 19 clés de validation sans référence chronologique supplémentaire sont maintenant reliées à un numéro FF/RO dans les catalogues institutionnels; aucune date de publication exacte nouvelle ni certification automatique.",
+    "Trois actes finaux de 2021 sont relus intégralement avec pages, 16 effets structurés. Le vote COVID-19 doit être interprété à partir de la loi urgente déjà entrée en vigueur et reste en revue clause par clause.",
+    "Les index mensuels et ELI HTML Fedlex ne donnent pas les métadonnées dans le navigateur utilisé; ne pas répéter ce chemin sans accès JOLux. Les PDF 2021/662 et 2021/1491 sont inaccessibles via ce chemin; utiliser brochures officielles ou version FR.",
+    "22 lacunes du train résolues au niveau référence partielle par six brochures officielles, textes votés visuellement relus. Les arrêtés urgents de 1998 maintiennent des règles déjà en vigueur; la taxe sur gains en capital distingue taux minimal constitutionnel et régime transitoire. Les textes constitutionnels de naturalisation 2004 ne doivent pas incorporer automatiquement les modalités d'exécution. Aucune revue indépendante ni admission; 19 lacunes chronologiques restantes.",
+    "Les 19 dernières clés sans référence chronologique supplémentaire disposent d'une brochure officielle avec texte soumis au vote; couverture documentaire partielle 257/257. 5340: écarter les deux clauses non attestées du candidat précédent. 4370: scan italien malgré catalogue français. Aucune admission ni certification de date exacte. 63 secondes lectures cumulées.",
+    "Six objets 2022 relus, 30 effets environ (compteur exact dans coverage). Le bouclage imprimé est une preuve de préparation avant scrutin, pas une date de diffusion. Les annexes et renvois sont séparés; aucune admission sans revue indépendante. Comparaison exacte archive/plan/registre sur 257 couples.",
+    "Relecture de quatre objets 2020–2021: 20 effets structurés; les règles pour banques/assurances sont un mandat et non une interdiction directe; filiation et conversion distinctes; délais transitoires conservés. Deux chemins bloqués documentés. Aucune admission faute de revue indépendante.",
+    "Deux chemins d'accès bloqués contournés via les nouveaux liens admin.ch; arrêtés lus visuellement. Trois identités d'objet attestées par communiqués contemporains. Les clauses du traité ne sont pas déduites de son titre ni des résumés. Trois secondes lectures dont deux partielles, aucune admission; une seconde lecture ne signifie pas exhaustivité.",
+    "Six secondes lectures supplémentaires (2018) : fiscalité, médias, voies cyclables, deux initiatives agricoles distinctes et monnaie pleine. Métadonnées PDF du 10 juin erronées; identité contrôlée sur couverture et acte. Les dates de bouclage/affichage ne sont pas assimilées à une preuve de publication binaire. Aucune admission.",
+    "Passage 13: trois actes relus visuellement sur sept pages; 18 effets structurés; aucune admission. Empreintes binaires archive et JSON remesurées; plan/registre exacts; empreinte des couples archive concordante. La date de publication de chaque nouvelle brochure reste non certifiée.",
+    "Relecture des actes 6080 et 6100, relecture partielle 6030. Le plafond FORTA de 310 millions s'applique à la part spécifique de l'art. 86 al. 2 let. e, pas à tout le fonds. LPMA: ne pas confondre le scrutin constitutionnel 2015 avec la modification législative 2016. Aucune admission ni revue indépendante. Les deux SHA256 de l'archive historique concordent; pas de nouveau téléchargement d'acquisition.",
+    "Harmonisation des familles du lot avec les lots 08–13: taxe_financement et penal_responsabilite. Les directions restent candidates jusqu'à comparaison du droit antérieur; les variantes des familles des premiers lots devront être rapprochées par une table de correspondance explicite avant admission.",
+    "Passage 15: première revue Codex reçue sur c04a6286, six constats concernant la direction relative au droit antérieur sur FORTA/LPMA. Les six corrections sont étayées par les synopses et textes votés; elles restent candidates en attente de relecture. Page 47 LPMA retrouvée. RIE III p. 38–46 lues, 15 effets candidats. Roster exact, hashes ZIP/JSON concordants; pas d'admission ni score. La revue n'a pas certifié le corpus entier. PR #107 parallèle confirme un résultat négatif architectural sans changer V24.1 (rapport de PR non réexécuté ici).",
+    "Réconciliation 16 : constat Codex sur 6110 corrigé, 6500 relu sur neuf pages par nouveau lien officiel; 28 effets candidats, dont directions mixtes à contrôler contre le droit antérieur. Revue non assimilée à admission.",
+    "Réconciliation 17 : trois constats indépendants COVID corrigés à partir des pages 31,39,41,44,46 de la brochure et de la synopse p. 5–7. Quatre dernières clés validation non commencées engagées sur pages sélectionnées de textes votés; 27 effets partiels, aucune de ces quatre lectures certifiée exhaustive. Les directions nulles sont délibérément inconnues plutôt que déduites de la seule rédaction votée. Les effets de politique énergétique à direction explicite sont objectifs normatifs, non valeurs observées. Aucun score ni admission.",
+    "Incident P0 : la recherche web de quatre identifiants historiques a renvoyé inopinément des extraits de l'index général Swissvotes comportant des résultats 2023+ et prospectifs. Aucun lien de résultats ouvert, aucune valeur reprise, enregistrée dans le corpus ou utilisée pour annotation, sélection, fit ou scoring. Les annotations de ce passage restent en quarantaine et devront être reprises par un relecteur indépendant non exposé, à partir uniquement des URL PDF directes; interdire désormais les recherches sur l'index général Swissvotes. Ne pas assimiler à une isolation parfaite."
+  ],
+  "backlog": [
+    "163 secondes lectures non commencées (112 train et 51 extension); 0 validation non commencée mais 6 lectures partielles en validation à compléter, notamment 6040/6070/6120/6190, 6390/6400. 104 anciens à réauditer.",
+    "Relecture indépendante des 10 constats corrigés, puis admission explicite clé par clé avec preuve de date et comparaison au droit antérieur. Contrôler le lot 17 par un relecteur non exposé aux extraits de résultats; sources PDF uniquement. Ne pas ouvrir V36.3.",
+    "Préserver les archives vérifiables; aucune nouvelle acquisition de ZIP réussis; vérifier dates de publication exactes et harmoniser taxonomie sans utiliser les résultats."
+  ],
+  "reference_v24_1": 6.950427808889042,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false,
+  "chronology_this_pass": [],
+  "independent_review_this_pass": {
+    "reviewed_commit": "d63883e77006976a805d184413859aee0f8c258b",
+    "review_state": "COMMENTED",
+    "review_author": "chatgpt-codex-connector",
+    "findings": [
+      4749986155,
+      4749986174,
+      4749986182
+    ],
+    "disposition": "Exemption de quarantaine recodée comme introduction d'une exemption permissive; plafonds culturels supprimés séparés du maintien des conventions et extension intermittents; seuil perte de gain et période propre ajoutés. Corrections candidates à recontrôler indépendamment, pas d'admission.",
+    "review_url": "https://github.com/VictorGTheCoder/GML-Swiss-Voting/pull/97#discussion_r4749986155"
+  },
+  "p0_incident_this_pass": {
+    "type": "unsolicited_search_snippet_exposure",
+    "scope": "index Swissvotes avec résultats réservés dans extraits",
+    "opened_reserved_result_dataset": false,
+    "used_in_annotations_or_model": false,
+    "mitigation": "Stop searches on index; direct historical act PDFs only; independent unexposed review required; no fitting or scoring.",
+    "values_retained": false
+  }
+}

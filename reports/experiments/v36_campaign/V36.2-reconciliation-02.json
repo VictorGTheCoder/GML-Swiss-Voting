@@ -1,0 +1,352 @@
+{
+  "version": "V36.2-reconciliation-02",
+  "date": "2026-11-30",
+  "base_commit": "122cc82036f247a83aaf65cc2428ba999ed5f427",
+  "status": "candidate_only",
+  "archive": {
+    "library_path": "/GML/V36/GML_V36_2_annotations_completes.zip",
+    "verified_sha256": "61cc93e51856f055b8adeed6cc253c449f440a4c028d1bf9e7ddffd9a2a4ae18",
+    "annotation_json_sha256": "78a3f10d18eff92bfca3d8f69f4cd790ab1b0f0f9d9cd4c22257bc1d3f25001f",
+    "annotation_jsonl_sha256": "932bbb7e254ec7e5f616ab3c66e597d621695a7f8483bcc5e25cb9bf9420fe41",
+    "key_date_canonical_fnv64": "e74f303896b8904b",
+    "key_date_canonical_bytes": 4111,
+    "unique_keys": 257,
+    "matching_fingerprint_plan": true,
+    "overlap_batch01": {
+      "count": 9,
+      "dates_and_text_hashes_matching": 9,
+      "do_not_sum": true
+    }
+  },
+  "source_map": {
+    "run": 46440304183,
+    "artifact_count": 10,
+    "digests_metadata_match_prior_results": 10,
+    "expired": 0,
+    "expires": "2027-02-28T14:33:36Z",
+    "note": "Prior readback reported binary verification; this pass checked metadata and library annotation archive, did not redownload source archives or assert new binary verification."
+  },
+  "coverage": {
+    "candidate_1981_1989": {
+      "first_pass": 55,
+      "original_publication_evidence": 55,
+      "additional_dated_bound": 0,
+      "additional_preballot_brochure": 0,
+      "admitted": 0
+    },
+    "train_1990_2015": {
+      "first_pass": 161,
+      "original_publication_evidence": 113,
+      "additional_dated_bound": 0,
+      "additional_preballot_brochure": 1,
+      "admitted": 0
+    },
+    "validation_2016_2022": {
+      "first_pass": 41,
+      "original_publication_evidence": 15,
+      "additional_dated_bound": 2,
+      "additional_preballot_brochure": 0,
+      "admitted": 0
+    },
+    "total": 257,
+    "original_publication_gaps": 74,
+    "additional_dated_bounds": 2,
+    "additional_brochure_evidence_without_exact_date": 1,
+    "remaining_without_new_chronology_evidence": 71,
+    "prior_104_pending": 104,
+    "independent_review_completed": 0,
+    "second_reading_count": 4,
+    "admitted": 0
+  },
+  "reviews": [
+    {
+      "vote_id": "6090",
+      "theme": "nationalité",
+      "publication_date": null,
+      "availability_no_later_than": "2016-11-02",
+      "availability_type": "dated official cantonal decision explicitly citing BBl 2016 7581",
+      "sources": [
+        {
+          "url": "https://swissvotes.ch/vote/609.00/abstimmungstext-de.pdf",
+          "pages": "7581–7582"
+        },
+        {
+          "url": "https://www.zh.ch/bin/zhweb/publish/regierungsratsbeschluss-unterlagen./2016/1039/RRB-2016-1039.pdf",
+          "pages": "1",
+          "date": "2016-11-02"
+        },
+        {
+          "url": "https://www.bk.admin.ch/dam/de/sd-web/75Z9OV-noR2C/2017-02-12_erlaeuterungen_des_bundesrates.pdf",
+          "pages": "8, note 4; 5–7"
+        }
+      ],
+      "effects": [
+        {
+          "subtheme": "naturalisation facilitée",
+          "instrument_family": "droit_eligibilite",
+          "direction": "étendre",
+          "scope": "Étendre la compétence fédérale de naturalisation facilitée aux personnes de troisième génération étrangère.",
+          "article": "art. 38 al. 3 let. a",
+          "printed_page": 7581,
+          "numbers": [],
+          "conditions": "Pas de naturalisation automatique. Conditions de la loi distincte non encodées comme texte constitutionnel."
+        },
+        {
+          "subtheme": "naturalisation facilitée des enfants apatrides",
+          "instrument_family": "droit_eligibilite",
+          "direction": "maintenir",
+          "scope": "Conserver la naturalisation facilitée des enfants apatrides déjà prévue par le droit antérieur.",
+          "article": "art. 38 al. 3 let. b",
+          "printed_page": 7581,
+          "numbers": [],
+          "conditions": "Brochure p.8 note 4 confirme expressément l'absence de changement."
+        }
+      ],
+      "decision": "Correction substantielle: séparer extension et maintien, ne pas coder les enfants apatrides comme nouveau droit.",
+      "remaining": "Date exacte FF et preuve binaire de la nouvelle source non recalculée; revue indépendante par tiers requise.",
+      "vote_date": "2017-02-12",
+      "text_sha256": "c81fa593bde46990ff76cafdc9751f1c027115ae2cf14b89a0255bddaf911d1b",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_reviewer": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "6230",
+      "theme": "agriculture",
+      "publication_date": null,
+      "availability_no_later_than": "2018-08-22",
+      "availability_type": "dated official cantonal decision explicitly citing BBl 2018 3499",
+      "sources": [
+        {
+          "url": "https://swissvotes.ch/vote/623.00/abstimmungstext-de.pdf",
+          "pages": "3499–3500"
+        },
+        {
+          "url": "https://www.kuesnacht.ch/public/upload/assets/10590/25-11-2018_Beschluss%20Regierungsrat%20eidg.%20Abstimmung.pdf?fp=1",
+          "pages": "1",
+          "date": "2018-08-22"
+        }
+      ],
+      "effects": [
+        {
+          "subtheme": "bien-être animal",
+          "instrument_family": "financement_soutien",
+          "direction": "introduire",
+          "scope": "Inscrire une obligation constitutionnelle spécifique de soutien financier aux détenteurs des catégories de bovins et caprins énumérées lorsque les animaux adultes portent des cornes.",
+          "article": "art. 104 al. 3 let. b",
+          "printed_page": 3499,
+          "numbers": [],
+          "conditions": "Aucun montant dans le texte; pas d'interdiction générale d'écornage. Introduire qualifie l'obligation spécifique, pas les aides agricoles en général."
+        }
+      ],
+      "decision": "La lecture confirme l'instrument de soutien, non une interdiction. Harmoniser introduire/étendre par niveau juridique explicite; contraste par rapport aux aides existantes reste à documenter.",
+      "remaining": "Date exacte FF, texte antérieur art.104 et éventuelles aides existantes; revue indépendante par tiers.",
+      "vote_date": "2018-11-25",
+      "text_sha256": "cb63df78aa857f2a562843207c2b26f4b148260334893798f69d9a96de4b3f8b",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_reviewer": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "4880",
+      "theme": "santé",
+      "publication_date": null,
+      "availability_no_later_than": null,
+      "availability_type": "dated pre-ballot official brochure reproduces operative text with BBl 2001 6486 reference; exact dispatch/publication unknown",
+      "sources": [
+        {
+          "url": "https://swissvotes.ch/vote/488.00/abstimmungstext-de.pdf",
+          "pages": "6486–6487"
+        },
+        {
+          "url": "https://www.bk.admin.ch/dam/de/sd-web/EqQYkz8qUjiH/2002-06-02_erlaeuterungen_des_bundesrates.pdf",
+          "pages": "12, also 3–4 for prior law and scope"
+        }
+      ],
+      "effects": [
+        {
+          "subtheme": "protection prénatale et aide",
+          "instrument_family": "institution_procedure",
+          "direction": "introduire",
+          "scope": "Obligation fédérale de protection prénatale et directives d'aide aux femmes enceintes en détresse.",
+          "article": "art. 10a al.1",
+          "printed_page": 6486,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "interruption de grossesse",
+          "instrument_family": "penal_responsabilite",
+          "direction": "restreindre",
+          "scope": "Restreindre l'exception à la punissabilité à un danger vital physique aigu non évitable autrement.",
+          "article": "art. 10a al.2 let. a",
+          "printed_page": 6486,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "pression sur la grossesse",
+          "instrument_family": "restriction_interdiction",
+          "direction": "introduire",
+          "scope": "Interdiction de la pression visant une interruption de grossesse.",
+          "article": "art. 10a al.2 let. b",
+          "printed_page": 6487,
+          "numbers": [],
+          "conditions": null
+        },
+        {
+          "subtheme": "adoption",
+          "instrument_family": "droit_eligibilite",
+          "direction": "étendre",
+          "scope": "Consentement maternel seul possible dès le constat de la grossesse pour une adoption en cas de grossesse issue de violences.",
+          "article": "art. 10a al.2 let. c",
+          "printed_page": 6487,
+          "numbers": [],
+          "conditions": "Grossesse issue de violences."
+        },
+        {
+          "subtheme": "aide à la maternité",
+          "instrument_family": "financement_soutien",
+          "direction": "introduire",
+          "scope": "Obligation cantonale de fournir l'aide nécessaire en cas de détresse due à la grossesse; délégation à des organismes privés possible.",
+          "article": "art. 10a al.2 let. d",
+          "printed_page": 6487,
+          "numbers": [],
+          "conditions": "Nature et montant des prestations non chiffrés."
+        },
+        {
+          "subtheme": "application transitoire",
+          "instrument_family": "echeance_transition",
+          "direction": "réallouer",
+          "scope": "Substituer temporairement la règle constitutionnelle aux dispositions pénales autorisant un avortement non punissable.",
+          "article": "art.197 ch.1 dans BBl; ch.2 dans brochure",
+          "printed_page": 6487,
+          "numbers": [],
+          "conditions": "Jusqu'à l'entrée en vigueur de la nouvelle législation; codage du numéro distinct du contenu."
+        }
+      ],
+      "decision": "Ajouter l'obligation fédérale et la disposition transitoire explicite. Divergence de numérotation (ch.1 FF/ch.2 brochure) sans divergence matérielle; ne pas mélanger avec le premier objet du scrutin.",
+      "remaining": "Date exacte FF, expliquer numérotation par preuve officielle distincte, relecture indépendante; direction transition à harmoniser.",
+      "vote_date": "2002-06-02",
+      "text_sha256": "24431bedf128f4c01b50dd8d8edb1f06c3b2dc63e8af0ad1eb1cb85fe4c859ae",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_reviewer": "pending",
+      "admitted": false,
+      "exhaustive": false
+    },
+    {
+      "vote_id": "4440",
+      "theme": "protection sociale",
+      "publication_date": "1997-12-31",
+      "availability_no_later_than": "1997-12-31",
+      "availability_type": "AFS metadata page, BBl 1997 IV 1606–1607",
+      "sources": [
+        {
+          "url": "https://swissvotes.ch/vote/444.00/abstimmungstext-de.pdf",
+          "pages": "1606–1607 et notice AFS réf. 10054497"
+        }
+      ],
+      "effects": [
+        {
+          "subtheme": "seuils AVS",
+          "instrument_family": "prestation_assurance",
+          "direction": "diminuer",
+          "scope": "Dans les quatre dispositions citées de la dixième révision, remplacer 64 ans par 62 ans.",
+          "article": "disp. trans. art.23 al.1 ch.1",
+          "printed_page": 1606,
+          "numbers": [
+            {
+              "value": 64,
+              "unit": "ans",
+              "meaning": "seuil dans révision citée"
+            },
+            {
+              "value": 62,
+              "unit": "ans",
+              "meaning": "seuil de remplacement"
+            }
+          ],
+          "conditions": "Comparateur explicite: texte de la 10e révision, pas affirmation sur âge effectivement applicable au jour du vote."
+        },
+        {
+          "subtheme": "rente anticipée",
+          "instrument_family": "prestation_assurance",
+          "direction": "mixte",
+          "scope": "Fixer les modalités d'anticipation masculine, absence de rente pour enfant pendant anticipation et réduction actuarielle des rentes concernées.",
+          "article": "disp. trans. art.23 al.1 ch.2 (art.40 AVS)",
+          "printed_page": 1606,
+          "numbers": [
+            {
+              "value": 1,
+              "unit": "an",
+              "meaning": "anticipation"
+            },
+            {
+              "value": 2,
+              "unit": "ans",
+              "meaning": "anticipation alternative"
+            },
+            {
+              "value": 64,
+              "unit": "ans",
+              "meaning": "âge ouvrant droit anticipé"
+            },
+            {
+              "value": 63,
+              "unit": "ans",
+              "meaning": "âge ouvrant droit anticipé alternatif"
+            }
+          ],
+          "conditions": "Conditions ordinaires d'accès à la rente."
+        },
+        {
+          "subtheme": "transition AVS",
+          "instrument_family": "echeance_transition",
+          "direction": "mixte",
+          "scope": "Modifier la disposition transitoire d, supprimer ses alinéas 1 et 3 et prévoir l'anticipation à 63 ans pour les hommes après quatre ans; limiter la validité à l'entrée en vigueur de la 11e révision.",
+          "article": "disp. trans. art.23 al.1 ch.3 et al.2",
+          "printed_page": 1607,
+          "numbers": [
+            {
+              "value": 4,
+              "unit": "ans",
+              "meaning": "délai après entrée en vigueur"
+            },
+            {
+              "value": 63,
+              "unit": "ans",
+              "meaning": "âge masculin"
+            }
+          ],
+          "conditions": "Entrée en vigueur au début de l'année suivant acceptation, au plus tôt 1.1.1997. Contenu des alinéas supprimés reste à obtenir."
+        }
+      ],
+      "decision": "Résoudre le désaccord maintenir (archive locale) vs diminuer (lot 01) en conservant les deux niveaux: contraste avec le texte de la révision cité, et direction face au droit effectivement applicable encore inconnue.",
+      "remaining": "Récupérer BBl 1994 V 399, articles et transitoires d; pas de direction globale certifiée.",
+      "vote_date": "1998-09-27",
+      "text_sha256": "1f60d75838a54f68217932a0eb194300d3d14819a97b83780ca8434448078f0d",
+      "semantic_review": "second_source_reading_by_assistant",
+      "independent_reviewer": "pending",
+      "admitted": false,
+      "exhaustive": false
+    }
+  ],
+  "decision_log_fr": [
+    "Le checkpoint parallèle indique 257 premières lectures, pas 67. Ne pas additionner les 9 du lot 01 aux 257.",
+    "Deux dates de décisions cantonales pré-scrutin bornent la disponibilité, sans inventer la date de parution FF. Une brochure pré-scrutin reproduit un acte dont le numéro de disposition transitoire diffère.",
+    "La relecture à partir d'une source distincte n'est pas une certification indépendante par un autre réviseur. Tous restent en quarantaine.",
+    "Ne pas publier les PDFs ou leurs scans. Le dépôt ne contient ici que des résumés et références."
+  ],
+  "backlog": [
+    "Consolider le registre 257 à partir de l'archive vérifiée et appliquer les corrections par clé/date/hash; conserver le lot 01 comme trace.",
+    "Vérifier les 71 lacunes restantes de chronologie, les 3 preuves partielles ci-dessus, les 8 portées multi-objet et 5 sources alternatives; priorité aux 41 objets de validation sans choix par erreur.",
+    "Relecture clause par clause et comparaison du droit antérieur, harmoniser les 104 candidats V4/V5; obtenir revue indépendante et admission explicite.",
+    "Ne lancer V36.3 qu'après bilan exhaustif de la file; référence V24.1 inchangée."
+  ],
+  "reference_v24_1": 6.950427808889042,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false
+}

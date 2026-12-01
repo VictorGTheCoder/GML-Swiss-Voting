@@ -1,0 +1,135 @@
+{
+  "version": "V30.5h",
+  "source_commit": "c99eb4e47c261abdfc77b8acc98cbedc8717df13",
+  "run": 46315590953,
+  "artifact": 15331722870,
+  "zip_sha256": "c3c1110eceac667d5b606d93c243abb982f559edbbd3c5f9fea25939eaf4e101",
+  "manifest_sha256": "1a87dda70429612253883e91b388caad57a627e2c2fe9512b2294f2601094970",
+  "corpus_sha256": "5108a92c2b2796099fa5057afddc593e93f8591df8c88723f89383f10372fec8",
+  "roster_blob": "b90bf0de2543140ae749016823b9f233faa5f3df",
+  "source_manifest_blob": "2012cceb1e0fc98416919dbee2259b4c8eb0e313",
+  "candidate_count": 7,
+  "candidate_words": 12890,
+  "legal_pages": 71,
+  "mechanical_pass": 5,
+  "failed_footer_count": 6,
+  "rows": [
+    {
+      "vote_id": "3600",
+      "words": 121,
+      "pages": 1,
+      "failed_footers": [],
+      "admitted": false
+    },
+    {
+      "vote_id": "3640",
+      "words": 9157,
+      "pages": 49,
+      "failed_footers": [
+        880,
+        886,
+        888,
+        889,
+        915
+      ],
+      "admitted": false
+    },
+    {
+      "vote_id": "3730",
+      "words": 387,
+      "pages": 2,
+      "failed_footers": [],
+      "admitted": false
+    },
+    {
+      "vote_id": "3820",
+      "words": 1431,
+      "pages": 7,
+      "failed_footers": [],
+      "admitted": false
+    },
+    {
+      "vote_id": "3890",
+      "words": 666,
+      "pages": 6,
+      "failed_footers": [],
+      "admitted": false
+    },
+    {
+      "vote_id": "3930",
+      "words": 128,
+      "pages": 1,
+      "failed_footers": [],
+      "admitted": false
+    },
+    {
+      "vote_id": "3990",
+      "words": 1000,
+      "pages": 5,
+      "failed_footers": [
+        881
+      ],
+      "admitted": false
+    }
+  ],
+  "visual_review": [
+    {
+      "vote_id": "3640",
+      "url": "https://swissvotes.ch/vote/364.00/abstimmungstext-de.pdf",
+      "physical_pages": [
+        9,
+        15,
+        17,
+        18,
+        44
+      ],
+      "printed_pages": [
+        880,
+        886,
+        888,
+        889,
+        915
+      ],
+      "observations": "All expected numbers visible in current PDF rendering; all five pages contain normative text. Keep every page; embedded text omits four numbers, recognizes 915 as 315. No byte identity assertion for rendered copy."
+    },
+    {
+      "vote_id": "3990",
+      "url": "https://swissvotes.ch/vote/399.00/abstimmungstext-de.pdf",
+      "physical_pages": [
+        5
+      ],
+      "printed_pages": [
+        881
+      ],
+      "observations": "Expected 881 visible in current rendering; section IV submits act to mandatory popular/cantonal vote, followed by signatures. Keep page; OCR missed printed number. No byte identity assertion for rendered copy."
+    }
+  ],
+  "checks": {
+    "zip_digest": "passed",
+    "corpus_digest": "passed",
+    "unique_ids": "passed",
+    "individual_text_digests": "passed",
+    "word_counts_and_page_sums": "passed",
+    "metadata_agreement_and_chronology": "passed",
+    "historical_roster_join": "passed",
+    "ci_run": 46315590895,
+    "ci_jobs_success": 3
+  },
+  "cumulative_candidates": 15,
+  "cumulative_words": 16999,
+  "cumulative_kept_pages": 92,
+  "potential_train_coverage": [
+    173,
+    240
+  ],
+  "remaining_unacquired_train": 67,
+  "remaining_unacquired_train_dates": 28,
+  "remaining_unacquired_validation": 7,
+  "remaining_unacquired_validation_dates": 5,
+  "new_admissions": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false,
+  "best_exploratory_mae_pp": 6.950427808889042,
+  "decision": "Visual corroboration of six footers does not establish OCR fidelity or binary identity. Do not loosen threshold or rerun acquisition of these seven candidates. Preserve candidates; extend roster via bounded acquisition with independent metadata checks and admission protocol."
+}

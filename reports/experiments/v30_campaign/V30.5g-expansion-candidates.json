@@ -1,0 +1,188 @@
+{
+  "version": "V30.5g",
+  "source_roster_blob": "b90bf0de2543140ae749016823b9f233faa5f3df",
+  "selection": "Chronological initial training gaps; inspect first six on 1990-04-01, both on 1992-02-16, then first ID of next six distinct dates. No errors consulted.",
+  "rows": [
+    {
+      "vote_id": "3600",
+      "swissvotes_id": "360.00",
+      "vote_date": "1990-04-01",
+      "publication_date": "1989-12-28",
+      "first_page": 1671,
+      "last_page": 1671,
+      "physical_legal_pages": 1,
+      "archive_metadata_page": 2,
+      "archive_id": "10051266",
+      "year": 1989,
+      "volume": 3,
+      "issue": 51,
+      "subject_fr": "autoroute Murten–Yverdon",
+      "url": "https://swissvotes.ch/vote/360.00/abstimmungstext-de.pdf",
+      "evidence": "first page and final AFS metadata page visually inspected",
+      "admitted": false
+    },
+    {
+      "vote_id": "3640",
+      "swissvotes_id": "364.00",
+      "vote_date": "1990-04-01",
+      "publication_date": "1989-07-04",
+      "first_page": 872,
+      "last_page": 920,
+      "physical_legal_pages": 49,
+      "archive_metadata_page": 50,
+      "archive_id": "10051091",
+      "year": 1989,
+      "volume": 2,
+      "issue": 26,
+      "subject_fr": "organisation judiciaire",
+      "url": "https://swissvotes.ch/vote/364.00/abstimmungstext-de.pdf",
+      "evidence": "first page and final AFS metadata page visually inspected",
+      "admitted": false
+    },
+    {
+      "vote_id": "3730",
+      "swissvotes_id": "373.00",
+      "vote_date": "1992-02-16",
+      "publication_date": "1990-04-03",
+      "first_page": 1594,
+      "last_page": 1595,
+      "physical_legal_pages": 2,
+      "archive_metadata_page": 3,
+      "archive_id": "10051377",
+      "year": 1990,
+      "volume": 1,
+      "issue": 13,
+      "subject_fr": "assurance maladie",
+      "url": "https://swissvotes.ch/vote/373.00/abstimmungstext-de.pdf",
+      "evidence": "first page and final AFS metadata page visually inspected",
+      "admitted": false
+    },
+    {
+      "vote_id": "3820",
+      "swissvotes_id": "382.00",
+      "vote_date": "1992-09-27",
+      "publication_date": "1991-10-15",
+      "first_page": 1597,
+      "last_page": 1603,
+      "physical_legal_pages": 7,
+      "archive_metadata_page": 8,
+      "archive_id": "10051981",
+      "year": 1991,
+      "volume": 3,
+      "issue": 40,
+      "subject_fr": "transversale ferroviaire alpine",
+      "url": "https://swissvotes.ch/vote/382.00/abstimmungstext-de.pdf",
+      "evidence": "first page and final AFS metadata page visually inspected",
+      "admitted": false
+    },
+    {
+      "vote_id": "3890",
+      "swissvotes_id": "389.00",
+      "vote_date": "1993-03-07",
+      "publication_date": "1992-10-20",
+      "first_page": 107,
+      "last_page": 112,
+      "physical_legal_pages": 6,
+      "archive_metadata_page": 7,
+      "archive_id": "10052400",
+      "year": 1992,
+      "volume": 6,
+      "issue": 42,
+      "subject_fr": "droits sur les carburants",
+      "url": "https://swissvotes.ch/vote/389.00/abstimmungstext-de.pdf",
+      "evidence": "first page and final AFS metadata page visually inspected",
+      "admitted": false
+    },
+    {
+      "vote_id": "3930",
+      "swissvotes_id": "393.00",
+      "vote_date": "1993-06-06",
+      "publication_date": "1993-03-30",
+      "first_page": 1045,
+      "last_page": 1045,
+      "physical_legal_pages": 1,
+      "archive_metadata_page": 2,
+      "archive_id": "10052546",
+      "year": 1993,
+      "volume": 1,
+      "issue": 12,
+      "subject_fr": "nouveaux avions de combat",
+      "url": "https://swissvotes.ch/vote/393.00/abstimmungstext-de.pdf",
+      "evidence": "first page and final AFS metadata page visually inspected",
+      "admitted": false
+    },
+    {
+      "vote_id": "3990",
+      "swissvotes_id": "399.00",
+      "vote_date": "1993-11-28",
+      "publication_date": "1993-07-06",
+      "first_page": 877,
+      "last_page": 881,
+      "physical_legal_pages": 5,
+      "archive_metadata_page": 6,
+      "archive_id": "10052660",
+      "year": 1993,
+      "volume": 2,
+      "issue": 26,
+      "subject_fr": "régime financier",
+      "url": "https://swissvotes.ch/vote/399.00/abstimmungstext-de.pdf",
+      "evidence": "first page and final AFS metadata page visually inspected",
+      "admitted": false
+    }
+  ],
+  "unavailable": [
+    {
+      "vote_id": "3590",
+      "url": "https://swissvotes.ch/vote/359.00/abstimmungstext-de.pdf",
+      "status": "web_reader_inaccessible_not_proof_of_source_absence"
+    },
+    {
+      "vote_id": "3610",
+      "url": "https://swissvotes.ch/vote/361.00/abstimmungstext-de.pdf",
+      "status": "web_reader_inaccessible_not_proof_of_source_absence"
+    },
+    {
+      "vote_id": "3620",
+      "url": "https://swissvotes.ch/vote/362.00/abstimmungstext-de.pdf",
+      "status": "web_reader_inaccessible_not_proof_of_source_absence"
+    },
+    {
+      "vote_id": "3630",
+      "url": "https://swissvotes.ch/vote/363.00/abstimmungstext-de.pdf",
+      "status": "web_reader_inaccessible_not_proof_of_source_absence"
+    },
+    {
+      "vote_id": "3740",
+      "url": "https://swissvotes.ch/vote/374.00/abstimmungstext-de.pdf",
+      "status": "web_reader_inaccessible_not_proof_of_source_absence"
+    },
+    {
+      "vote_id": "3750",
+      "url": "https://swissvotes.ch/vote/375.00/abstimmungstext-de.pdf",
+      "status": "web_reader_inaccessible_not_proof_of_source_absence"
+    },
+    {
+      "vote_id": "3980",
+      "url": "https://swissvotes.ch/vote/398.00/abstimmungstext-de.pdf",
+      "status": "web_reader_inaccessible_not_proof_of_source_absence"
+    }
+  ],
+  "validation_direct_links_observed_not_reaudited": [
+    5970,
+    6280,
+    6530
+  ],
+  "candidate_count": 7,
+  "dates": 6,
+  "legal_pages": 71,
+  "new_admissions": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false,
+  "checks": {
+    "exact_roster_join": true,
+    "pre_vote_publication": true,
+    "unique_archive": true,
+    "expected_counts": true
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "version": "V36.2-pilot",
+  "status": "candidates_only",
+  "admitted": false,
+  "exhaustive": false,
+  "notes": "Descriptions initiales abrégées, 57 textes V30 et source parlementaire alternative de 4250. Les ancrages des 57 textes ont été retrouvés exactement dans le corpus normalisé local. Revue indépendante et exhaustivité non acquises. Le lot 6170 n'a pas de date de publication prouvée; 4250 est lu sur le web, sans relecture binaire. Ne jamais traiter les directions candidates comme certifiées.",
+  "source_4250": "https://www.parlament.ch/centers/documents/de/VH_91_019.pdf",
+  "rows": [
+    {
+      "vote_id": "3590",
+      "theme": "plafond réseau routier",
+      "direction": "restreindre",
+      "effect_principal": "Surface du réseau motorisé plafonnée au 30.4.1986; compensation locale des nouvelles surfaces, exceptions cantonales.",
+      "source_anchor": "den am 30. April 1986 festgestellten Umfang",
+      "admitted": false
+    },
+    {
+      "vote_id": "3600",
+      "theme": "autoroute Morat–Yverdon",
+      "direction": "restreindre",
+      "effect_principal": "Interdire construction et exploitation de route nationale entre Morat et Yverdon.",
+      "source_anchor": "Zwischen Murten und Yverdon darf keine Nationalstrasse gebaut",
+      "admitted": false
+    },
+    {
+      "vote_id": "3610",
+      "theme": "autoroute Knonau",
+      "direction": "restreindre",
+      "effect_principal": "Exclure routes nationales et raccordements dans le district Affoltern, ainsi que raccordements à Birmensdorf.",
+      "source_anchor": "bleibt frei von Nationalstrassen",
+      "admitted": false
+    },
+    {
+      "vote_id": "3620",
+      "theme": "autoroute Bienne–Soleure",
+      "direction": "restreindre",
+      "effect_principal": "Interdire route nationale entre Zuchwil et Bienne dans les districts énumérés.",
+      "source_anchor": "keine Nationalstrasse erstellt oder betrieben werden",
+      "admitted": false
+    },
+    {
+      "vote_id": "3630",
+      "theme": "viticulture",
+      "direction": "non_déterminée",
+      "effect_principal": "Zonage, permis de plantation, exceptions pour usage propre jusqu'à 400 m² et aides.",
+      "source_anchor": "Ausserhalb der Rebbauzone dürfen keine Reben angepflanzt werden",
+      "admitted": false
+    },
+    {
+      "vote_id": "3650",
+      "theme": "nucléaire",
+      "direction": "restreindre",
+      "effect_principal": "Interdire nouvelles installations, renouvellement et imposer fermeture des anciennes dès que possible.",
+      "source_anchor": "Sie sind so rasch als möglich stillzulegen",
+      "admitted": false
+    },
+    {
+      "vote_id": "3660",
+      "theme": "moratoire nucléaire",
+      "direction": "restreindre",
+      "effect_principal": "Suspendre dix ans les autorisations de nouvelles installations définies par absence de permis au 30.9.1986.",
+      "source_anchor": "Für die Dauer von zehn Jahren",
+      "admitted": false
+    },
+    {
+      "vote_id": "3670",
+      "theme": "politique énergétique",
+      "direction": "introduire",
+      "effect_principal": "Compétences fédérales sur utilisation rationnelle et renouvelables; compétences cantonales notamment bâtiments.",
+      "source_anchor": "die Nutzung einheimischer und erneuerbarer Energien",
+      "admitted": false
+    },
+    {
+      "vote_id": "3690",
+      "theme": "droits politiques",
+      "direction": "étendre",
+      "effect_principal": "Droit de vote fédéral à 18 ans sous conditions d'éligibilité.",
+      "source_anchor": "das 18. Altersjahr zurückgelegt haben",
+      "admitted": false
+    },
+    {
+      "vote_id": "3700",
+      "theme": "transports publics",
+      "direction": "étendre",
+      "effect_principal": "Promotion et financement fédéral d'une offre publique de base.",
+      "source_anchor": "Der Bund fördert den öffentlichen Verkehr",
+      "admitted": false
+    },
+    {
+      "vote_id": "3710",
+      "theme": "fiscalité indirecte",
+      "direction": "mixte",
+      "effect_principal": "Réorganiser impôts fédéraux; impôt sur chiffre d'affaires plafonné à 6,2 %.",
+      "source_anchor": "Die Steuer beträgt höchstens 6,2 Prozent",
+      "admitted": false
+    },
+    {
+      "vote_id": "3720",
+      "theme": "obligation militaire",
+      "direction": "introduire",
+      "effect_principal": "Travail d'intérêt public en cas d'objection de conscience reconnue; normalement 1,5 fois le service refusé, maximum deux ans, condamnation maintenue.",
+      "source_anchor": "höchstens aber zwei Jahre",
+      "admitted": false
+    },
+    {
+      "vote_id": "3730",
+      "theme": "assurance maladie",
+      "direction": "mixte",
+      "effect_principal": "Tarifs et contributions fédérales; réductions de primes et participation aux coûts pour assurés économiquement faibles.",
+      "source_anchor": "Die Kantone ermässigen in der Krankenversicherung",
+      "admitted": false
+    },
+    {
+      "vote_id": "3740",
+      "theme": "expérimentation animale",
+      "direction": "restreindre",
+      "effect_principal": "Interdire expériences causant douleur, souffrance ou dommage; exceptions légales et réduction progressive.",
+      "source_anchor": "Tierversuche, welche einem Tier Schmerzen, Leiden oder Schäden zufügen",
+      "admitted": false
+    },
+    {
+      "vote_id": "3750",
+      "theme": "Bretton Woods",
+      "direction": "introduire",
+      "effect_principal": "Approuver adhésion aux institutions et autoriser son exécution.",
+      "source_anchor": "den Beitritt der Schweiz zu den in Absatz l aufgeführten",
+      "admitted": false
+    },
+    {
+      "vote_id": "3760",
+      "theme": "Bretton Woods",
+      "direction": "introduire",
+      "effect_principal": "Régler participation, accords de recapitalisation et financement.",
+      "source_anchor": "im Rahmen der bewilligten Kredite",
+      "admitted": false
+    },
+    {
+      "vote_id": "3770",
+      "theme": "eaux",
+      "direction": "non_déterminée",
+      "effect_principal": "Régime de protection des eaux superficielles et souterraines; devoir de diligence.",
+      "source_anchor": "Dieses Gesetz gilt für alle ober- und unterirdischen Gewässer",
+      "admitted": false
+    },
+    {
+      "vote_id": "3780",
+      "theme": "eaux naturelles",
+      "direction": "étendre",
+      "effect_principal": "Protéger eaux et rives, limiter interventions et prévoir assainissement conditionnel.",
+      "source_anchor": "sind örtlich zu beschränken",
+      "admitted": false
+    },
+    {
+      "vote_id": "3800",
+      "theme": "service civil",
+      "direction": "introduire",
+      "effect_principal": "Inscrire le service civil de remplacement prévu par la loi.",
+      "source_anchor": "Das Gesetz sieht einen zivilen Ersatzdienst vor",
+      "admitted": false
+    },
+    {
+      "vote_id": "3820",
+      "theme": "transit alpin",
+      "direction": "étendre",
+      "effect_principal": "Développer axes Gothard et Lötschberg-Simplon et viser transfert du fret vers rail.",
+      "source_anchor": "Gotthard und Lötschberg-Simplon",
+      "admitted": false
+    },
+    {
+      "vote_id": "3840",
+      "theme": "indemnités parlementaires",
+      "direction": "non_déterminée",
+      "effect_principal": "Indemnité annuelle de base des conseillers nationaux de 50 000 CHF.",
+      "source_anchor": "von 50 000 Franken",
+      "admitted": false
+    },
+    {
+      "vote_id": "3850",
+      "theme": "fonctionnement parlementaire",
+      "direction": "introduire",
+      "effect_principal": "Crédit annuel soutien administratif et scientifique et contribution aux frais.",
+      "source_anchor": "ein jährlicher Kredit",
+      "admitted": false
+    },
+    {
+      "vote_id": "3890",
+      "theme": "carburants",
+      "direction": "augmenter",
+      "effect_principal": "Hausse des droits de douane; différence 8 centimes/litre essence sans plomb/plombée.",
+      "source_anchor": "um 8 Rappen je Liter niedriger",
+      "admitted": false
+    },
+    {
+      "vote_id": "3900",
+      "theme": "casinos",
+      "direction": "mixte",
+      "effect_principal": "Autorisation sous concession et taxe plafonnée à 80 % du produit brut pour financement fédéral AVS/AI.",
+      "source_anchor": "Spielbanken bedürfen einer Konzession des Bundes",
+      "admitted": false
+    },
+    {
+      "vote_id": "3910",
+      "theme": "expérimentation animale",
+      "direction": "restreindre",
+      "effect_principal": "Interdire expériences liées à médecine humaine et notamment recherche fondamentale, comportementale et vétérinaire.",
+      "source_anchor": "Das Verbot von Tierversuchen erstreckt sich auch auf",
+      "admitted": false
+    },
+    {
+      "vote_id": "4030",
+      "theme": "publicité alcool",
+      "direction": "restreindre",
+      "effect_principal": "Interdiction publicité marques et assimilés, exceptions légales, délai maximal trois ans.",
+      "source_anchor": "Die Werbung für alkoholische Getränke und deren Marken ist untersagt",
+      "admitted": false
+    },
+    {
+      "vote_id": "4040",
+      "theme": "publicité tabac",
+      "direction": "mixte",
+      "effect_principal": "Interdiction publicitaire et affectation au moins 1 % des recettes fiscales à prévention.",
+      "source_anchor": "Die Werbung für Tabakwaren und deren Marken ist untersagt",
+      "admitted": false
+    },
+    {
+      "vote_id": "4050",
+      "theme": "vignette",
+      "direction": "maintenir",
+      "effect_principal": "Proroger redevance annuelle de 40 CHF pour véhicules et remorques jusqu'à 3,5 t.",
+      "source_anchor": "eine jährliche Abgabe von 40 Franken",
+      "admitted": false
+    },
+    {
+      "vote_id": "4060",
+      "theme": "transport lourd",
+      "direction": "maintenir",
+      "effect_principal": "Proroger redevance annuelle au-delà de 3,5 t avec barèmes.",
+      "source_anchor": "über 3,5 Tonnen eine jährliche Abgabe",
+      "admitted": false
+    },
+    {
+      "vote_id": "4070",
+      "theme": "transport lourd",
+      "direction": "introduire",
+      "effect_principal": "Autoriser redevance liée à prestations/consommation limitée aux coûts non couverts.",
+      "source_anchor": "Der Reinertrag der Abgabe darf die ungedeckten Kosten nicht übersteigen",
+      "admitted": false
+    },
+    {
+      "vote_id": "4270",
+      "theme": "compétences militaires",
+      "direction": "supprimer",
+      "effect_principal": "Abroger compétence cantonale équipement personnel au 1.1.1998.",
+      "source_anchor": "Artikel 20 Absatz 3 der Bundesverfassung wird auf den 1. Januar 1998 aufgehoben",
+      "admitted": false
+    },
+    {
+      "vote_id": "4280",
+      "theme": "alcool",
+      "direction": "supprimer",
+      "effect_principal": "Supprimer obligation achat appareils de distillation et reprise eau-de-vie; reprise nationale possible.",
+      "source_anchor": "kann der Bund den im Inland hergestellten Branntwein zu angemessenen Preisen übernehmen",
+      "admitted": false
+    },
+    {
+      "vote_id": "4290",
+      "theme": "mobilité combinée",
+      "direction": "supprimer",
+      "effect_principal": "Supprimer affectation fédérale aux parkings de gare.",
+      "source_anchor": "Aufhebung der Bundesbeiträge an Bahnhofparkplatzanlagen",
+      "admitted": false
+    },
+    {
+      "vote_id": "4380",
+      "theme": "politique des drogues",
+      "direction": "restreindre",
+      "effect_principal": "Politique restrictive d'abstinence, prévention, soins et réinsertion; interdiction délivrance sous exceptions médicales limitées.",
+      "source_anchor": "mit einer restriktiven, direkt auf Abstinenz ausgerichteten Drogenpolitik",
+      "admitted": false
+    },
+    {
+      "vote_id": "4540",
+      "theme": "asile",
+      "direction": "non_déterminée",
+      "effect_principal": "Régler protection et statut, séjour lié à l'asile, protection provisoire et retour.",
+      "source_anchor": "Es schliesst das Recht auf Anwesenheit in der Schweiz ein",
+      "admitted": false
+    },
+    {
+      "vote_id": "4580",
+      "theme": "assurance maternité",
+      "direction": "introduire",
+      "effect_principal": "Prestations de base et perte de gain pour maternité et accueil en vue d'adoption.",
+      "source_anchor": "eine Entschädigung für Erwerbsausfall",
+      "admitted": false
+    },
+    {
+      "vote_id": "4620",
+      "theme": "procréation",
+      "direction": "restreindre",
+      "effect_principal": "Interdire conception hors du corps de la femme et usage de gamètes de tiers.",
+      "source_anchor": "Die Zeugung ausserhalb des Körpers der Frau ist unzulässig",
+      "admitted": false
+    },
+    {
+      "vote_id": "4690",
+      "theme": "retraite",
+      "direction": "étendre",
+      "effect_principal": "Rente dès 62 ans si absence de travail ou revenu inférieur à 1,5 fois rente minimale.",
+      "source_anchor": "das Anderthalbfache der Mindestrente",
+      "admitted": false
+    },
+    {
+      "vote_id": "4700",
+      "theme": "retraite",
+      "direction": "étendre",
+      "effect_principal": "Rente dès 62 ans et règle de rente partielle, abaissement et anticipation possibles.",
+      "source_anchor": "Altersrenten werden ab dem vollendeten 62. Altersjahr gewährt",
+      "admitted": false
+    },
+    {
+      "vote_id": "6170",
+      "theme": "audiovisuel",
+      "direction": "mixte",
+      "effect_principal": "Interdire redevance et subventions fédérales; enchères de concessions et absence de stations fédérales en temps de paix.",
+      "source_anchor": "dürfen keine Empfangsgebühren erheben",
+      "admitted": false
+    },
+    {
+      "vote_id": "6530",
+      "theme": "droits de timbre",
+      "direction": "supprimer",
+      "effect_principal": "Abroger art. 1 al.1 let.a et art.5–12; vérifier portée avec droit antérieur.",
+      "source_anchor": "Erster Abschnitt (Art. 5–12) Aufgehoben",
+      "admitted": false
+    },
+    {
+      "vote_id": "3870",
+      "theme": "droit foncier rural",
+      "direction": "non_déterminée",
+      "effect_principal": "Régler acquisition, gage, division et lutter contre prix excessifs.",
+      "source_anchor": "übersetzte Preise für landwirtschaftlichen Boden zu bekämpfen",
+      "admitted": false
+    },
+    {
+      "vote_id": "3930",
+      "theme": "aviation militaire",
+      "direction": "restreindre",
+      "effect_principal": "Interdire acquisitions de nouveaux avions de combat jusqu'en 2000 selon définition temporelle.",
+      "source_anchor": "Der Bund beschafft bis zum Jahre 2000 keine neuen Kampfflugzeuge",
+      "admitted": false
+    },
+    {
+      "vote_id": "3860",
+      "theme": "droits de timbre",
+      "direction": "non_déterminée",
+      "effect_principal": "Réviser régime sur émissions et transactions de titres.",
+      "source_anchor": "Der Bund erhebt Stempelabgaben",
+      "admitted": false
+    },
+    {
+      "vote_id": "3990",
+      "theme": "TVA",
+      "direction": "introduire",
+      "effect_principal": "Autoriser TVA avec déduction préalable; plafond 6,2 %, 5 % du produit réservé aux mesures allégeant faibles revenus.",
+      "source_anchor": "Die Steuer beträgt höchstens 6,2 Prozent",
+      "admitted": false
+    },
+    {
+      "vote_id": "4000",
+      "theme": "TVA",
+      "direction": "augmenter",
+      "effect_principal": "Majoration maximale 0,3 pp pour assainir finances, liée à arrêté régime financier.",
+      "source_anchor": "0,3 Prozentpunkten",
+      "admitted": false
+    },
+    {
+      "vote_id": "4010",
+      "theme": "AVS et AI",
+      "direction": "introduire",
+      "effect_principal": "Autoriser hausse TVA maximale 1 pp si financement compromis par démographie; décision sous référendum facultatif.",
+      "source_anchor": "einen Prozentpunkt angehoben werden",
+      "admitted": false
+    },
+    {
+      "vote_id": "4020",
+      "theme": "impôts de consommation",
+      "direction": "mixte",
+      "effect_principal": "Autoriser taxes huiles minérales, bière et automobiles; affectation routière prévue.",
+      "source_anchor": "Besondere Verbrauchssteuern nach Absatz l Buchstabe b",
+      "admitted": false
+    },
+    {
+      "vote_id": "3640",
+      "theme": "justice",
+      "direction": "non_déterminée",
+      "effect_principal": "Réviser organisation justice, notamment 30 membres Tribunal fédéral et 15 juges suppléants.",
+      "source_anchor": "Das Bundesgericht besteht aus 30 Mitgliedern und 15",
+      "admitted": false
+    },
+    {
+      "vote_id": "3810",
+      "theme": "droit pénal",
+      "direction": "mixte",
+      "effect_principal": "Réviser infractions contre intégrité sexuelle dans codes pénal et pénal militaire; analyse détaillée des changements requise.",
+      "source_anchor": "Strafbare Handlungen gegen die sexuelle Integritat",
+      "admitted": false
+    },
+    {
+      "vote_id": "4160",
+      "theme": "assurance maladie",
+      "direction": "mixte",
+      "effect_principal": "Assurance soins obligatoire, cotisations selon capacité économique, participation employeurs, exemption enfants, contribution fédérale minimale du quart.",
+      "source_anchor": "Die Krankenpflegeversicherung ist für die ganze Bevölkerung",
+      "admitted": false
+    },
+    {
+      "vote_id": "4220",
+      "theme": "AVS",
+      "direction": "mixte",
+      "effect_principal": "Réviser affiliation et cotisation, notamment non-actifs jusqu'à 64 ans femmes/65 hommes; autres effets à examiner.",
+      "source_anchor": "Frauen das 64. und Männer das 65. Altersjahr",
+      "admitted": false
+    },
+    {
+      "vote_id": "4230",
+      "theme": "AVS et AI",
+      "direction": "étendre",
+      "effect_principal": "Droits neutres sexe et état civil, bonifications de prise en charge, rente dès 62 ans si cessation d'activité; maximum double du minimum.",
+      "source_anchor": "Die Höchstrente darf das Doppelte der Mindestrente nicht",
+      "admitted": false
+    },
+    {
+      "vote_id": "3680",
+      "theme": "circulation routière",
+      "direction": "mixte",
+      "effect_principal": "Réviser dimensions et masses des véhicules, apprentissage et recours des communes.",
+      "source_anchor": "Die Gemeinden sind in kantonalen Verfahren",
+      "admitted": false
+    },
+    {
+      "vote_id": "3790",
+      "theme": "contre-projet procréation/génétique",
+      "direction": "mixte",
+      "effect_principal": "Art.2 seulement : encadrer assistance procréation, protéger données génétiques et réglementer technologies sur autres organismes.",
+      "source_anchor": "Die Verfahren der Fortpflanzungshilfe dürfen nur angewendet werden",
+      "admitted": false
+    },
+    {
+      "vote_id": "4180",
+      "theme": "contre-projet agriculture",
+      "direction": "mixte",
+      "effect_principal": "Art.2 seulement : missions agriculture, soutien exploitations liées au sol, paiements directs et incitations environnementales.",
+      "source_anchor": "Er ergänzt das bäuerliche Einkommen durch Direktzahlungen",
+      "admitted": false
+    },
+    {
+      "vote_id": "4200",
+      "theme": "filières agricoles",
+      "direction": "introduire",
+      "effect_principal": "Autoriser contributions de solidarité obligatoires sous conditions et encadrer affectation et contrôle.",
+      "source_anchor": "Die Solidaritätsbeiträge stehen den Organisationen zur Finanzierung",
+      "admitted": false
+    },
+    {
+      "vote_id": "4250",
+      "theme": "langues nationales",
+      "direction": "étendre",
+      "effect_principal": "Encourager échanges; soutenir romanche et italien dans GR/TI; romanche langue officielle des rapports fédéraux avec locuteurs.",
+      "source_anchor": "Art.116 al.2–4, arrêté final p.92 du cahier 91.019, décembre 1995",
+      "admitted": false
+    }
+  ]
+}
