@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from sklearn.linear_model import Ridge
 from threadpoolctl import threadpool_limits
 
 from scripts.modeling.audit_xgboost_capacity import prepare_fold, reconstruct
@@ -34,8 +35,6 @@ from scripts.modeling.spatial_margins_v81 import (
 )
 from scripts.modeling.temporal_drift_v6 import recency_weights
 
-from sklearn.linear_model import Ridge
-
 CANDIDATES = ("ridge_independent", "xgb_independent", "pca_ridge_residual", "pca15")
 
 def local_predict(tx, vx, y, proto, kind):
@@ -56,7 +55,7 @@ def local_predict(tx, vx, y, proto, kind):
                 continue
             model = Ridge(alpha=100.0)
             model.fit(tx[mask], y[mask][:, js])
-            out[:, js] = model.predict(vx)
+            out[:, js] = np.asarray(model.predict(vx)).reshape(len(vx), len(js))
     elif kind == "xgb":
         for j, target in enumerate(y.T):
             mask = np.isfinite(target)
