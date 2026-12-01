@@ -288,7 +288,7 @@
         },
         {
           "subtheme": "redevance routes nationales",
-          "instrument_family": "fiscalite",
+          "instrument_family": "taxe_financement",
           "direction": "maintenir",
           "scope": "Redevance sur les véhicules et remorques hors régime poids lourds.",
           "article": "Cst. art. 85a",
@@ -298,7 +298,7 @@
         },
         {
           "subtheme": "fonds routier",
-          "instrument_family": "financement",
+          "instrument_family": "taxe_financement",
           "direction": "introduire",
           "scope": "Fonds pour routes nationales et contributions aux infrastructures urbaines liées à la circulation routière.",
           "article": "Cst. art. 86 al. 1",
@@ -308,7 +308,7 @@
         },
         {
           "subtheme": "recettes affectées",
-          "instrument_family": "financement",
+          "instrument_family": "taxe_financement",
           "direction": "réallouer",
           "scope": "Affectation des produits nets de redevance routière, impôt spécifique, surtaxe et redevance de propulsion alternative.",
           "article": "Cst. art. 86 al. 2 let. a-d",
@@ -318,7 +318,7 @@
         },
         {
           "subtheme": "part de recettes carburants",
-          "instrument_family": "financement",
+          "instrument_family": "taxe_financement",
           "direction": "réallouer",
           "scope": "Part liée à la somme de deux bases de calcul, plafonnée annuellement et indexable par la loi.",
           "article": "Cst. art. 86 al. 2 let. e",
@@ -344,7 +344,7 @@
         },
         {
           "subtheme": "part ordinaire du fonds",
-          "instrument_family": "financement",
+          "instrument_family": "taxe_financement",
           "direction": "réallouer",
           "scope": "Part ordinaire du produit net de l'impôt carburants hors aviation.",
           "article": "Cst. art. 86 al. 2 let. f",
@@ -360,7 +360,7 @@
         },
         {
           "subtheme": "financement spécial routier",
-          "instrument_family": "financement",
+          "instrument_family": "taxe_financement",
           "direction": "réallouer",
           "scope": "Financement distinct pour trafic combiné, routes principales, protection, contributions cantonales, recherche et administration.",
           "article": "Cst. art. 86 al. 3-5",
@@ -376,7 +376,7 @@
         },
         {
           "subtheme": "financement aérien",
-          "instrument_family": "financement",
+          "instrument_family": "taxe_financement",
           "direction": "réallouer",
           "scope": "Affectation à environnement, sûreté non publique et sécurité technique aérienne.",
           "article": "Cst. art. 87b",
@@ -392,7 +392,7 @@
         },
         {
           "subtheme": "propulsion alternative",
-          "instrument_family": "fiscalite",
+          "instrument_family": "taxe_financement",
           "direction": "introduire",
           "scope": "Compétence facultative de percevoir une redevance sur d'autres moyens de propulsion et obligation de surtaxe aviation en cas de fonds insuffisants.",
           "article": "Cst. art. 131 al. 2 et 2bis",
@@ -402,7 +402,7 @@
         },
         {
           "subtheme": "transition ferroviaire",
-          "instrument_family": "financement",
+          "instrument_family": "taxe_financement",
           "direction": "réallouer",
           "scope": "Affectation transitoire possible au rail puis remboursement des avances; taux réduit avant application du taux ordinaire.",
           "article": "Cst. art. 196 ch. 3 al. 2-2ter",
@@ -595,7 +595,7 @@
         },
         {
           "subtheme": "sanctions pénales",
-          "instrument_family": "restriction_interdiction",
+          "instrument_family": "penal_responsabilite",
           "direction": "mixte",
           "scope": "Révision des dispositions répressives relatives aux abus, maternité de substitution, patrimoine germinal, sélection et défaut de consentement ou d'autorisation.",
           "article": "LPMA art. 29-35",
@@ -3785,7 +3785,8 @@
     "Deux chemins d'accès bloqués contournés via les nouveaux liens admin.ch; arrêtés lus visuellement. Trois identités d'objet attestées par communiqués contemporains. Les clauses du traité ne sont pas déduites de son titre ni des résumés. Trois secondes lectures dont deux partielles, aucune admission; une seconde lecture ne signifie pas exhaustivité.",
     "Six secondes lectures supplémentaires (2018) : fiscalité, médias, voies cyclables, deux initiatives agricoles distinctes et monnaie pleine. Métadonnées PDF du 10 juin erronées; identité contrôlée sur couverture et acte. Les dates de bouclage/affichage ne sont pas assimilées à une preuve de publication binaire. Aucune admission.",
     "Passage 13: trois actes relus visuellement sur sept pages; 18 effets structurés; aucune admission. Empreintes binaires archive et JSON remesurées; plan/registre exacts; empreinte des couples archive concordante. La date de publication de chaque nouvelle brochure reste non certifiée.",
-    "Relecture des actes 6080 et 6100, relecture partielle 6030. Le plafond FORTA de 310 millions s'applique à la part spécifique de l'art. 86 al. 2 let. e, pas à tout le fonds. LPMA: ne pas confondre le scrutin constitutionnel 2015 avec la modification législative 2016. Aucune admission ni revue indépendante. Les deux SHA256 de l'archive historique concordent; pas de nouveau téléchargement d'acquisition."
+    "Relecture des actes 6080 et 6100, relecture partielle 6030. Le plafond FORTA de 310 millions s'applique à la part spécifique de l'art. 86 al. 2 let. e, pas à tout le fonds. LPMA: ne pas confondre le scrutin constitutionnel 2015 avec la modification législative 2016. Aucune admission ni revue indépendante. Les deux SHA256 de l'archive historique concordent; pas de nouveau téléchargement d'acquisition.",
+    "Harmonisation des familles du lot avec les lots 08–13: taxe_financement et penal_responsabilite. Les directions restent candidates jusqu'à comparaison du droit antérieur; les variantes des familles des premiers lots devront être rapprochées par une table de correspondance explicite avant admission."
   ],
   "backlog": [
     "169 secondes lectures non commencées, dont 6 validation; compléter les portées partielles 6030, 6390, 6400; 104 anciens à réauditer.",
