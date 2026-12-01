@@ -1,0 +1,46 @@
+name: V30.5i historical gap acquisition
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - .github/workflows/municipal-v305i-gap-acquisition.yml
+      - experiments/municipal_v30/acquire_legal_batch_v305i.py
+      - reports/experiments/v30_campaign/V30.5i-batch-plan.json
+permissions:
+  contents: read
+concurrency:
+  group: v305i-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  acquisition:
+    if: github.event.pull_request.number == 96
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: One-shot gate
+        id: gate
+        run: |
+          if [ "$(git log -1 --format=%s)" = "V30.5i: acquire remaining historical training gaps" ]; then
+            echo 'run=true' >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.gate.outputs.run == 'true'
+        run: python3 experiments/municipal_v30/acquire_legal_batch_v305i.py --self-test
+      - if: steps.gate.outputs.run == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-deu
+      - if: steps.gate.outputs.run == 'true'
+        timeout-minutes: 30
+        run: python3 experiments/municipal_v30/acquire_legal_batch_v305i.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.gate.outputs.run == 'true'
+        with:
+          name: v305i-candidates-${{ matrix.shard }}
+          path: artifacts/v305i-${{ matrix.shard }}/
+          if-no-files-found: error

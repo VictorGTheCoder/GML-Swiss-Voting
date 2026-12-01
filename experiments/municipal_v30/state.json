@@ -229,12 +229,306 @@
         "run": 46240702459,
         "successful_jobs": 3
       }
+    },
+    {
+      "version": "V30.3a",
+      "status": "partial_textual_candidate_recovery_not_admitted",
+      "inspected_commit": "6bbeee5f05a3f886cf4e1e9c9b175ef3bd0d81a5",
+      "artifact": "reports/experiments/v30_campaign/V30.3a-candidate-evidence.json",
+      "artifact_git_blob": "b3dc91e67b7c7129efd7bc3340faf260fc04243e",
+      "existing_regional_rows": 135,
+      "existing_regional_rows_pre2021": 0,
+      "candidate_keys": 12,
+      "explicit_yes_total_values": 9,
+      "explicit_no_total_values": 2,
+      "objects": 4,
+      "dates": 2,
+      "complete_five_category_waves": 0,
+      "admitted_rows": 0,
+      "tests": [
+        "pinned_source_blobs",
+        "exact_object_date_wave_fieldwork_publication_join",
+        "fixed_J11",
+        "unique_candidate_keys",
+        "no_overlap_with_existing_regional_rows",
+        "bounds_and_missing_preserved"
+      ],
+      "new_fits": 0,
+      "new_scores": 0,
+      "strict_forecast_ready": false
+    },
+    {
+      "version": "V30.4a",
+      "status": "independent_printed_reference_corroboration_network_recheck_pending",
+      "inspected_commit": "cf41afb99faf9bf98138f5eb0546b54978d7417c",
+      "prior_manifest_blob": "4586a1e3d2891ee3914b19ddfa6d81d8ace21f14",
+      "source": {
+        "url": "https://politchronik.swiss/references/827934/download?filename=FF%2C+2015%2C+p.+2487+ss._1051_20150320.pdf&inline=true&locale=fr",
+        "printed_page": 2487,
+        "physical_page": 1,
+        "document_date": "2015-03-20",
+        "vote_date": "2016-02-28",
+        "affair": "13.091",
+        "visually_verified": true,
+        "binary_identity_verified": false
+      },
+      "new_evidence": "The archived first page has a separate publication identifier and page number on the same footer baseline; the old layout line exact-equality check may falsely reject this layout. Geometric token check pre-specified; no claim about actual prior PDF extraction until CI.",
+      "objects_in_recheck": 12,
+      "pinned_pdfs": 14,
+      "new_mirrors": 1,
+      "synthetic_and_manifest_tests_passed": 10,
+      "script_commit": "8400ddb9c5aa66db1c9a6f26e12986f0e51ccb0a",
+      "workflow_commit": "cbb863e246685a560d169bb4e5a3a3736c0f7d49",
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "local_download": "DNS error curl 6"
+    },
+    {
+      "version": "V30.4b",
+      "status": "remaining_legal_reference_disambiguated_metadata_only",
+      "inspected_commit": "4bc3c06f6b134654e82cddc11a34dd2e19f3e72e",
+      "prior_manifest_blob": "4586a1e3d2891ee3914b19ddfa6d81d8ace21f14",
+      "source": {
+        "url": "https://www.parlament.ch/centers/documents/fr/ed-pa-verhandlungen-2015-hs-1-f.pdf",
+        "publication_context": "Résumé des délibérations, session d'automne 2015, première partie",
+        "printed_page": 79,
+        "physical_page": 79,
+        "affair": "15.021",
+        "reference": "FF 2015 6513",
+        "final_act_date": "2015-09-25",
+        "earlier_message_date": "2015-02-18",
+        "visual_confirmation": true
+      },
+      "vote_date": "2016-02-28",
+      "candidates": [
+        {
+          "act": "https://fedlex.data.admin.ch/eli/fga/2015/493",
+          "document_date": "2015-02-18",
+          "publication_date": "2015-03-24",
+          "sha256": "5146ce7705f64970a94320739917404405b8c6206f79eb3da8d1efc0e6925190",
+          "decision": "excluded_by_final_act_date"
+        },
+        {
+          "act": "https://fedlex.data.admin.ch/eli/fga/2015/494",
+          "document_date": "2015-02-18",
+          "publication_date": "2015-03-24",
+          "sha256": "965478aaff333fe0f67191a3d0e18a15c1dc96f2cdebeecd7b988b8683114074",
+          "decision": "excluded_by_final_act_date"
+        },
+        {
+          "act": "https://fedlex.data.admin.ch/eli/fga/2015/1695",
+          "document_date": "2015-09-25",
+          "publication_date": "2015-10-06",
+          "sha256": "c9092167b40db22fbf3da28f1b6def26d9625057d0f5cf4a7cb96d930726e28a",
+          "decision": "unique_final_act_candidate_not_admitted"
+        }
+      ],
+      "unique_references_before": 11,
+      "unique_references_after": 12,
+      "pdf_identity_verified": false,
+      "training_coverage": 0,
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "tests": {
+        "pinned_manifest": true,
+        "unique_reference": true,
+        "three_prior_candidates": true,
+        "unique_final_act_date": true,
+        "final_act_published_pre_vote": true,
+        "excluded_two_earlier_proposals": true,
+        "all_references_unique_after_filter": true
+      },
+      "ci_previous": {
+        "run": 46271161737,
+        "conclusion": "success"
+      },
+      "workflow_v304a": {
+        "status": "not_observable",
+        "reason": "connector lists pull_request only; direct Actions page failed; Desktop Commander monthly limit; do not rerun duplicate"
+      },
+      "prospective": {
+        "status": "frozen_capture_unchanged",
+        "historical_baseline_artifact_search": [
+          {
+            "run": 45184663188,
+            "artifacts": 0
+          },
+          {
+            "run": 45182557773,
+            "artifacts": 0
+          }
+        ],
+        "baseline": "not recovered",
+        "reserved_targets_opened": false
+      },
+      "evidence_blob": "4d7937cc044903f58e26d42a12c38ab378836d7f"
+    },
+    {
+      "version": "V30.5a",
+      "status": "historical_legal_document_candidates_verified_visually_not_admitted",
+      "inspected_commit": "93536179caeab587390936f88940b749209f0c2f",
+      "evidence_blob": "8eb487de717d7daf90f28cccb1711c7c04c80c68",
+      "artifact": "reports/experiments/v30_campaign/V30.5a-historical-legal-candidates.json",
+      "objects": 8,
+      "dates": 3,
+      "legal_pages": 23,
+      "checks": {
+        "eight_unique_objects": true,
+        "three_dates": true,
+        "pre2016": true,
+        "publication_chronology": true,
+        "unique_archive_ids": true,
+        "legal_page_counts": true,
+        "no_admissions": true
+      },
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "initial_train_membership_verified": 0,
+      "local_download": "DNS curl 6",
+      "ci_previous": {
+        "run": 46275989684,
+        "conclusion": "success"
+      }
+    },
+    {
+      "version": "V30.5b",
+      "status": "verified_train_and_validation_documentary_gap",
+      "inspected_commit": "382fc86821e8a40495b2739df46a82bdcd612eea",
+      "artifact": "reports/experiments/v30_campaign/V30.5b-coverage-results.json",
+      "result_commit": "bbc766156949f7a8e0f00fff1a90853e0931d63b",
+      "initial_train_objects": 240,
+      "initial_train_matched": 158,
+      "initial_train_missing": 82,
+      "initial_train_missing_dates": 32,
+      "validation_objects": 66,
+      "validation_matched": 59,
+      "validation_missing": 7,
+      "validation_missing_dates": 5,
+      "pilot_train_matched": 8,
+      "pilot_previously_uncovered": 8,
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "tests_passed": 2,
+      "prior_ci": {
+        "run": 46282236258,
+        "conclusion": "success"
+      },
+      "reserved_targets_opened": false
+    },
+    {
+      "version": "V30.5k",
+      "status": "validation_documents_visual_evidence_acquisition_pending",
+      "inspected_commit": "57e759922639c9b1265ffed7c58168c965bad8ee",
+      "artifact": "reports/experiments/v30_campaign/V30.5k-validation-candidates.json",
+      "historical_validation_objects": 7,
+      "historical_validation_dates": 5,
+      "physical_pages": 62,
+      "publication_date_candidates": 6,
+      "admitted_rows": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "reserved_targets_opened": false
+    },
+    {
+      "version": "V30.5n",
+      "status": "completed_historical_exploratory_ablation_no_meaningful_gain",
+      "result": "reports/experiments/v30_campaign/V30.5n-results.json",
+      "run": 46363788794,
+      "artifact": 15350699922,
+      "objects": 66,
+      "dates": 23,
+      "rows": 138868,
+      "admitted_overlay": 5,
+      "document_train_coverage": [
+        158,
+        160
+      ],
+      "document_validation_coverage": [
+        59,
+        62
+      ],
+      "new_experimental_arms": 3,
+      "replay_mae_pp": 6.950427808889041,
+      "matched_title_mae_pp": 6.931133515773178,
+      "enriched_mae_pp": 6.983261619566486,
+      "title_only_mae_pp": 7.39293008651592,
+      "strict_forecast_ready": false,
+      "reserved_targets_opened": false,
+      "promoted": false
+    },
+    {
+      "version": "V30.6a",
+      "status": "prospective_capture_canonicalization_verified_on_real_blobs",
+      "inspected_commit": "cef75008f98971399c2890aca35a54f53d9ebb24",
+      "code_commit": "d9282650f9e4be0f719d53a8b789feaae96f2f54",
+      "capture_git_blob": "ef8db97e9de643365d85930e7a2a6a16e48117dd",
+      "summary_git_blob": "3e3862f536432e5ad1a472925c584894f95632d1",
+      "rows": 8420,
+      "objects": 4,
+      "municipalities": 2105,
+      "padded_rows": 1956,
+      "padded_municipalities": 489,
+      "canonical_keys": 8420,
+      "collisions": 0,
+      "summary_objects": 4,
+      "max_unweighted_mean_delta": 6.661338147750939e-16,
+      "declared_weight_rows": 8420,
+      "verified_individual_weights": 0,
+      "pure_js_tests_passed": 14,
+      "node_io_tested": false,
+      "archive": {
+        "name": "GML_municipal_v2_20261123.zip",
+        "size_bytes": 25016574,
+        "sha256": "072f4bdea6fbab398fa9b4f17fd25ca051d0d02720fde5ca849cefacc96bc37e",
+        "recovered": false,
+        "blocker": "library search empty; remote monthly quota; previous CI runs have no artifacts"
+      },
+      "prior_ci": {
+        "run": 46364321272,
+        "successful_jobs": 3
+      },
+      "official_final_status": "unverified",
+      "reserved_targets_opened": false,
+      "new_fits": 0,
+      "new_scores": 0,
+      "promoted": false
+    },
+    {
+      "version": "V30.6d",
+      "status": "measured_support_and_redundancy",
+      "result": "reports/experiments/v30_campaign/V30.6d-national-support-results.json",
+      "candidate_objects": 22,
+      "explicit_train": 13,
+      "explicit_validation": 4,
+      "duplicate_v8_yes": 4,
+      "national_coverage": [
+        48,
+        52
+      ],
+      "new_admissions": 0,
+      "new_fits": 0,
+      "new_scores": 0,
+      "reserved_targets_opened": false
     }
   ],
   "backlog": [
-    "P1 V30.2: admit the three missing E-ID second-wave settlement margins as separately attributed PDF-only candidates; preserve artifact and old baseline, compare fixed matched ablation with/without candidate; validate historical publication caveat.",
-    "P1: expand pre-2021 geographic poll coverage, prioritize development dates where geographic margins absent; audit original PDFs and publication evidence.",
-    "P1: audit remaining historical margin dates and archival editions; distinguish numeric corroboration from historical binary certification.",
-    "P2: OS isolation and remaining vintage checks."
-  ]
+    "P0 V30.6a : adaptateur de capture vérifié sur blobs réels ; récupérer le ZIP V2 exact (SHA épinglé), vérifier dataset/features et reconstruire baseline et poids en scoring isolé, sans cibles ; côté officiel sous autorisation distincte et preuve de statut définitif. Préparer une capture indépendante V24.1. Ne pas répéter la recherche distante avant rétablissement du quota.",
+    "P1 V30.6d : support national mesuré 48/66, potentiel 52/66 seulement ; 4 oui de validation déjà présents dans V8. Ne pas répéter cette ablation. Prioriser provenance des ancrages existants et preuve indépendante homogène sur train pré-2016 ; 13 candidats explicites ne changent pas le replay structurel gelé. Nouvelle calibration uniquement si diagnostic distinct et admission.",
+    "P1 V30.5n: fixed TF-IDF16 ablation completed and read back. Small legal overlay does not improve local MAE; do not rerun or optimize coverage flag. 53 train and 4 validation candidates remain unadmitted. Resume documentary benchmark only with substantial new evidence and coverage; preserve pinned five-text overlay durably.",
+    "P1 V30.4a: vérifier l'artefact existant du workflow push dès accès disponible, ne pas relancer. V30.4b: 12/12 références à candidat unique après date de l'acte final, identité PDF et portée toujours non certifiées. Suspendre toute nouvelle requête Fedlex indistincte; pas de couverture train sur ce pilote.",
+    "P1 V30.2 suspended: E-ID three habitat candidates remain unadmitted until concrete edition and rights proof.",
+    "P1 V30.3a: 11 explicit partial geographic values on 4 objects / 2 dates J-11; 0 complete five-category waves; stop repeating failed APS chart retrieval. Only resume on genuinely new access path.",
+    "P1: shift next passage to official historical documentary coverage and older training objects; V12 gaps, target-blind roster; no repeated downloads without new proof.",
+    "P1: fixed matched ablation with/without admitted new source on full population and covered support; preserve reference.",
+    "P2: OS isolation and remaining vintage checks, proportional to impact."
+  ],
+  "latest_exploratory_numeric_minimum": {
+    "version": "V30.5n matched_title",
+    "mae_pp": 6.931133515773178,
+    "status": "unpromoted, small uncertain gain on reused dates"
+  }
 }

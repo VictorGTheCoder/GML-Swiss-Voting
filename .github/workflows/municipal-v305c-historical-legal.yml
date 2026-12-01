@@ -1,0 +1,188 @@
+name: V30.5d bounded historical legal acquisition (verified redirect)
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - .github/workflows/municipal-v305c-historical-legal.yml
+      - reports/experiments/v30_campaign/V30.5a-historical-legal-candidates.json
+permissions:
+  contents: read
+concurrency:
+  group: v305c-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+jobs:
+  pilot:
+    if: github.event.pull_request.number == 96
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: One-shot acquisition gate
+        id: gate
+        run: |
+          if [ "$(git log -1 --format=%s)" = "V30.5d: permit only Swissvotes attachment redirect and spaced archive reference" ]; then
+            echo 'run=true' >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.gate.outputs.run == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-deu
+      - name: Acquire only eight pinned historical acts, extract legal pages and audit
+        if: steps.gate.outputs.run == 'true'
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re, subprocess, tempfile, urllib.request
+          from urllib.parse import urlsplit
+          from datetime import date
+
+          def sha(b):
+              return hashlib.sha256(b).hexdigest()
+
+          def require(ok, message):
+              if not ok:
+                  raise ValueError(message)
+
+          def cmd(*args):
+              return subprocess.check_output(args, stderr=subprocess.DEVNULL, timeout=90)
+
+          def words(text):
+              return len(re.findall(r"[^\W\d_]{2,}", text, flags=re.UNICODE))
+
+          def footer(text, n):
+              lines = [line for line in text.splitlines() if line.strip()]
+              return any(re.search(r"(?<!\d)" + str(n) + r"(?!\d)", line)
+                         for line in lines[:3] + lines[-4:])
+
+          def validate(rows):
+              require(len(rows) == 8, "wrong candidate count")
+              require([x["swissvotes_id"] for x in rows] ==
+                      [f"{i}.00" for i in range(365, 373)], "wrong candidate identity")
+              require(len({x["archive_id"] for x in rows}) == 8, "duplicate archive")
+              require(len({x["vote_date"] for x in rows}) == 3, "wrong date count")
+              for x in rows:
+                  require(date.fromisoformat(x["publication_date"]) <
+                          date.fromisoformat(x["vote_date"]) < date(2016, 1, 1),
+                          "invalid chronology")
+                  require(x["url"] == "https://swissvotes.ch/vote/" +
+                          x["swissvotes_id"] + "/abstimmungstext-de.pdf", "non-pinned URL")
+                  require(x["last_page"] - x["first_page"] + 1 ==
+                          x["physical_legal_pages"] == x["archive_metadata_page"] - 1,
+                          "invalid page range")
+                  require(not x["admitted"], "unexpected admission")
+
+          def attachment(url):
+              u = urlsplit(url)
+              return (u.scheme == "https" and u.netloc == "swissvotes.ch" and
+                      not u.query and not u.fragment and
+                      re.fullmatch(r"/attachments/[0-9a-f]{64}", u.path) is not None)
+
+          class AttachmentRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  require(not attachment(req.full_url) and attachment(newurl),
+                          "redirect outside pinned attachment route")
+                  return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+          def archive_ref(text, n):
+              pattern = r"(?<!\d)" + r"[ \t\u00a0]*".join(n) + r"(?!\d)"
+              return any(re.search(pattern, line) for line in text.splitlines())
+
+          def download(url):
+              opener = urllib.request.build_opener(AttachmentRedirect())
+              req = urllib.request.Request(url, headers={"User-Agent": "Academic historical document audit"})
+              with opener.open(req, timeout=25) as response:
+                  final = response.geturl()
+                  require(final == url or attachment(final), "invalid response origin")
+                  b = response.read(20 * 1024 * 1024 + 1)
+              require(len(b) <= 20 * 1024 * 1024 and b.startswith(b"%PDF-"), "not bounded PDF")
+              return b, final
+
+          def page_text(pdf, page, tmp):
+              t = cmd("pdftotext", "-f", str(page), "-l", str(page),
+                      "-layout", str(pdf), "-").decode("utf-8", errors="replace")
+              if words(t) >= 30:
+                  return t, "embedded"
+              stem = tmp / f"page-{page}"
+              cmd("pdftoppm", "-f", str(page), "-l", str(page), "-r", "250",
+                  "-singlefile", "-png", str(pdf), str(stem))
+              t = cmd("tesseract", str(stem)+".png", "stdout", "-l", "deu",
+                      "--psm", "3").decode("utf-8", errors="replace")
+              return t, "ocr_deu"
+
+          def examine(x, out):
+              b, final = download(x["url"])
+              out.update(pdf_sha256=sha(b), pdf_bytes=len(b), final_url=final)
+              with tempfile.TemporaryDirectory() as d:
+                  tmp = pathlib.Path(d)
+                  pdf = tmp / "act.pdf"
+                  pdf.write_bytes(b)
+                  info = cmd("pdfinfo", str(pdf)).decode("utf-8", errors="replace")
+                  match = re.search(r"^Pages:\s+(\d+)\s*$", info, re.M)
+                  require(match is not None, "unknown PDF page count")
+                  count = int(match.group(1))
+                  out["pdf_pages"] = count
+                  require(count == x["archive_metadata_page"], "unexpected physical pages")
+                  pages = []
+                  for i in range(1, x["physical_legal_pages"] + 1):
+                      t, method = page_text(pdf, i, tmp)
+                      n = x["first_page"] + i - 1
+                      pages.append({"page": i, "expected_printed_page": n, "method": method,
+                                    "words": words(t), "text_sha256": sha(t.encode()),
+                                    "edge_number_corroborated": footer(t, n)})
+                  meta, method = page_text(pdf, count, tmp)
+                  out.update(legal_pages=pages, metadata_method=method,
+                             metadata_sha256=sha(meta.encode()),
+                             archive_id_corroborated=archive_ref(meta, x["archive_id"]))
+                  out["mechanical_checks_pass"] = (
+                      out["archive_id_corroborated"] and
+                      all(p["edge_number_corroborated"] and p["words"] >= 30 for p in pages))
+                  # Human identity, exact scope, OCR quality and rights checks remain separate.
+                  out["status"] = "candidate_extracted_not_admitted"
+
+          raw = pathlib.Path("reports/experiments/v30_campaign/V30.5a-historical-legal-candidates.json").read_bytes()
+          git_blob = hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest()
+          require(git_blob == "8eb487de717d7daf90f28cccb1711c7c04c80c68", "candidate manifest changed")
+          rows = json.loads(raw)["rows"]
+          validate(rows)
+          assert words("Bundesbeschluss 1990") == 1
+          assert footer("Titel\nText\n1597", 1597)
+          assert not footer("Titel\nText\n11597", 1597)
+          bad = [dict(x) for x in rows]
+          bad[0]["url"] = "https://example.org/other.pdf"
+          try:
+              validate(bad)
+          except ValueError:
+              pass
+          else:
+              raise AssertionError("non-pinned URL accepted")
+          assert archive_ref("Ref. No 10 051 379", "10051379")
+          assert not archive_ref("Ref. No 10 051 378", "10051379")
+          assert attachment("https://swissvotes.ch/attachments/" + "a"*64)
+          assert not attachment("https://example.org/attachments/" + "a"*64)
+          assert not attachment("https://swissvotes.ch/vote/365.00")
+          result = {"version": "V30.5d", "source_git_blob": git_blob, "self_checks": 9,
+                    "reserved_targets_opened": False, "new_admissions": 0,
+                    "new_fits": 0, "new_scores": 0, "rows": []}
+          for x in rows:
+              out = {"swissvotes_id": x["swissvotes_id"], "vote_date": x["vote_date"],
+                     "url": x["url"], "admitted": False}
+              try:
+                  examine(x, out)
+              except Exception as e:
+                  out.update(status="blocked", error_type=type(e).__name__,
+                             error=str(e)[:300])
+              result["rows"].append(out)
+          result["downloaded"] = sum("pdf_sha256" in x for x in result["rows"])
+          result["extracted"] = sum("legal_pages" in x for x in result["rows"])
+          result["mechanical_pass"] = sum(bool(x.get("mechanical_checks_pass")) for x in result["rows"])
+          pathlib.Path("artifacts/v305d").mkdir(parents=True, exist_ok=True)
+          pathlib.Path("artifacts/v305d/manifest.json").write_text(json.dumps(result, indent=2)+"\n")
+          print(json.dumps({k:v for k,v in result.items() if k != "rows"}, indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          name: v305d-legal-acquisition-manifest
+          path: artifacts/v305d/manifest.json
+          if-no-files-found: error

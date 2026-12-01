@@ -1,0 +1,438 @@
+{
+  "version": "V30.5f",
+  "source_run": 46304087737,
+  "source_artifact": 15327117800,
+  "candidate_zip_sha256": "7c61d7c0842169a1fc2672187c2cffa60659caad6a98eda06b015b4f52d10952",
+  "replay_zip_sha256": "92af3a8fa72aacd6458917e1d7c2378fbc795b835dec033d1e73239b8f2aed69",
+  "manifest_sha256": "75dc6caf828a1f997f016b9877473831d0232e4751b07d0281d15c95553883ae",
+  "corpus_sha256": "53238c3825f06a42d2458840cc08e35e353cd0e33a598ed03f7376474ec3bc53",
+  "roster_sha256": "bca1429bc69cedf3fc4d759ce33d8a97be200bf26745e2c0df3a8c5f2fb93cb4",
+  "candidate_count": 8,
+  "candidate_words": 4109,
+  "kept_pages": 21,
+  "excluded_pages": 2,
+  "remaining_train": 74,
+  "remaining_validation": 7,
+  "remaining_train_dates": 29,
+  "remaining_validation_dates": 5,
+  "remaining_roster": [
+    {
+      "vote_id": "3590",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3600",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3610",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3620",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3630",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3640",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3730",
+      "vote_date": "1992-02-16",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3740",
+      "vote_date": "1992-02-16",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3750",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3760",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3770",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3780",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3790",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3800",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3810",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3820",
+      "vote_date": "1992-09-27",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3840",
+      "vote_date": "1992-09-27",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3850",
+      "vote_date": "1992-09-27",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3860",
+      "vote_date": "1992-09-27",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3870",
+      "vote_date": "1992-09-27",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3890",
+      "vote_date": "1993-03-07",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3900",
+      "vote_date": "1993-03-07",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3910",
+      "vote_date": "1993-03-07",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3930",
+      "vote_date": "1993-06-06",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3980",
+      "vote_date": "1993-09-26",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "3990",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4000",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4010",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4020",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4030",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4040",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4050",
+      "vote_date": "1994-02-20",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4060",
+      "vote_date": "1994-02-20",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4070",
+      "vote_date": "1994-02-20",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4160",
+      "vote_date": "1994-12-04",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4180",
+      "vote_date": "1995-03-12",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4200",
+      "vote_date": "1995-03-12",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4220",
+      "vote_date": "1995-06-25",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4230",
+      "vote_date": "1995-06-25",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4270",
+      "vote_date": "1996-03-10",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4280",
+      "vote_date": "1996-03-10",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4290",
+      "vote_date": "1996-03-10",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4370",
+      "vote_date": "1997-09-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4380",
+      "vote_date": "1997-09-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4540",
+      "vote_date": "1999-06-13",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4550",
+      "vote_date": "1999-06-13",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4580",
+      "vote_date": "1999-06-13",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4590",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4600",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4610",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4620",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4630",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4651",
+      "vote_date": "2000-09-24",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4652",
+      "vote_date": "2000-09-24",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4660",
+      "vote_date": "2000-09-24",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4690",
+      "vote_date": "2000-11-26",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4700",
+      "vote_date": "2000-11-26",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4740",
+      "vote_date": "2001-03-04",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4770",
+      "vote_date": "2001-06-10",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4870",
+      "vote_date": "2002-06-02",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4880",
+      "vote_date": "2002-06-02",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4891",
+      "vote_date": "2002-09-22",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4892",
+      "vote_date": "2002-09-22",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "4950",
+      "vote_date": "2003-05-18",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5010",
+      "vote_date": "2003-05-18",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5020",
+      "vote_date": "2003-05-18",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5040",
+      "vote_date": "2004-02-08",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5110",
+      "vote_date": "2004-09-26",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5240",
+      "vote_date": "2006-09-24",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5380",
+      "vote_date": "2008-11-30",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5390",
+      "vote_date": "2008-11-30",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5420",
+      "vote_date": "2009-05-17",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5521",
+      "vote_date": "2010-11-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5522",
+      "vote_date": "2010-11-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "5970",
+      "vote_date": "2016-02-28",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "6130",
+      "vote_date": "2017-09-24",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "6140",
+      "vote_date": "2017-09-24",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "6150",
+      "vote_date": "2017-09-24",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "6170",
+      "vote_date": "2018-03-04",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "6280",
+      "vote_date": "2019-05-19",
+      "usable_summary": "False"
+    },
+    {
+      "vote_id": "6530",
+      "vote_date": "2022-02-13",
+      "usable_summary": "False"
+    }
+  ],
+  "tests": {
+    "real_readback": "passed",
+    "swapped_zip_rejection": "passed",
+    "runner_self_checks": 10,
+    "ci_run": 46304087757,
+    "ci_jobs_success": 3
+  },
+  "new_admissions": 0,
+  "new_scores": 0,
+  "new_fits": 0,
+  "reserved_targets_opened": false,
+  "best_exploratory_mae_pp": 6.950427808889042,
+  "decision": "Candidate text preserved in artifact; not admitted. No rerun. Acquire the remaining roster in bounded batches based on dates, not prediction error; verify split object IDs independently. Preserve raw historical comparator."
+}

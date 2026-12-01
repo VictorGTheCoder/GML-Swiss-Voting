@@ -1,0 +1,499 @@
+{
+  "version": "V30.5i",
+  "parent": "a269fc7c8e22ae9af9c41fc29d38d50f7e46bcc2",
+  "roster_blob": "b90bf0de2543140ae749016823b9f233faa5f3df",
+  "readback_blob": "1f05b4dad4ddf57bd4b9304fffbc7b9f240c7ae0",
+  "selection": "All remaining initial training gaps, sorted by date and ID, distributed round-robin across four shards; no target or error data.",
+  "rows": [
+    {
+      "vote_id": "3590",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "359.00"
+    },
+    {
+      "vote_id": "3610",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "361.00"
+    },
+    {
+      "vote_id": "3620",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "362.00"
+    },
+    {
+      "vote_id": "3630",
+      "vote_date": "1990-04-01",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "363.00"
+    },
+    {
+      "vote_id": "3740",
+      "vote_date": "1992-02-16",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "374.00"
+    },
+    {
+      "vote_id": "3750",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "375.00"
+    },
+    {
+      "vote_id": "3760",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "376.00"
+    },
+    {
+      "vote_id": "3770",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "377.00"
+    },
+    {
+      "vote_id": "3780",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "378.00"
+    },
+    {
+      "vote_id": "3790",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "379.00"
+    },
+    {
+      "vote_id": "3800",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "380.00"
+    },
+    {
+      "vote_id": "3810",
+      "vote_date": "1992-05-17",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "381.00"
+    },
+    {
+      "vote_id": "3840",
+      "vote_date": "1992-09-27",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "384.00"
+    },
+    {
+      "vote_id": "3850",
+      "vote_date": "1992-09-27",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "385.00"
+    },
+    {
+      "vote_id": "3860",
+      "vote_date": "1992-09-27",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "386.00"
+    },
+    {
+      "vote_id": "3870",
+      "vote_date": "1992-09-27",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "387.00"
+    },
+    {
+      "vote_id": "3900",
+      "vote_date": "1993-03-07",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "390.00"
+    },
+    {
+      "vote_id": "3910",
+      "vote_date": "1993-03-07",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "391.00"
+    },
+    {
+      "vote_id": "3980",
+      "vote_date": "1993-09-26",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "398.00"
+    },
+    {
+      "vote_id": "4000",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "400.00"
+    },
+    {
+      "vote_id": "4010",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "401.00"
+    },
+    {
+      "vote_id": "4020",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "402.00"
+    },
+    {
+      "vote_id": "4030",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "403.00"
+    },
+    {
+      "vote_id": "4040",
+      "vote_date": "1993-11-28",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "404.00"
+    },
+    {
+      "vote_id": "4050",
+      "vote_date": "1994-02-20",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "405.00"
+    },
+    {
+      "vote_id": "4060",
+      "vote_date": "1994-02-20",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "406.00"
+    },
+    {
+      "vote_id": "4070",
+      "vote_date": "1994-02-20",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "407.00"
+    },
+    {
+      "vote_id": "4160",
+      "vote_date": "1994-12-04",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "416.00"
+    },
+    {
+      "vote_id": "4180",
+      "vote_date": "1995-03-12",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "418.00"
+    },
+    {
+      "vote_id": "4200",
+      "vote_date": "1995-03-12",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "420.00"
+    },
+    {
+      "vote_id": "4220",
+      "vote_date": "1995-06-25",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "422.00"
+    },
+    {
+      "vote_id": "4230",
+      "vote_date": "1995-06-25",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "423.00"
+    },
+    {
+      "vote_id": "4270",
+      "vote_date": "1996-03-10",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "427.00"
+    },
+    {
+      "vote_id": "4280",
+      "vote_date": "1996-03-10",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "428.00"
+    },
+    {
+      "vote_id": "4290",
+      "vote_date": "1996-03-10",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "429.00"
+    },
+    {
+      "vote_id": "4370",
+      "vote_date": "1997-09-28",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "437.00"
+    },
+    {
+      "vote_id": "4380",
+      "vote_date": "1997-09-28",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "438.00"
+    },
+    {
+      "vote_id": "4540",
+      "vote_date": "1999-06-13",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "454.00"
+    },
+    {
+      "vote_id": "4550",
+      "vote_date": "1999-06-13",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "455.00"
+    },
+    {
+      "vote_id": "4580",
+      "vote_date": "1999-06-13",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "458.00"
+    },
+    {
+      "vote_id": "4590",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "459.00"
+    },
+    {
+      "vote_id": "4600",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "460.00"
+    },
+    {
+      "vote_id": "4610",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "461.00"
+    },
+    {
+      "vote_id": "4620",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "462.00"
+    },
+    {
+      "vote_id": "4630",
+      "vote_date": "2000-03-12",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "463.00"
+    },
+    {
+      "vote_id": "4651",
+      "vote_date": "2000-09-24",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "465.10"
+    },
+    {
+      "vote_id": "4652",
+      "vote_date": "2000-09-24",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "465.20"
+    },
+    {
+      "vote_id": "4660",
+      "vote_date": "2000-09-24",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "466.00"
+    },
+    {
+      "vote_id": "4690",
+      "vote_date": "2000-11-26",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "469.00"
+    },
+    {
+      "vote_id": "4700",
+      "vote_date": "2000-11-26",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "470.00"
+    },
+    {
+      "vote_id": "4740",
+      "vote_date": "2001-03-04",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "474.00"
+    },
+    {
+      "vote_id": "4770",
+      "vote_date": "2001-06-10",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "477.00"
+    },
+    {
+      "vote_id": "4870",
+      "vote_date": "2002-06-02",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "487.00"
+    },
+    {
+      "vote_id": "4880",
+      "vote_date": "2002-06-02",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "488.00"
+    },
+    {
+      "vote_id": "4891",
+      "vote_date": "2002-09-22",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "489.10"
+    },
+    {
+      "vote_id": "4892",
+      "vote_date": "2002-09-22",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "489.20"
+    },
+    {
+      "vote_id": "4950",
+      "vote_date": "2003-05-18",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "495.00"
+    },
+    {
+      "vote_id": "5010",
+      "vote_date": "2003-05-18",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "501.00"
+    },
+    {
+      "vote_id": "5020",
+      "vote_date": "2003-05-18",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "502.00"
+    },
+    {
+      "vote_id": "5040",
+      "vote_date": "2004-02-08",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "504.00"
+    },
+    {
+      "vote_id": "5110",
+      "vote_date": "2004-09-26",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "511.00"
+    },
+    {
+      "vote_id": "5240",
+      "vote_date": "2006-09-24",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "524.00"
+    },
+    {
+      "vote_id": "5380",
+      "vote_date": "2008-11-30",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "538.00"
+    },
+    {
+      "vote_id": "5390",
+      "vote_date": "2008-11-30",
+      "usable_summary": "False",
+      "shard": 3,
+      "swissvotes_id": "539.00"
+    },
+    {
+      "vote_id": "5420",
+      "vote_date": "2009-05-17",
+      "usable_summary": "False",
+      "shard": 0,
+      "swissvotes_id": "542.00"
+    },
+    {
+      "vote_id": "5521",
+      "vote_date": "2010-11-28",
+      "usable_summary": "False",
+      "shard": 1,
+      "swissvotes_id": "552.10"
+    },
+    {
+      "vote_id": "5522",
+      "vote_date": "2010-11-28",
+      "usable_summary": "False",
+      "shard": 2,
+      "swissvotes_id": "552.20"
+    }
+  ],
+  "visual_pins": [
+    {
+      "vote_id": "4050",
+      "publication_date": "1993-07-06",
+      "archive_id": "10052666",
+      "first_page": 892,
+      "last_page": 893
+    },
+    {
+      "vote_id": "4270",
+      "publication_date": "1995-04-04",
+      "archive_id": "10053390",
+      "first_page": 369,
+      "last_page": 369
+    }
+  ],
+  "multi_object_warning": [
+    "4891",
+    "4892"
+  ],
+  "admitted": false
+}

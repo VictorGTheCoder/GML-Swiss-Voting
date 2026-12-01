@@ -1,0 +1,214 @@
+{
+  "version": "V30.6g",
+  "status": "metadata_correction_candidate_only_no_fit_no_score",
+  "inspected_head": "c1dbead89303090bbb65931ee7c79614231d0e6a",
+  "source_path": "data/external/polls_historical_v3/polls.csv",
+  "source_blob": "83508cc221bcc2f0ad8673ca7936a5e67f3f988e",
+  "scope": "exact historical date 2020-09-27, five objects, no target fields",
+  "sources": [
+    {
+      "url": "https://de.readkong.com/page/zu-beginn-der-hauptkampagnenphase-begrenzungsinitiative-7626757",
+      "type": "HTML transcript of producer short report, not immutable original",
+      "wave": 1,
+      "report_date": "2020-08-19",
+      "printed_page": 4,
+      "reported_midpoint": "2020-08-09",
+      "fieldwork": [
+        "2020-08-03",
+        "2020-08-17"
+      ],
+      "embargo": "2020-08-21T17:00:00+02:00",
+      "n": 29540,
+      "n_chart": 26686
+    },
+    {
+      "url": "https://de.readkong.com/page/begrenzungsinitiative-mehrheit-dagegen-kampfflugzeuge-6448435",
+      "type": "HTML transcript of producer background report for two objects only",
+      "wave": 1,
+      "printed_page": 4,
+      "reported_midpoint": "2020-08-09",
+      "embargo": "2020-08-20T17:00:00+02:00",
+      "note": "Distinct report scope; do not replace article publication times."
+    },
+    {
+      "url": "https://de.readkong.com/page/vor-der-schlussmobilisierung-der-hauptkampagnenphase-3020611",
+      "type": "HTML transcript of producer short report",
+      "wave": 2,
+      "printed_page": 4,
+      "reported_midpoint": "2020-09-06",
+      "fieldwork": [
+        "2020-09-02",
+        "2020-09-10"
+      ],
+      "embargo": "2020-09-16T06:00:00+02:00",
+      "n": 17909,
+      "n_chart": 16684
+    },
+    {
+      "url": "https://anneepolitique.swiss/references/454897/download?filename=SRG-Umfrage+vom+14.9.20_142_20200914.pdf&inline=true",
+      "type": "indexed producer PDF; screenshots 404/timeout and local DNS failure; not retrieved",
+      "wave": 2,
+      "printed_page": 4,
+      "reported_midpoint": "2020-09-06"
+    }
+  ],
+  "rights": "Producer text states results and report may be used with attribution after embargo; historical PDF bytes and redistribution rights of mirror not verified.",
+  "rows": [
+    {
+      "key": "6310",
+      "wave": 1,
+      "start": "2020-08-03",
+      "end": "2020-08-17",
+      "mid": "2020-08-10",
+      "published": "2020-08-21T15:44:00+02:00",
+      "u": 4,
+      "y": 35,
+      "n": 61
+    },
+    {
+      "key": "6310",
+      "wave": 2,
+      "start": "2020-09-02",
+      "end": "2020-09-10",
+      "mid": "2020-09-06",
+      "published": "2020-09-16T04:01:00+02:00",
+      "u": 2,
+      "y": 35,
+      "n": 63
+    },
+    {
+      "key": "6320",
+      "wave": 1,
+      "start": "2020-08-03",
+      "end": "2020-08-17",
+      "mid": "2020-08-10",
+      "published": "2020-08-21T15:44:00+02:00",
+      "u": 10,
+      "y": 54,
+      "n": 36
+    },
+    {
+      "key": "6320",
+      "wave": 2,
+      "start": "2020-09-02",
+      "end": "2020-09-10",
+      "mid": "2020-09-06",
+      "published": "2020-09-16T04:01:00+02:00",
+      "u": 6,
+      "y": 46,
+      "n": 48
+    },
+    {
+      "key": "6330",
+      "wave": 1,
+      "start": "2020-08-03",
+      "end": "2020-08-17",
+      "mid": "2020-08-10",
+      "published": "2020-08-21T15:44:00+02:00",
+      "u": 6,
+      "y": 51,
+      "n": 43
+    },
+    {
+      "key": "6330",
+      "wave": 2,
+      "start": "2020-09-02",
+      "end": "2020-09-10",
+      "mid": "2020-09-06",
+      "published": "2020-09-16T04:01:00+02:00",
+      "u": 5,
+      "y": 43,
+      "n": 52
+    },
+    {
+      "key": "6340",
+      "wave": 1,
+      "start": "2020-08-03",
+      "end": "2020-08-17",
+      "mid": "2020-08-10",
+      "published": "2020-08-21T15:44:00+02:00",
+      "u": 2,
+      "y": 63,
+      "n": 35
+    },
+    {
+      "key": "6340",
+      "wave": 2,
+      "start": "2020-09-02",
+      "end": "2020-09-10",
+      "mid": "2020-09-06",
+      "published": "2020-09-16T04:01:00+02:00",
+      "u": 4,
+      "y": 61,
+      "n": 35
+    },
+    {
+      "key": "6350",
+      "wave": 1,
+      "start": "2020-08-03",
+      "end": "2020-08-17",
+      "mid": "2020-08-10",
+      "published": "2020-08-21T15:44:00+02:00",
+      "u": 3,
+      "y": 58,
+      "n": 39
+    },
+    {
+      "key": "6350",
+      "wave": 2,
+      "start": "2020-09-02",
+      "end": "2020-09-10",
+      "mid": "2020-09-06",
+      "published": "2020-09-16T04:01:00+02:00",
+      "u": 4,
+      "y": 56,
+      "n": 40
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "6310",
+      "old_anchor_pp": 35,
+      "candidate_anchor_pp": 35,
+      "delta_pp": 0
+    },
+    {
+      "key": "6320",
+      "old_anchor_pp": 39.77777777777778,
+      "candidate_anchor_pp": 40,
+      "delta_pp": 0.22222222222222143
+    },
+    {
+      "key": "6330",
+      "old_anchor_pp": 36.77777777777778,
+      "candidate_anchor_pp": 37,
+      "delta_pp": 0.22222222222222143
+    },
+    {
+      "key": "6340",
+      "old_anchor_pp": 59.44444444444444,
+      "candidate_anchor_pp": 59.5,
+      "delta_pp": 0.055555555555557135
+    },
+    {
+      "key": "6350",
+      "old_anchor_pp": 54.44444444444444,
+      "candidate_anchor_pp": 54.5,
+      "delta_pp": 0.055555555555557135
+    }
+  ],
+  "mean_abs_anchor_change_pp": 0.11111111111111142,
+  "max_abs_anchor_change_pp": 0.22222222222222143,
+  "notes": [
+    "Dates of publication in tracked CSV and report embargo differ; these are distinct concepts, do not substitute them.",
+    "The five first-wave midpoint fields are marked approximate in tracked CSV; report indicates August 9, not arithmetic August 10. Second wave midpoint agrees.",
+    "Diagnostic reproduces the raw frozen target formula of prior_poll_data (not municipal predictions or MAE), shares held fixed, no outcomes read.",
+    "V24.1 anchor uses only v8_reference from national_predictions.parquet; original V8 fusion code sets v8_reference to old p.copy(), not Tamedia or adaptive blend. Replay projects only this national forecast column. Thus Tamedia/LeeWas provenance is not direct V24.1 national-anchor priority; it remains relevant to alternate V8 experiments.",
+    "Potential language/habitat charts in indexed report remain unadmitted; text column layout ambiguous, no transcribed values or claim of new coverage."
+  ],
+  "new_admissions": 0,
+  "new_fits": 0,
+  "new_scores": 0,
+  "reserved_targets_opened": false,
+  "best_comparable_mae_pp": 6.950427808889042
+}
