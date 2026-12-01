@@ -9,6 +9,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 from sklearn.linear_model import Ridge
+from sklearn.impute import SimpleImputer
 from sklearn.utils.extmath import randomized_svd
 from types import SimpleNamespace
 
@@ -73,11 +74,18 @@ def supervised_basis(r, mu, rw, tx, rank, seed, alpha=100.):
     return SimpleNamespace(mean_=center, components_=v), np.column_stack([mu, centered @ v.T])
 
 
+def ridge_design(tx, vx):
+    # XGBoost supports NaN natively. Only the new Ridge stages need imputation.
+    if np.isinf(tx).any() or np.isinf(vx).any():
+        raise ValueError("Infinite feature")
+    imputer = SimpleImputer(strategy="median", keep_empty_features=True, add_indicator=True)
+    return imputer.fit_transform(tx), imputer.transform(vx)
+
+
 def output_variants(proto, tx, vx, residuals, mu, rw, basis, heads, h, fold, seed):
     """All fits use exclusively the current fold's historical X and Y."""
     args = fold["val_idx"], fold["val_muni"]
-    if not np.isfinite(tx).all() or not np.isfinite(vx).all():
-        raise ValueError("Unexpected missing features after preprocessing")
+    rx, rv = ridge_design(tx, vx)
     results = {}
     for rank in RANKS:
         b, t = metric_basis(residuals, mu, rw, np.ones(residuals.shape[1]), rank, seed)
@@ -91,7 +99,7 @@ def output_variants(proto, tx, vx, residuals, mu, rw, basis, heads, h, fold, see
                 results[f"rank_{rank}_shrink_{factor}"] = reconstruct(shrunk, b, *args)
         print("RANK_DONE", rank, flush=True)
     for rank in SUPERVISED_RANKS:
-        b, t = supervised_basis(residuals, mu, rw, tx, rank, seed)
+        b, t = supervised_basis(residuals, mu, rw, rx, rank, seed)
         p = scaled_heads(proto, tx, t, vx, "reg:squarederror")
         results[f"supervised_{rank}"] = reconstruct(p, b, *args)
         print("SUPERVISED_DONE", rank, flush=True)
@@ -101,8 +109,8 @@ def output_variants(proto, tx, vx, residuals, mu, rw, basis, heads, h, fold, see
     known = mi >= 0
     profiles = basis.mean_[None, :] + h[:, 1:] @ basis.components_
     for alpha in RIDGE_ALPHAS:
-        ridge = Ridge(alpha=alpha).fit(tx, remainder, sample_weight=rw)
-        correction = ridge.predict(vx)
+        ridge = Ridge(alpha=alpha).fit(rx, remainder, sample_weight=rw)
+        correction = ridge.predict(rv)
         # Orthogonalize to ensure the five existing contrast directions stay fixed.
         correction -= (correction @ basis.components_.T) @ basis.components_
         for factor in (.5, 1.):
@@ -373,6 +381,9 @@ def self_test():
     assert t.shape == (50, 6)
     assert np.allclose(b.components_ @ b.components_.T, np.eye(5))
     assert np.isfinite(t).all()
+    rx, rv = ridge_design(np.array([[1., np.nan], [3., np.nan]]), np.array([[np.nan, 9.]]))
+    assert np.isfinite(rx).all() and np.isfinite(rv).all()
+    assert rv[0, 0] == 2.
     print("OUTPUT_BASIS_SELF_TEST passed", flush=True)
 
 
