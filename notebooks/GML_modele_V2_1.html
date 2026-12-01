@@ -9786,15 +9786,200 @@ Python : 3.12.3
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="4.-Architecture-du-mod%C3%A8le">4. Architecture du modèle<a class="anchor-link" href="#4.-Architecture-du-mod%C3%A8le">¶</a></h2><p>Le modèle ne cherche pas à prédire directement les 2 100 résultats d'une nouvelle votation avec 2 100 arbres différents. Il apprend d'abord les profils communaux historiques, puis les résume à l'aide d'une PCA de rang 5.</p>
-<p>Pour chaque objet historique, on retire la moyenne communale et on décompose les écarts à cette moyenne. Les objets récents ont plus de poids dans cette décomposition (demi-vie de 5 ans).</p>
-<p>Les six régressions XGBoost apprennent à prédire :</p>
+<h2 id="4.-Architecture-du-mod%C3%A8le">4. Architecture du modèle<a class="anchor-link" href="#4.-Architecture-du-mod%C3%A8le">¶</a></h2><p>L'idée est d'apprendre quelques profils de vote communaux à partir des résultats historiques, puis de prédire leur importance pour une nouvelle votation. On évite ainsi d'entraîner un modèle différent pour chacune des quelque 2 100 communes.</p>
+<h3 id="Entr%C3%A9es-et-sorties-de-XGBoost">Entrées et sorties de XGBoost<a class="anchor-link" href="#Entr%C3%A9es-et-sorties-de-XGBoost">¶</a></h3><p>Chaque ligne représente <strong>un objet de votation</strong>, et non une commune. Les six XGBoost utilisent la même matrice d'entrée X :</p>
 <ul>
-<li>la moyenne communale ;</li>
-<li>les cinq coefficients de la PCA de sortie.</li>
+<li>les 19 variables numériques (directions politiques, votes parlementaires et soutien électoral) et leurs 15 indicateurs de manque ;</li>
+<li>les thèmes, la forme juridique et les recommandations politiques encodés en one-hot ;</li>
+<li>les 16 coordonnées SVD du texte et l'indicateur de disponibilité documentaire ;</li>
+<li>les quatre variables institutionnelles et leurs quatre indicateurs de manque.</li>
 </ul>
-<p>Pour un nouvel objet, on combine la moyenne prédite, le profil moyen et les cinq axes pondérés par les coefficients prédits. On retrouve ainsi une part de oui pour chaque commune. La PCA de sortie est apprise sur les résultats historiques uniquement. Elle est distincte de la SVD du texte.</p>
-<p>Lorsqu'une commune est absente du train, on lui attribue la moyenne avant correction par les sondages.</p>
+<p>Les caractéristiques démographiques, la commune et les sondages ne sont pas des entrées directes de ces six arbres.</p>
+<table>
+<thead>
+<tr>
+<th>Période de validation</th>
+<th>X du train</th>
+<th>X de validation</th>
+<th>Y du train</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2016–2018</td>
+<td>240 × 365</td>
+<td>30 × 365</td>
+<td>240 × 6</td>
+</tr>
+<tr>
+<td>2019–2020</td>
+<td>270 × 378</td>
+<td>12 × 378</td>
+<td>270 × 6</td>
+</tr>
+<tr>
+<td>2021–2022</td>
+<td>282 × 382</td>
+<td>24 × 382</td>
+<td>282 × 6</td>
+</tr>
+</tbody>
+</table>
+<p>Chaque modèle est une régression indépendante avec une seule cible numérique par objet. Le tableau Y contient les six cibles :</p>
+<table>
+<thead>
+<tr>
+<th>Régression</th>
+<th>Cible calculée sur les votes historiques</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>XGBoost 1</td>
+<td>Moyenne non pondérée des parts de oui des communes</td>
+</tr>
+<tr>
+<td>XGBoost 2</td>
+<td>Coefficient de l'axe ACP 1</td>
+</tr>
+<tr>
+<td>XGBoost 3</td>
+<td>Coefficient de l'axe ACP 2</td>
+</tr>
+<tr>
+<td>XGBoost 4</td>
+<td>Coefficient de l'axe ACP 3</td>
+</tr>
+<tr>
+<td>XGBoost 5</td>
+<td>Coefficient de l'axe ACP 4</td>
+</tr>
+<tr>
+<td>XGBoost 6</td>
+<td>Coefficient de l'axe ACP 5</td>
+</tr>
+</tbody>
+</table>
+<p>Les six cibles sont standardisées avec leur moyenne et leur écart-type calculés sur le train. Les prédictions sont remises à l'échelle d'origine avant la reconstruction.</p>
+<h3 id="Construction-des-cibles-ACP">Construction des cibles ACP<a class="anchor-link" href="#Construction-des-cibles-ACP">¶</a></h3><p>Pour chaque votation historique, on calcule la moyenne communale $\mu_i$, puis les écarts $r_{ij}=y_{ij}-\mu_i$. Une cellule historique manquante est remplacée par un écart nul. On centre ensuite chaque colonne par son profil moyen historique $\bar r_j$.</p>
+<p>Une ACP de rang 5 (SVD pondérée par récence, demi-vie de 5 ans) fournit cinq axes. Chaque axe $B_k$ contient un coefficient par commune. La base est calculée uniquement sur le train, sans pondération par la taille des communes.</p>
+<p>Le coefficient d'une votation historique sur l'axe $k$ est sa projection :</p>
+<p>$$z_{ik}=\sum_j (r_{ij}-\bar r_j)B_{kj}.$$</p>
+<p>L'ACP apprend donc les profils géographiques qui reviennent dans les résultats historiques. XGBoost apprend à prédire avec quelle intensité et dans quel sens chaque profil intervient à partir des caractéristiques de l'objet.</p>
+<h3 id="Pr%C3%A9diction-d'une-nouvelle-votation">Prédiction d'une nouvelle votation<a class="anchor-link" href="#Pr%C3%A9diction-d'une-nouvelle-votation">¶</a></h3><p>On fournit aux six XGBoost le même vecteur d'entrée. Ils retournent une moyenne $\hat\mu_i$ et cinq coefficients $\hat z_{ik}$. Les axes ACP sont déjà calculés ; les arbres ne les recalculent pas.</p>
+<p>On reconstruit alors chaque résultat communal :</p>
+<p>$$\hat y_{ij}=\operatorname{clip}_{[0,1]}\left(\hat\mu_i+\bar r_j+\sum_{k=1}^5\hat z_{ik}B_{kj}\right).$$</p>
+<p>Une commune inconnue du train reçoit la moyenne avant correction. La prévision nationale est ensuite calculée à partir des résultats communaux pondérés. Si un sondage national est disponible, V2.1 recale cette moyenne nationale sur le sondage extrapolé ; les corrections linguistiques et d'habitat viennent ensuite. La moyenne prédite par XGBoost reste particulièrement utile en l'absence de sondage.</p>
+<p>La cellule suivante montre les dimensions des matrices et trois exemples réels de cibles historiques.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ad462a32">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="n">fold_cache</span><span class="p">[</span><span class="n">FOLD</span><span class="p">]</span>
+<span class="n">target_names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Moyenne communale'</span><span class="p">,</span> <span class="s1">'ACP 1'</span><span class="p">,</span> <span class="s1">'ACP 2'</span><span class="p">,</span> <span class="s1">'ACP 3'</span><span class="p">,</span> <span class="s1">'ACP 4'</span><span class="p">,</span> <span class="s1">'ACP 5'</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'X du train :'</span><span class="p">,</span> <span class="n">f</span><span class="p">[</span><span class="s1">'train_x'</span><span class="p">]</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Y du train :'</span><span class="p">,</span> <span class="n">f</span><span class="p">[</span><span class="s1">'heads'</span><span class="p">]</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Base ACP :'</span><span class="p">,</span> <span class="n">f</span><span class="p">[</span><span class="s1">'basis'</span><span class="p">]</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="s1">'(axes × communes)'</span><span class="p">)</span>
+<span class="c1"># Les cibles historiques sont les projections sur la base ACP.</span>
+<span class="n">contrasts</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">nan_to_num</span><span class="p">(</span><span class="n">f</span><span class="p">[</span><span class="s1">'residuals'</span><span class="p">])</span>
+<span class="n">np</span><span class="o">.</span><span class="n">testing</span><span class="o">.</span><span class="n">assert_allclose</span><span class="p">((</span><span class="n">contrasts</span> <span class="o">-</span> <span class="n">f</span><span class="p">[</span><span class="s1">'basis_mean'</span><span class="p">])</span> <span class="o">@</span> <span class="n">f</span><span class="p">[</span><span class="s1">'basis'</span><span class="p">]</span><span class="o">.</span><span class="n">T</span><span class="p">,</span>
+                           <span class="n">f</span><span class="p">[</span><span class="s1">'heads'</span><span class="p">][:,</span> <span class="mi">1</span><span class="p">:],</span> <span class="n">atol</span><span class="o">=</span><span class="mf">1e-7</span><span class="p">,</span> <span class="n">rtol</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">targets</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">f</span><span class="p">[</span><span class="s1">'heads'</span><span class="p">],</span> <span class="n">index</span><span class="o">=</span><span class="n">f</span><span class="p">[</span><span class="s1">'train_ids'</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="n">target_names</span><span class="p">)</span>
+<span class="n">targets</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s1">'Objet'</span><span class="p">,</span> <span class="n">objects</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">f</span><span class="p">[</span><span class="s1">'train_ids'</span><span class="p">],</span> <span class="s1">'title_text'</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">())</span>
+<span class="n">targets</span><span class="p">[</span><span class="s1">'Moyenne communale'</span><span class="p">]</span> <span class="o">*=</span> <span class="mi">100</span>
+<span class="n">targets</span> <span class="o">=</span> <span class="n">targets</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s1">'Moyenne communale'</span><span class="p">:</span> <span class="s1">'Moyenne communale (%)'</span><span class="p">})</span>
+<span class="k">with</span> <span class="n">pd</span><span class="o">.</span><span class="n">option_context</span><span class="p">(</span><span class="s1">'display.max_colwidth'</span><span class="p">,</span> <span class="mi">100</span><span class="p">):</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">targets</span><span class="o">.</span><span class="n">tail</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>X du train : (240, 365)
+Y du train : (240, 6)
+Base ACP : (5, 2103) (axes × communes)
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Objet</th>
+<th>Moyenne communale (%)</th>
+<th>ACP 1</th>
+<th>ACP 2</th>
+<th>ACP 3</th>
+<th>ACP 4</th>
+<th>ACP 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>5930</th>
+<td>Initiative populaire «Initiative sur les bourses d'études»</td>
+<td>24.697</td>
+<td>-2.260</td>
+<td>1.168</td>
+<td>0.541</td>
+<td>0.239</td>
+<td>-0.272</td>
+</tr>
+<tr>
+<th>5940</th>
+<td>Initiative populaire «Imposer les successions de plusieurs millions pour financer notre AVS (Réf...</td>
+<td>25.020</td>
+<td>0.319</td>
+<td>0.694</td>
+<td>2.198</td>
+<td>0.296</td>
+<td>-0.672</td>
+</tr>
+<tr>
+<th>5950</th>
+<td>Modification de la loi fédérale sur la radio et la télévision (LRTV)</td>
+<td>47.350</td>
+<td>-2.438</td>
+<td>-0.312</td>
+<td>-0.022</td>
+<td>-0.342</td>
+<td>-0.648</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -9803,7 +9988,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib.patches</span><span class="w"> </span><span class="kn">import</span> <span class="n">FancyBboxPatch</span>
@@ -9965,7 +10150,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">f</span> <span class="o">=</span> <span class="n">fold_cache</span><span class="p">[</span><span class="n">FOLD</span><span class="p">]</span>
@@ -10020,7 +10205,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">order</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">argsort</span><span class="p">(</span><span class="n">base</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
@@ -10066,7 +10251,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>
@@ -10121,7 +10306,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">coverage</span> <span class="o">=</span> <span class="n">poll_anchors</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s1">'fold'</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="p">(</span><span class="s1">'vote_id'</span><span class="p">,</span> <span class="s1">'size'</span><span class="p">),</span> <span class="n">national</span><span class="o">=</span><span class="p">(</span><span class="s1">'national_available'</span><span class="p">,</span> <span class="s1">'sum'</span><span class="p">),</span> <span class="n">langue</span><span class="o">=</span><span class="p">(</span><span class="s1">'language_de'</span><span class="p">,</span> <span class="s1">'count'</span><span class="p">),</span> <span class="n">habitat</span><span class="o">=</span><span class="p">(</span><span class="s1">'habitat_rural'</span><span class="p">,</span> <span class="s1">'count'</span><span class="p">))</span>
@@ -10237,7 +10422,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">N</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">DATA</span> <span class="o">/</span> <span class="s1">'national_anchor_reconstruction.csv'</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="p">{</span><span class="s1">'vote_id'</span><span class="p">:</span> <span class="nb">str</span><span class="p">})</span>
@@ -10457,7 +10642,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">score_object</span><span class="p">(</span><span class="n">group</span><span class="p">,</span> <span class="n">variant</span><span class="p">):</span>
@@ -10605,7 +10790,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">diagnostics</span><span class="p">[</span><span class="s1">'date'</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">diagnostics</span><span class="o">.</span><span class="n">vote_date</span><span class="p">)</span>
@@ -10656,7 +10841,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">VOTE</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">MAP_VOTE_ID</span><span class="p">)</span> <span class="k">if</span> <span class="n">MAP_VOTE_ID</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="nb">str</span><span class="p">(</span><span class="n">diagnostics</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s1">'mae_pp'</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">vote_id</span><span class="p">)</span>
@@ -10714,7 +10899,7 @@ Python : 3.12.3
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Données figées pour cette comparaison uniquement (pourcentages nationaux).</span>
@@ -10853,7 +11038,7 @@ Majorités populaires correctement anticipées : 3/4
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Extrait des prévisions et des suffrages officiels (8 couples objet–commune).</span>
@@ -11086,7 +11271,7 @@ Majorités populaires correctement anticipées : 3/4
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">ast</span>
@@ -11369,7 +11554,7 @@ Majorités populaires correctement anticipées : 3/4
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">),</span> <span class="n">layout</span><span class="o">=</span><span class="s1">'constrained'</span><span class="p">)</span>
@@ -11521,7 +11706,7 @@ Majorités populaires correctement anticipées : 3/4
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="n">layout</span><span class="o">=</span><span class="s1">'constrained'</span><span class="p">)</span>
@@ -11570,7 +11755,7 @@ Majorités populaires correctement anticipées : 3/4
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [27]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">13</span><span class="p">,</span> <span class="mf">4.8</span><span class="p">),</span> <span class="n">layout</span><span class="o">=</span><span class="s1">'constrained'</span><span class="p">)</span>
@@ -11615,7 +11800,7 @@ Majorités populaires correctement anticipées : 3/4
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [27]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [28]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">if</span> <span class="n">RUN_REFIT</span><span class="p">:</span>
@@ -11688,7 +11873,7 @@ Majorités populaires correctement anticipées : 3/4
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [28]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [29]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">if</span> <span class="n">SHOW_FULL_INVENTORY</span><span class="p">:</span>
