@@ -24,7 +24,8 @@
 | V2.11 | Municipal independent | Modèles par commune | Dev, PR #107 |
 | V2.12 | Output geometry | PCA, rang, résidus | Dev, PR #108 |
 | V2.13 | Poll tail risk | Robustesse des sondages | Dev, PR #109 |
+| V2.14 | Optuna | Erreurs communales et recherche d'hyperparamètres (négatif) | Dev |
 
-Prochain nouveau chantier : V2.14 (ou suite du chantier existant, sans nouveau numéro). PR #70 est un travail pré-V2 archivé dans dev. La PR #73 d'un autre contributeur reste inchangée.
+Prochain nouveau chantier : V2.15 (ou suite du chantier existant, sans nouveau numéro). PR #70 est un travail pré-V2 archivé dans dev. La PR #73 d'un autre contributeur reste inchangée.
 
 Les noms historiques dans les chemins, scripts, manifestes, empreintes et protocoles restent inchangés pour la reproductibilité. En particulier, le candidat prospectif appelé « V2 » le 23 novembre (capture antérieure au 29 novembre) est une ancienne référence distincte de la nouvelle V2. Les archives V39–V45 restent séparées de la référence stable et de dev ; leurs tags et nouvelles branches permettent de retrouver les essais. La comparaison réservée #101 ne doit pas servir à optimiser de nouvelles variantes.
