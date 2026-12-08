@@ -1,0 +1,19 @@
+vote_date,object,vote_id,institution,wave,field_start,field_end,yes,no,undecided,horizon_days_midpoint,status,note,source
+2016-02-28,Durchsetzungsinitiative,,SRG/gfs.bern,2,2016-02-05,2016-02-13,0.46,0.49,0.05,19,complet,,swissinfo 41966906
+2016-02-28,Heiratsstrafe,,SRG/gfs.bern,2,2016-02-05,2016-02-13,0.53,0.38,0.09,19,complet,,swissinfo 41966906
+2016-02-28,Spekulation Nahrungsmittel,,SRG/gfs.bern,2,2016-02-05,2016-02-13,0.31,0.57,0.15,19,a_verifier,somme=103%,swissinfo 41966906
+2016-02-28,Gotthard,,SRG/gfs.bern,2,2016-02-05,2016-02-13,0.56,0.39,0.05,19,complet,,swissinfo 41966906
+2016-06-05,Service public,,SRG/gfs.bern,2,2016-05-13,2016-05-21,0.46,0.41,0.13,19,complet,undecided=1-yes-no,NZZ ld.84622 / swissinfo 42177898
+2016-06-05,Milchkuh,,SRG/gfs.bern,2,2016-05-13,2016-05-21,0.40,0.49,0.11,19,complet,undecided=1-yes-no,Blick id5074984
+2016-06-05,Grundeinkommen,,SRG/gfs.bern,2,2016-05-13,2016-05-21,0.24,0.72,0.04,19,complet,,swissinfo 42177898
+2016-06-05,Asylgesetz,,SRG/gfs.bern,2,2016-05-13,2016-05-21,,,,19,a_recuperer,~60% oui (AFP); no et indecis manquants,swissinfo 42178726
+2016-06-05,Fortpflanzungsmedizin,,none,,,,,,,,aucun_sondage_SRG,pas de sondage SRG,SRF Eckwerte
+2016-09-25,Gruene Wirtschaft,,SRG/gfs.bern,2,2016-08-31,2016-09-08,0.51,0.38,0.11,21,complet,,watson 304926929
+2016-09-25,AHVplus,,SRG/gfs.bern,2,2016-08-31,2016-09-08,0.40,0.52,0.08,21,complet,,moneycab ahvplus-initiative-verliert
+2016-09-25,Nachrichtendienstgesetz,,SRG/gfs.bern,2,2016-08-31,2016-09-08,,,,21,partiel,avance oui de 18 points,swissinfo 42443686
+2017-02-12,USR III,,SRG/gfs.bern,2,2017-01-16,2017-01-26,0.45,0.44,0.11,22,complet,dates exactes a verifier,SRF srg-umfrage-die-ergebnisse-auf-einen-blick
+2017-02-12,Einbuergerung 3e generation,,SRG/gfs.bern,2,2017-01-16,2017-01-26,0.66,,,22,partiel,no/indecis a recuperer,SRF srg-umfrage-die-ergebnisse-auf-einen-blick
+2017-02-12,NAF,,SRG/gfs.bern,2,2017-01-16,2017-01-26,0.62,,,22,partiel,no/indecis a recuperer,SRF srg-umfrage-die-ergebnisse-auf-einen-blick
+2018-06-10,Vollgeld,,SRG/gfs.bern,2,2018-05-15,2018-05-23,0.34,0.54,0.12,22,complet,oui deduit,swissinfo 44151762
+2018-06-10,Geldspielgesetz,,SRG/gfs.bern,2,2018-05-15,2018-05-23,0.58,0.37,0.05,22,complet,,swissinfo 44151762
+2019-02-10,Zersiedelungsinitiative,,SRG/gfs.bern,2,,2019-01-20,0.47,0.49,0.04,21,complet,oui=31+16; non=12+37; ind=4,de.wikipedia tableau Meinungsumfragen
